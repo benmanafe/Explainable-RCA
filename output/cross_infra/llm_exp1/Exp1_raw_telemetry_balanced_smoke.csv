@@ -1,0 +1,45 @@
+incident_id,task_type,predicted_component,predicted_timestamp,predicted_reason,explanation,ground_truth_components,ground_truth_reasons,ground_truth_timestamps,tokens_used,latency_ms,valid,validation_errors,raw_response,context_snippet,experiment,cloudbed
+cloudbed-1_2022-03-20_0830,task_2,shippingservice-1,2022-03-20 09:00:00,container read I/O load,"shippingservice-1 shows elevated container filesystem writes and memory failures. As a leaf service at depth 3, it is the most likely root cause.","['adservice', 'cartservice']","['container network latency', 'container network latency']","[1647737329, 1647736751]",7961,5839.02,True,[],"{
+  ""component"": ""shippingservice-1"",
+  ""timestamp"": ""2022-03-20 09:00:00"",
+  ""reason"": ""container read I/O load"",
+  ""explanation"": ""shippingservice-1 shows elevated container filesystem writes and memory failures. As a leaf service at depth 3, it is the most likely root cause.""
+}","Cloudbed: cloudbed-1
+Time Window: 1647734400 to 1647738000
+
+--- Service Metrics ---
+  [1647734400] adservice-grpc: rr=100.0, sr=100.0, mrt=2.4106741573065102ms, count=89
+  [1647736140] adservice-grpc:",Exp1_raw_telemetry_balanced,cloudbed-1
+cloudbed-1_2022-03-20_0900,task_6,currencyservice-1,2022-03-20 09:15:00,grpc.hipstershop.CurrencyService/Convert failed,"currencyservice-1 shows elevated grpc call failures to CurrencyService/Convert (+0.05 SHAP). As a service at depth 2, it is the most likely root cause.",['shippingservice-1'],['container read I/O load'],[1647738546],8000,50914.52,True,[],"{
+  ""component"": ""currencyservice-1"",
+  ""timestamp"": ""2022-03-20 09:15:00"",
+  ""reason"": ""grpc.hipstershop.CurrencyService/Convert failed"",
+  ""explanation"": ""currencyservice-1 shows elevated grpc call failures to CurrencyService/Convert (+0.05 SHAP). As a service at depth 2, it is the most likely root cause.""
+}","Cloudbed: cloudbed-1
+Time Window: 1647736200 to 1647739800
+
+--- Service Metrics ---
+  [1647736200] adservice-grpc: rr=100.0, sr=100.0, mrt=2.5488235294216257ms, count=85
+  [1647737940] adservice-grpc:",Exp1_raw_telemetry_balanced,cloudbed-1
+cloudbed-2_2022-03-20_0830,task_3,currencyservice-0,2022-03-20 08:59:06,grpc.hipstershop.CurrencyService/Convert failed,"currencyservice-0 shows elevated grpc.hipstershop.CurrencyService/Convert latency (+0.05 SHAP) and failure rate (+0.02 SHAP). As a leaf service at depth 3, it is the most likely root cause.","['recommendationservice2-0', 'node-6']","['container write I/O load', 'node CPU load']","[1647736507, 1647737295]",8000,50561.46,True,[],"{
+  ""component"": ""currencyservice-0"",
+  ""timestamp"": ""2022-03-20 08:59:06"",
+  ""reason"": ""grpc.hipstershop.CurrencyService/Convert failed"",
+  ""explanation"": ""currencyservice-0 shows elevated grpc.hipstershop.CurrencyService/Convert latency (+0.05 SHAP) and failure rate (+0.02 SHAP). As a leaf service at depth 3, it is the most likely root cause.""
+}","Cloudbed: cloudbed-2
+Time Window: 1647734400 to 1647738000
+
+--- Service Metrics ---
+  [1647734400] adservice-grpc: rr=100.0, sr=39.473684210526315, mrt=2.314473684210067ms, count=76
+  [1647736140] ads",Exp1_raw_telemetry_balanced,cloudbed-2
+cloudbed-2_2022-03-20_0900,task_2,checkoutservice-2,2023-03-20 09:23:06,container read I/O load,"checkoutservice-2 shows elevated container filesystem writes and memory failures. As a leaf service at depth 3, it is the most likely root cause. The anomaly is consistent with a container read I/O bottleneck.",['cartservice2-0'],['container memory load'],[1647739015],8000,49916.25,False,['Predicted timestamp 2023-03-20 09:23:06 is outside incident window (1647738000 - 1647739800)'],"{
+  ""component"": ""checkoutservice-2"",
+  ""timestamp"": ""2023-03-20 09:23:06"",
+  ""reason"": ""container read I/O load"",
+  ""explanation"": ""checkoutservice-2 shows elevated container filesystem writes and memory failures. As a leaf service at depth 3, it is the most likely root cause. The anomaly is consistent with a container read I/O bottleneck.""
+}","Cloudbed: cloudbed-2
+Time Window: 1647736200 to 1647739800
+
+--- Service Metrics ---
+  [1647736200] adservice-grpc: rr=100.0, sr=45.83333333333333, mrt=2.218055555557334ms, count=72
+  [1647737940] adse",Exp1_raw_telemetry_balanced,cloudbed-2

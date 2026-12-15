@@ -1,0 +1,14 @@
+{
+  "existing_model_present": true,
+  "existing_scaler_present": true,
+  "existing_threshold": 0.238,
+  "new_threshold": 0.454,
+  "compared_incidents": 39,
+  "identical_full_ranking_order": false,
+  "max_abs_probability_difference": 0.6454763533844406,
+  "mean_abs_probability_difference": 0.03594526159154455,
+  "top1_same_count": 20,
+  "top3_same_count": 0,
+  "same_params": false,
+  "reproduced": false
+}

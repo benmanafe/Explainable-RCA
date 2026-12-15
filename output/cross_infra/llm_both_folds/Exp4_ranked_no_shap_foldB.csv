@@ -1,0 +1,421 @@
+incident_id,task_type,predicted_component,predicted_timestamp,predicted_reason,explanation,ground_truth_components,ground_truth_reasons,ground_truth_timestamps,tokens_used,latency_ms,valid,validation_errors,raw_response,context_snippet,experiment,model_fold,reused
+cloudbed-1_2022-03-20_0830,task_2,shippingservice-1,2022-03-20 09:09:06,container read I/O load,"shippingservice-1 shows elevated container filesystem writes (+0.04 SHAP) and memory failures (+0.03 SHAP). As a leaf service at depth 3, it is the most likely root cause. The anomaly is consistent with a container read I/O bottleneck.","['adservice', 'cartservice']","['container network latency', 'container network latency']","[1647737329, 1647736751]",3991,11508.02,False,['Predicted timestamp 2022-03-20 09:09:06 is outside incident window (1647736200 - 1647738000)'],"{
+  ""component"": ""shippingservice-1"",
+  ""timestamp"": ""2022-03-20 09:09:06"",
+  ""reason"": ""container read I/O load"",
+  ""explanation"": ""shippingservice-1 shows elevated container filesystem writes (+0.04 SHAP) and memory failures (+0.03 SHAP). As a leaf service at depth 3, it is the most likely root cause. The anomaly is consistent with a container read I/O bottleneck.""
+}","=== INCIDENT SUMMARY ===
+Cloudbed: cloudbed-1
+Incident: cloudbed-1_2022-03-20_0830
+Time Window: 2022-03-20 08:30:00 to 2022-03-20 09:00:00
+Services: 40 | Edges: 158 | Traces: 8512
+
+=== TOP SUSPECTS ==",Exp4_ranked_no_shap,B,False
+cloudbed-1_2022-03-20_0900,task_6,shippingservice-1,2022-03-20 09:09:06,container read I/O load,"shippingservice-1 shows elevated container filesystem writes (+0.04 SHAP) and memory failures (+0.03 SHAP). As a leaf service at depth 3, it is the most likely root cause. The anomaly is consistent with a container read I/O bottleneck.",['shippingservice-1'],['container read I/O load'],[1647738546],3991,5829.66,True,[],"{
+  ""component"": ""shippingservice-1"",
+  ""timestamp"": ""2022-03-20 09:09:06"",
+  ""reason"": ""container read I/O load"",
+  ""explanation"": ""shippingservice-1 shows elevated container filesystem writes (+0.04 SHAP) and memory failures (+0.03 SHAP). As a leaf service at depth 3, it is the most likely root cause. The anomaly is consistent with a container read I/O bottleneck.""
+}","=== INCIDENT SUMMARY ===
+Cloudbed: cloudbed-1
+Incident: cloudbed-1_2022-03-20_0900
+Time Window: 2022-03-20 09:00:00 to 2022-03-20 09:30:00
+Services: 40 | Edges: 158 | Traces: 8690
+
+=== TOP SUSPECTS ==",Exp4_ranked_no_shap,B,False
+cloudbed-1_2022-03-20_0930,task_1,shippingservice-1,2022-03-20 09:00:00,container read I/O load,"shippingservice-1 shows elevated container filesystem writes (+0.04 SHAP) and memory failures (+0.03 SHAP). As a leaf service at depth 3, it is the most likely root cause.",['emailservice-0'],['container read I/O load'],[1647741299],3974,48644.83,False,['Predicted timestamp 2022-03-20 09:00:00 is outside incident window (1647739800 - 1647741600)'],"{
+  ""component"": ""shippingservice-1"",
+  ""timestamp"": ""2022-03-20 09:00:00"",
+  ""reason"": ""container read I/O load"",
+  ""explanation"": ""shippingservice-1 shows elevated container filesystem writes (+0.04 SHAP) and memory failures (+0.03 SHAP). As a leaf service at depth 3, it is the most likely root cause.""
+}","=== INCIDENT SUMMARY ===
+Cloudbed: cloudbed-1
+Incident: cloudbed-1_2022-03-20_0930
+Time Window: 2022-03-20 09:30:00 to 2022-03-20 10:00:00
+Services: 40 | Edges: 158 | Traces: 11603
+
+=== TOP SUSPECTS =",Exp4_ranked_no_shap,B,False
+cloudbed-1_2022-03-20_1000,task_1,shippingservice-1,2022-03-20 09:09:06,container read I/O load,"shippingservice-1 shows elevated container filesystem writes (+0.04 SHAP) and memory failures (+0.03 SHAP). As a leaf service at depth 3, it is the most likely root cause. The anomaly is consistent with a container read I/O bottleneck.",['node-1'],['node memory consumption'],[1647743133],3993,11846.84,False,['Predicted timestamp 2022-03-20 09:09:06 is outside incident window (1647741600 - 1647743400)'],"{
+  ""component"": ""shippingservice-1"",
+  ""timestamp"": ""2022-03-20 09:09:06"",
+  ""reason"": ""container read I/O load"",
+  ""explanation"": ""shippingservice-1 shows elevated container filesystem writes (+0.04 SHAP) and memory failures (+0.03 SHAP). As a leaf service at depth 3, it is the most likely root cause. The anomaly is consistent with a container read I/O bottleneck.""
+}","=== INCIDENT SUMMARY ===
+Cloudbed: cloudbed-1
+Incident: cloudbed-1_2022-03-20_1000
+Time Window: 2022-03-20 10:00:00 to 2022-03-20 10:30:00
+Services: 40 | Edges: 158 | Traces: 16778
+
+=== TOP SUSPECTS =",Exp4_ranked_no_shap,B,False
+cloudbed-1_2022-03-20_1030,task_6,shippingservice-1,2022-03-20 09:09:06,container read I/O load,"shippingservice-1 shows elevated container filesystem writes (+0.04 SHAP) and memory failures (+0.03 SHAP). As a leaf service at depth 3, it is the most likely root cause. The anomaly is consistent with a container read I/O bottleneck.",['node-1'],['node memory consumption'],[1647744727],3979,48688.63,False,['Predicted timestamp 2022-03-20 09:09:06 is outside incident window (1647743400 - 1647745200)'],"{
+  ""component"": ""shippingservice-1"",
+  ""timestamp"": ""2022-03-20 09:09:06"",
+  ""reason"": ""container read I/O load"",
+  ""explanation"": ""shippingservice-1 shows elevated container filesystem writes (+0.04 SHAP) and memory failures (+0.03 SHAP). As a leaf service at depth 3, it is the most likely root cause. The anomaly is consistent with a container read I/O bottleneck.""
+}","=== INCIDENT SUMMARY ===
+Cloudbed: cloudbed-1
+Incident: cloudbed-1_2022-03-20_1030
+Time Window: 2022-03-20 10:30:00 to 2022-03-20 11:00:00
+Services: 40 | Edges: 158 | Traces: 21004
+
+=== TOP SUSPECTS =",Exp4_ranked_no_shap,B,False
+cloudbed-1_2022-03-20_1100,task_3,shippingservice-1,2022-03-20 09:09:06,container read I/O load,"shippingservice-1 shows elevated container filesystem writes (+0.04 SHAP) and memory failures (+0.03 SHAP). As a leaf service at depth 3, it is the most likely root cause.",['shippingservice-1'],['container memory load'],[1647746396],3992,11238.96,False,['Predicted timestamp 2022-03-20 09:09:06 is outside incident window (1647745200 - 1647747000)'],"{
+  ""component"": ""shippingservice-1"",
+  ""timestamp"": ""2022-03-20 09:09:06"",
+  ""reason"": ""container read I/O load"",
+  ""explanation"": ""shippingservice-1 shows elevated container filesystem writes (+0.04 SHAP) and memory failures (+0.03 SHAP). As a leaf service at depth 3, it is the most likely root cause.""
+}","=== INCIDENT SUMMARY ===
+Cloudbed: cloudbed-1
+Incident: cloudbed-1_2022-03-20_1100
+Time Window: 2022-03-20 11:00:00 to 2022-03-20 11:30:00
+Services: 40 | Edges: 158 | Traces: 23838
+
+=== TOP SUSPECTS =",Exp4_ranked_no_shap,B,False
+cloudbed-1_2022-03-20_1130,task_2,container-1,2022-03-20 11:30:00,network congestion,"container-1 shows elevated network transmit packets (+0.05 SHAP) and receive packets (+0.04 SHAP). As a leaf service at depth 3, it is the most likely root cause. The anomaly is consistent with a network congestion issue.",['recommendationservice'],['container network packet corruption'],[1647747326],3990,48962.06,False,"[""Predicted component 'container-1' not found in graph nodes""]","{
+  ""component"": ""container-1"",
+  ""timestamp"": ""2022-03-20 11:30:00"",
+  ""reason"": ""network congestion"",
+  ""explanation"": ""container-1 shows elevated network transmit packets (+0.05 SHAP) and receive packets (+0.04 SHAP). As a leaf service at depth 3, it is the most likely root cause. The anomaly is consistent with a network congestion issue.""
+}","=== INCIDENT SUMMARY ===
+Cloudbed: cloudbed-1
+Incident: cloudbed-1_2022-03-20_1130
+Time Window: 2022-03-20 11:30:00 to 2022-03-20 12:00:00
+Services: 40 | Edges: 158 | Traces: 24713
+
+=== TOP SUSPECTS =",Exp4_ranked_no_shap,B,False
+cloudbed-1_2022-03-20_1200,task_6,shippingservice-1,2022-03-20 12:15:00,container read I/O load,"shippingservice-1 shows elevated container filesystem writes (+0.04 SHAP) and memory failures (+0.03 SHAP). As a leaf service at depth 3, it is the most likely root cause. The anomaly is consistent with a container read I/O bottleneck.","['node-1', 'recommendationservice']","['node disk read I/O consumption', 'container CPU load']","[1647749271, 1647749457]",3984,11797.01,True,[],"{
+  ""component"": ""shippingservice-1"",
+  ""timestamp"": ""2022-03-20 12:15:00"",
+  ""reason"": ""container read I/O load"",
+  ""explanation"": ""shippingservice-1 shows elevated container filesystem writes (+0.04 SHAP) and memory failures (+0.03 SHAP). As a leaf service at depth 3, it is the most likely root cause. The anomaly is consistent with a container read I/O bottleneck.""
+}","=== INCIDENT SUMMARY ===
+Cloudbed: cloudbed-1
+Incident: cloudbed-1_2022-03-20_1200
+Time Window: 2022-03-20 12:00:00 to 2022-03-20 12:30:00
+Services: 40 | Edges: 158 | Traces: 25397
+
+=== TOP SUSPECTS =",Exp4_ranked_no_shap,B,False
+cloudbed-1_2022-03-20_1300,task_5,productcatalogservice-2,2022-03-20 13:09:06,container memory working set anomaly,"productcatalogservice-2 shows elevated container memory working set (+0.46 SHAP) and network receive packets (+3.06 SHAP). As a leaf service at depth 1, it is the most likely root cause.",['node-2'],['node disk write I/O consumption'],[1647753199],3984,48595.34,True,[],"{
+  ""component"": ""productcatalogservice-2"",
+  ""timestamp"": ""2022-03-20 13:09:06"",
+  ""reason"": ""container memory working set anomaly"",
+  ""explanation"": ""productcatalogservice-2 shows elevated container memory working set (+0.46 SHAP) and network receive packets (+3.06 SHAP). As a leaf service at depth 1, it is the most likely root cause.""
+}","=== INCIDENT SUMMARY ===
+Cloudbed: cloudbed-1
+Incident: cloudbed-1_2022-03-20_1300
+Time Window: 2022-03-20 13:00:00 to 2022-03-20 13:30:00
+Services: 40 | Edges: 158 | Traces: 26156
+
+=== TOP SUSPECTS =",Exp4_ranked_no_shap,B,False
+cloudbed-1_2022-03-20_1330,task_1,shippingservice-1,2022-03-20 13:30:00,container read I/O load,"shippingservice-1 shows elevated container filesystem writes (+0.04 SHAP) and memory failures (+0.03 SHAP). As a leaf service at depth 3, it is the most likely root cause. The anomaly is consistent with a container read I/O bottleneck.","['node-4', 'node-6']","['node CPU load', 'node CPU load']","[1647754788, 1647755511]",3992,11869.64,True,[],"{
+  ""component"": ""shippingservice-1"",
+  ""timestamp"": ""2022-03-20 13:30:00"",
+  ""reason"": ""container read I/O load"",
+  ""explanation"": ""shippingservice-1 shows elevated container filesystem writes (+0.04 SHAP) and memory failures (+0.03 SHAP). As a leaf service at depth 3, it is the most likely root cause. The anomaly is consistent with a container read I/O bottleneck.""
+}","=== INCIDENT SUMMARY ===
+Cloudbed: cloudbed-1
+Incident: cloudbed-1_2022-03-20_1330
+Time Window: 2022-03-20 13:30:00 to 2022-03-20 14:00:00
+Services: 40 | Edges: 158 | Traces: 25749
+
+=== TOP SUSPECTS =",Exp4_ranked_no_shap,B,False
+cloudbed-1_2022-03-20_1400,task_1,shippingservice-1,2022-03-20 09:09:06,container read I/O load,"shippingservice-1 shows elevated container filesystem writes (+0.04 SHAP) and memory failures (+0.03 SHAP). As a leaf service at depth 3, it is the most likely root cause. The anomaly is consistent with a container read I/O bottleneck.","['shippingservice', 'recommendationservice2-0']","['container CPU load', 'container process termination']","[1647757395, 1647756886]",3992,48695.26,False,['Predicted timestamp 2022-03-20 09:09:06 is outside incident window (1647756000 - 1647757800)'],"{
+  ""component"": ""shippingservice-1"",
+  ""timestamp"": ""2022-03-20 09:09:06"",
+  ""reason"": ""container read I/O load"",
+  ""explanation"": ""shippingservice-1 shows elevated container filesystem writes (+0.04 SHAP) and memory failures (+0.03 SHAP). As a leaf service at depth 3, it is the most likely root cause. The anomaly is consistent with a container read I/O bottleneck.""
+}","=== INCIDENT SUMMARY ===
+Cloudbed: cloudbed-1
+Incident: cloudbed-1_2022-03-20_1400
+Time Window: 2022-03-20 14:00:00 to 2022-03-20 14:30:00
+Services: 40 | Edges: 158 | Traces: 25657
+
+=== TOP SUSPECTS =",Exp4_ranked_no_shap,B,False
+cloudbed-1_2022-03-20_1500,task_2,cartservice-2,2022-03-20 15:00:00,container memory usage,"cartservice-2 shows elevated container memory usage (+2.15 SHAP) and memory failures (+0.10 SHAP). As a leaf service at depth 3, it is the most likely root cause.",['shippingservice'],['container process termination'],[1647761243],3999,11119.06,True,[],"{
+  ""component"": ""cartservice-2"",
+  ""timestamp"": ""2022-03-20 15:00:00"",
+  ""reason"": ""container memory usage"",
+  ""explanation"": ""cartservice-2 shows elevated container memory usage (+2.15 SHAP) and memory failures (+0.10 SHAP). As a leaf service at depth 3, it is the most likely root cause.""
+}","=== INCIDENT SUMMARY ===
+Cloudbed: cloudbed-1
+Incident: cloudbed-1_2022-03-20_1500
+Time Window: 2022-03-20 15:00:00 to 2022-03-20 15:30:00
+Services: 40 | Edges: 158 | Traces: 25697
+
+=== TOP SUSPECTS =",Exp4_ranked_no_shap,B,False
+cloudbed-1_2022-03-20_1600,task_2,cloudbed-1,2022-03-20 16:15:00,container read I/O load,"cloudbed-1 shows elevated container filesystem writes and memory failures. As a leaf service at depth 3, it is the most likely root cause. The anomaly is consistent with a container read I/O bottleneck.",['shippingservice-1'],['container network packet retransmission'],[1647763803],3996,48999.21,False,"[""Predicted component 'cloudbed-1' not found in graph nodes""]","{
+  ""component"": ""cloudbed-1"",
+  ""timestamp"": ""2022-03-20 16:15:00"",
+  ""reason"": ""container read I/O load"",
+  ""explanation"": ""cloudbed-1 shows elevated container filesystem writes and memory failures. As a leaf service at depth 3, it is the most likely root cause. The anomaly is consistent with a container read I/O bottleneck.""
+}","=== INCIDENT SUMMARY ===
+Cloudbed: cloudbed-1
+Incident: cloudbed-1_2022-03-20_1600
+Time Window: 2022-03-20 16:00:00 to 2022-03-20 16:30:00
+Services: 40 | Edges: 158 | Traces: 26488
+
+=== TOP SUSPECTS =",Exp4_ranked_no_shap,B,False
+cloudbed-1_2022-03-20_1630,task_5,shippingservice-1,2022-03-20 16:45:00,container read I/O load,"shippingservice-1 shows elevated container filesystem writes (+0.04 SHAP) and memory failures (+0.03 SHAP). As a leaf service at depth 3, it is the most likely root cause. The anomaly is consistent with a container read I/O bottleneck.",['currencyservice-0'],['container network packet corruption'],[1647765104],3982,11889.58,True,[],"{
+  ""component"": ""shippingservice-1"",
+  ""timestamp"": ""2022-03-20 16:45:00"",
+  ""reason"": ""container read I/O load"",
+  ""explanation"": ""shippingservice-1 shows elevated container filesystem writes (+0.04 SHAP) and memory failures (+0.03 SHAP). As a leaf service at depth 3, it is the most likely root cause. The anomaly is consistent with a container read I/O bottleneck.""
+}","=== INCIDENT SUMMARY ===
+Cloudbed: cloudbed-1
+Incident: cloudbed-1_2022-03-20_1630
+Time Window: 2022-03-20 16:30:00 to 2022-03-20 17:00:00
+Services: 40 | Edges: 158 | Traces: 26354
+
+=== TOP SUSPECTS =",Exp4_ranked_no_shap,B,False
+cloudbed-1_2022-03-20_1700,task_3,shippingservice-1,2022-03-20 09:09:06,container read I/O load,"shippingservice-1 shows elevated container filesystem writes (+0.04 SHAP) and memory failures (+0.03 SHAP). As a leaf service at depth 3, it is the most likely root cause. The anomaly is consistent with a container read I/O bottleneck.","['node-4', 'paymentservice']","['node CPU spike', 'container process termination']","[1647767561, 1647768199]",3978,48702.89,False,['Predicted timestamp 2022-03-20 09:09:06 is outside incident window (1647766800 - 1647768600)'],"{
+  ""component"": ""shippingservice-1"",
+  ""timestamp"": ""2022-03-20 09:09:06"",
+  ""reason"": ""container read I/O load"",
+  ""explanation"": ""shippingservice-1 shows elevated container filesystem writes (+0.04 SHAP) and memory failures (+0.03 SHAP). As a leaf service at depth 3, it is the most likely root cause. The anomaly is consistent with a container read I/O bottleneck.""
+}","=== INCIDENT SUMMARY ===
+Cloudbed: cloudbed-1
+Incident: cloudbed-1_2022-03-20_1700
+Time Window: 2022-03-20 17:00:00 to 2022-03-20 17:30:00
+Services: 40 | Edges: 158 | Traces: 27597
+
+=== TOP SUSPECTS =",Exp4_ranked_no_shap,B,False
+cloudbed-1_2022-03-20_1730,task_1,shippingservice-1,2022-03-20 09:09:06,container read I/O load,"shippingservice-1 shows elevated container filesystem writes (+0.04 SHAP) and memory failures (+0.03 SHAP). As a leaf service at depth 3, it is the most likely root cause. The anomaly is consistent with a container read I/O bottleneck.",['node-5'],['node disk write I/O consumption'],[1647769222],3983,11585.3,False,['Predicted timestamp 2022-03-20 09:09:06 is outside incident window (1647768600 - 1647770400)'],"{
+  ""component"": ""shippingservice-1"",
+  ""timestamp"": ""2022-03-20 09:09:06"",
+  ""reason"": ""container read I/O load"",
+  ""explanation"": ""shippingservice-1 shows elevated container filesystem writes (+0.04 SHAP) and memory failures (+0.03 SHAP). As a leaf service at depth 3, it is the most likely root cause. The anomaly is consistent with a container read I/O bottleneck.""
+}","=== INCIDENT SUMMARY ===
+Cloudbed: cloudbed-1
+Incident: cloudbed-1_2022-03-20_1730
+Time Window: 2022-03-20 17:30:00 to 2022-03-20 18:00:00
+Services: 40 | Edges: 158 | Traces: 30004
+
+=== TOP SUSPECTS =",Exp4_ranked_no_shap,B,False
+cloudbed-1_2022-03-20_1800,task_2,shippingservice-1,2022-03-20 09:09:06,container read I/O load,"shippingservice-1 shows elevated container filesystem writes (+0.04 SHAP) and memory failures (+0.03 SHAP). As a leaf service at depth 3, it is the most likely root cause. The anomaly is consistent with a container read I/O bottleneck.","['paymentservice', 'emailservice']","['container memory load', 'container network packet corruption']","[1647770808, 1647771846]",3992,48899.73,False,['Predicted timestamp 2022-03-20 09:09:06 is outside incident window (1647770400 - 1647772200)'],"{
+  ""component"": ""shippingservice-1"",
+  ""timestamp"": ""2022-03-20 09:09:06"",
+  ""reason"": ""container read I/O load"",
+  ""explanation"": ""shippingservice-1 shows elevated container filesystem writes (+0.04 SHAP) and memory failures (+0.03 SHAP). As a leaf service at depth 3, it is the most likely root cause. The anomaly is consistent with a container read I/O bottleneck.""
+}","=== INCIDENT SUMMARY ===
+Cloudbed: cloudbed-1
+Incident: cloudbed-1_2022-03-20_1800
+Time Window: 2022-03-20 18:00:00 to 2022-03-20 18:30:00
+Services: 40 | Edges: 158 | Traces: 31083
+
+=== TOP SUSPECTS =",Exp4_ranked_no_shap,B,False
+cloudbed-1_2022-03-20_1900,task_6,frontend2-0,2022-03-20 19:15:00,container network transmit load,"frontend2-0 shows elevated container network transmit MB (+1.5032 SHAP) and sockets (+0.6693 SHAP). As a leaf service, it is the most likely root cause.",['frontend-2'],['container network packet retransmission'],[1647774333],3979,11025.81,True,[],"{
+  ""component"": ""frontend2-0"",
+  ""timestamp"": ""2022-03-20 19:15:00"",
+  ""reason"": ""container network transmit load"",
+  ""explanation"": ""frontend2-0 shows elevated container network transmit MB (+1.5032 SHAP) and sockets (+0.6693 SHAP). As a leaf service, it is the most likely root cause.""
+}","=== INCIDENT SUMMARY ===
+Cloudbed: cloudbed-1
+Incident: cloudbed-1_2022-03-20_1900
+Time Window: 2022-03-20 19:00:00 to 2022-03-20 19:30:00
+Services: 40 | Edges: 158 | Traces: 32021
+
+=== TOP SUSPECTS =",Exp4_ranked_no_shap,B,False
+cloudbed-1_2022-03-20_1930,task_6,paymentservice2-0,2022-03-20 19:30:00,memory failures and container filesystem writes,"paymentservice2-0 shows elevated memory failures (60.0000 SHAP) and container filesystem writes (60.0000 SHAP). As a leaf service at depth 3, it is the most likely root cause.",['node-4'],['node disk read I/O consumption'],[1647776146],3990,49129.29,True,[],"{
+  ""component"": ""paymentservice2-0"",
+  ""timestamp"": ""2022-03-20 19:30:00"",
+  ""reason"": ""memory failures and container filesystem writes"",
+  ""explanation"": ""paymentservice2-0 shows elevated memory failures (60.0000 SHAP) and container filesystem writes (60.0000 SHAP). As a leaf service at depth 3, it is the most likely root cause.""
+}","=== INCIDENT SUMMARY ===
+Cloudbed: cloudbed-1
+Incident: cloudbed-1_2022-03-20_1930
+Time Window: 2022-03-20 19:30:00 to 2022-03-20 20:00:00
+Services: 40 | Edges: 158 | Traces: 31894
+
+=== TOP SUSPECTS =",Exp4_ranked_no_shap,B,False
+cloudbed-1_2022-03-20_2000,task_6,shippingservice-1,2022-03-20 09:09:06,container read I/O load,"shippingservice-1 shows elevated container filesystem writes (+0.04 SHAP) and memory failures (+0.03 SHAP). As a leaf service at depth 3, it is the most likely root cause. The anomaly is consistent with a container read I/O bottleneck.",['shippingservice2-0'],['container CPU load'],[1647778982],3979,11819.2,False,['Predicted timestamp 2022-03-20 09:09:06 is outside incident window (1647777600 - 1647779400)'],"{
+  ""component"": ""shippingservice-1"",
+  ""timestamp"": ""2022-03-20 09:09:06"",
+  ""reason"": ""container read I/O load"",
+  ""explanation"": ""shippingservice-1 shows elevated container filesystem writes (+0.04 SHAP) and memory failures (+0.03 SHAP). As a leaf service at depth 3, it is the most likely root cause. The anomaly is consistent with a container read I/O bottleneck.""
+}","=== INCIDENT SUMMARY ===
+Cloudbed: cloudbed-1
+Incident: cloudbed-1_2022-03-20_2000
+Time Window: 2022-03-20 20:00:00 to 2022-03-20 20:30:00
+Services: 40 | Edges: 158 | Traces: 30339
+
+=== TOP SUSPECTS =",Exp4_ranked_no_shap,B,False
+cloudbed-1_2022-03-20_2100,task_5,shippingservice-1,2022-03-20 21:15:00,container read I/O load,"shippingservice-1 shows elevated container filesystem writes (+0.04 SHAP) and memory failures (+0.03 SHAP). As a leaf service at depth 3, it is the most likely root cause. The anomaly is consistent with a container read I/O bottleneck.",['emailservice'],['container packet loss'],[1647782181],3974,48901.58,True,[],"{
+  ""component"": ""shippingservice-1"",
+  ""timestamp"": ""2022-03-20 21:15:00"",
+  ""reason"": ""container read I/O load"",
+  ""explanation"": ""shippingservice-1 shows elevated container filesystem writes (+0.04 SHAP) and memory failures (+0.03 SHAP). As a leaf service at depth 3, it is the most likely root cause. The anomaly is consistent with a container read I/O bottleneck.""
+}","=== INCIDENT SUMMARY ===
+Cloudbed: cloudbed-1
+Incident: cloudbed-1_2022-03-20_2100
+Time Window: 2022-03-20 21:00:00 to 2022-03-20 21:30:00
+Services: 40 | Edges: 158 | Traces: 22858
+
+=== TOP SUSPECTS =",Exp4_ranked_no_shap,B,False
+cloudbed-1_2022-03-20_2130,task_4,currencyservice-0,2022-03-20 21:30:00,high memory usage and disk I/O load,"currencyservice-0 shows elevated memory usage (+3.68 SHAP) and disk reads (+3.79 SHAP). As a service at depth 1, it is the most likely root cause of the failure.","['cartservice-0', 'node-1']","['container memory load', 'node disk space consumption']","[1647783016, 1647784337]",3997,11109.62,True,[],"{
+  ""component"": ""currencyservice-0"",
+  ""timestamp"": ""2022-03-20 21:30:00"",
+  ""reason"": ""high memory usage and disk I/O load"",
+  ""explanation"": ""currencyservice-0 shows elevated memory usage (+3.68 SHAP) and disk reads (+3.79 SHAP). As a service at depth 1, it is the most likely root cause of the failure.""
+}","=== INCIDENT SUMMARY ===
+Cloudbed: cloudbed-1
+Incident: cloudbed-1_2022-03-20_2130
+Time Window: 2022-03-20 21:30:00 to 2022-03-20 22:00:00
+Services: 40 | Edges: 158 | Traces: 16113
+
+=== TOP SUSPECTS =",Exp4_ranked_no_shap,B,False
+cloudbed-1_2022-03-20_2200,task_6,shippingservice-1,2022-03-20 22:15:00,container read I/O load,"shippingservice-1 shows elevated container filesystem writes (+0.04 SHAP) and memory failures (+0.03 SHAP). As a leaf service at depth 3, it is the most likely root cause. The anomaly is consistent with a container read I/O bottleneck.",['frontend-1'],['container network latency'],[1647784872],3983,49148.95,True,[],"{
+  ""component"": ""shippingservice-1"",
+  ""timestamp"": ""2022-03-20 22:15:00"",
+  ""reason"": ""container read I/O load"",
+  ""explanation"": ""shippingservice-1 shows elevated container filesystem writes (+0.04 SHAP) and memory failures (+0.03 SHAP). As a leaf service at depth 3, it is the most likely root cause. The anomaly is consistent with a container read I/O bottleneck.""
+}","=== INCIDENT SUMMARY ===
+Cloudbed: cloudbed-1
+Incident: cloudbed-1_2022-03-20_2200
+Time Window: 2022-03-20 22:00:00 to 2022-03-20 22:30:00
+Services: 40 | Edges: 158 | Traces: 10462
+
+=== TOP SUSPECTS =",Exp4_ranked_no_shap,B,False
+cloudbed-1_2022-03-20_2230,task_3,currencyservice-0,2022-03-20 22:30:00,memory usage anomaly,"currencyservice-0 shows elevated memory usage and cache activity, indicating a potential bottleneck in the service's memory management.",['node-3'],['node disk read I/O consumption'],[1647788164],3993,10653.49,True,[],"{
+  ""component"": ""currencyservice-0"",
+  ""timestamp"": ""2022-03-20 22:30:00"",
+  ""reason"": ""memory usage anomaly"",
+  ""explanation"": ""currencyservice-0 shows elevated memory usage and cache activity, indicating a potential bottleneck in the service's memory management.""
+}","=== INCIDENT SUMMARY ===
+Cloudbed: cloudbed-1
+Incident: cloudbed-1_2022-03-20_2230
+Time Window: 2022-03-20 22:30:00 to 2022-03-20 23:00:00
+Services: 40 | Edges: 158 | Traces: 8314
+
+=== TOP SUSPECTS ==",Exp4_ranked_no_shap,B,False
+cloudbed-1_2022-03-20_2300,task_7,cloudbed-1,2022-03-20 23:15:00,container read I/O load,"cloudbed-1 shows elevated container filesystem writes (+0.04 SHAP) and memory failures (+0.03 SHAP). As a leaf service at depth 3, it is the most likely root cause. The anomaly is consistent with a container read I/O bottleneck.",['checkoutservice-2'],['container memory load'],[1647788966],3987,49590.91,False,"[""Predicted component 'cloudbed-1' not found in graph nodes""]","{
+  ""component"": ""cloudbed-1"",
+  ""timestamp"": ""2022-03-20 23:15:00"",
+  ""reason"": ""container read I/O load"",
+  ""explanation"": ""cloudbed-1 shows elevated container filesystem writes (+0.04 SHAP) and memory failures (+0.03 SHAP). As a leaf service at depth 3, it is the most likely root cause. The anomaly is consistent with a container read I/O bottleneck.""
+}","=== INCIDENT SUMMARY ===
+Cloudbed: cloudbed-1
+Incident: cloudbed-1_2022-03-20_2300
+Time Window: 2022-03-20 23:00:00 to 2022-03-20 23:30:00
+Services: 40 | Edges: 158 | Traces: 8416
+
+=== TOP SUSPECTS ==",Exp4_ranked_no_shap,B,False
+cloudbed-1_2022-03-21_0030,task_7,shippingservice-1,2022-03-21 00:45:12,container read I/O load,"shippingservice-1 shows elevated container filesystem writes (+0.04 SHAP) and memory failures (+0.03 SHAP). As a leaf service at depth 3, it is the most likely root cause. The anomaly is consistent with a container read I/O bottleneck.",['cartservice'],['container network packet retransmission'],[1647794245],3975,11542.91,True,[],"{
+  ""component"": ""shippingservice-1"",
+  ""timestamp"": ""2022-03-21 00:45:12"",
+  ""reason"": ""container read I/O load"",
+  ""explanation"": ""shippingservice-1 shows elevated container filesystem writes (+0.04 SHAP) and memory failures (+0.03 SHAP). As a leaf service at depth 3, it is the most likely root cause. The anomaly is consistent with a container read I/O bottleneck.""
+}","=== INCIDENT SUMMARY ===
+Cloudbed: cloudbed-1
+Incident: cloudbed-1_2022-03-21_0030
+Time Window: 2022-03-21 00:30:00 to 2022-03-21 01:00:00
+Services: 40 | Edges: 158 | Traces: 8601
+
+=== TOP SUSPECTS ==",Exp4_ranked_no_shap,B,False
+cloudbed-1_2022-03-21_0100,task_1,cloudbed-1,2022-03-21 01:15:00,container read I/O load,"cloudbed-1 shows elevated container filesystem writes and memory failures. As a leaf service at depth 3, it is the most likely root cause.","['cartservice-0', 'productcatalogservice-2']","['container network packet retransmission', 'container read I/O load']","[1647796005, 1647796830]",3994,48214.04,False,"[""Predicted component 'cloudbed-1' not found in graph nodes""]","{
+  ""component"": ""cloudbed-1"",
+  ""timestamp"": ""2022-03-21 01:15:00"",
+  ""reason"": ""container read I/O load"",
+  ""explanation"": ""cloudbed-1 shows elevated container filesystem writes and memory failures. As a leaf service at depth 3, it is the most likely root cause.""
+}","=== INCIDENT SUMMARY ===
+Cloudbed: cloudbed-1
+Incident: cloudbed-1_2022-03-21_0100
+Time Window: 2022-03-21 01:00:00 to 2022-03-21 01:30:00
+Services: 40 | Edges: 158 | Traces: 8533
+
+=== TOP SUSPECTS ==",Exp4_ranked_no_shap,B,False
+cloudbed-1_2022-03-21_0130,task_5,cartservice2-0,2022-03-21 01:30:00,memory usage anomaly,"cartservice2-0 shows elevated memory usage (+1.0207) and working set (+1.9952). As a service at depth 3, it is the most likely root cause.",['node-5'],['node disk read I/O consumption'],[1647798275],3973,11721.51,True,[],"{
+  ""component"": ""cartservice2-0"",
+  ""timestamp"": ""2022-03-21 01:30:00"",
+  ""reason"": ""memory usage anomaly"",
+  ""explanation"": ""cartservice2-0 shows elevated memory usage (+1.0207) and working set (+1.9952). As a service at depth 3, it is the most likely root cause.""
+}","=== INCIDENT SUMMARY ===
+Cloudbed: cloudbed-1
+Incident: cloudbed-1_2022-03-21_0130
+Time Window: 2022-03-21 01:30:00 to 2022-03-21 02:00:00
+Services: 40 | Edges: 158 | Traces: 8529
+
+=== TOP SUSPECTS ==",Exp4_ranked_no_shap,B,False
+cloudbed-1_2022-03-21_0200,task_2,shippingservice-1,2022-03-21 02:15:00,container read I/O load,"shippingservice-1 shows elevated container filesystem writes (+0.04 SHAP) and memory failures (+0.03 SHAP). As a leaf service at depth 3, it is the most likely root cause.","['node-5', 'recommendationservice']","['node disk write I/O consumption', 'container process termination']","[1647800098, 1647800799]",3991,49045.48,True,[],"{
+  ""component"": ""shippingservice-1"",
+  ""timestamp"": ""2022-03-21 02:15:00"",
+  ""reason"": ""container read I/O load"",
+  ""explanation"": ""shippingservice-1 shows elevated container filesystem writes (+0.04 SHAP) and memory failures (+0.03 SHAP). As a leaf service at depth 3, it is the most likely root cause.""
+}","=== INCIDENT SUMMARY ===
+Cloudbed: cloudbed-1
+Incident: cloudbed-1_2022-03-21_0200
+Time Window: 2022-03-21 02:00:00 to 2022-03-21 02:30:00
+Services: 40 | Edges: 158 | Traces: 8570
+
+=== TOP SUSPECTS ==",Exp4_ranked_no_shap,B,False
+cloudbed-1_2022-03-21_0300,task_7,recommendationservice2-0,2022-03-21 03:15:00,container CPU throttling,"recommendationservice2-0 shows elevated container CPU throttled seconds (+2.58 SHAP) and periods (+11.52 SHAP). As a leaf service at depth 3, it is the most likely root cause.",['checkoutservice'],['container network packet corruption'],[1647803448],3975,11588.72,True,[],"{
+  ""component"": ""recommendationservice2-0"",
+  ""timestamp"": ""2022-03-21 03:15:00"",
+  ""reason"": ""container CPU throttling"",
+  ""explanation"": ""recommendationservice2-0 shows elevated container CPU throttled seconds (+2.58 SHAP) and periods (+11.52 SHAP). As a leaf service at depth 3, it is the most likely root cause.""
+}","=== INCIDENT SUMMARY ===
+Cloudbed: cloudbed-1
+Incident: cloudbed-1_2022-03-21_0300
+Time Window: 2022-03-21 03:00:00 to 2022-03-21 03:30:00
+Services: 40 | Edges: 158 | Traces: 8553
+
+=== TOP SUSPECTS ==",Exp4_ranked_no_shap,B,False
+cloudbed-1_2022-03-21_0330,task_7,cartservice2-0,2022-03-21 03:30:00,memory mapped file anomaly,"cartservice2-0 shows elevated memory mapped files (+4.44 SHAP) and a peak to mean ratio of 1.0402 for RSS, indicating a potential memory bottleneck.",['node-6'],['node disk write I/O consumption'],[1647805154],3994,48423.62,True,[],"{
+  ""component"": ""cartservice2-0"",
+  ""timestamp"": ""2022-03-21 03:30:00"",
+  ""reason"": ""memory mapped file anomaly"",
+  ""explanation"": ""cartservice2-0 shows elevated memory mapped files (+4.44 SHAP) and a peak to mean ratio of 1.0402 for RSS, indicating a potential memory bottleneck.""
+}","=== INCIDENT SUMMARY ===
+Cloudbed: cloudbed-1
+Incident: cloudbed-1_2022-03-21_0330
+Time Window: 2022-03-21 03:30:00 to 2022-03-21 04:00:00
+Services: 40 | Edges: 158 | Traces: 8531
+
+=== TOP SUSPECTS ==",Exp4_ranked_no_shap,B,False
+cloudbed-1_2022-03-21_0430,task_4,currencyservice2-0,2022-03-21 04:30:00,container memory failures and high CPU usage,"currencyservice2-0 shows elevated container memory failures (+3.41 SHAP) and high CPU usage (+3.44 SHAP). As a service at depth unknown, it is the most likely root cause of the failure.",['cartservice'],['container network packet retransmission'],[1647808364],3984,11871.0,True,[],"{
+  ""component"": ""currencyservice2-0"",
+  ""timestamp"": ""2022-03-21 04:30:00"",
+  ""reason"": ""container memory failures and high CPU usage"",
+  ""explanation"": ""currencyservice2-0 shows elevated container memory failures (+3.41 SHAP) and high CPU usage (+3.44 SHAP). As a service at depth unknown, it is the most likely root cause of the failure.""
+}","=== INCIDENT SUMMARY ===
+Cloudbed: cloudbed-1
+Incident: cloudbed-1_2022-03-21_0430
+Time Window: 2022-03-21 04:30:00 to 2022-03-21 05:00:00
+Services: 40 | Edges: 158 | Traces: 8398
+
+=== TOP SUSPECTS ==",Exp4_ranked_no_shap,B,False
+cloudbed-1_2022-03-21_0530,task_1,cloudbed-1,2022-03-21 05:30:00,unknown root cause occurrence,"The exact time of the root cause occurrence is unknown, but it occurred within the specified time range.",['shippingservice2-0'],['container network packet corruption'],[1647812163],3979,48054.34,False,"[""Predicted component 'cloudbed-1' not found in graph nodes""]","{
+  ""component"": ""cloudbed-1"",
+  ""timestamp"": ""2022-03-21 05:30:00"",
+  ""reason"": ""unknown root cause occurrence"",
+  ""explanation"": ""The exact time of the root cause occurrence is unknown, but it occurred within the specified time range.""
+}","=== INCIDENT SUMMARY ===
+Cloudbed: cloudbed-1
+Incident: cloudbed-1_2022-03-21_0530
+Time Window: 2022-03-21 05:30:00 to 2022-03-21 06:00:00
+Services: 40 | Edges: 158 | Traces: 8541
+
+=== TOP SUSPECTS ==",Exp4_ranked_no_shap,B,False
+cloudbed-1_2022-03-21_0700,task_4,shippingservice-1,2022-03-21 07:15:00,container read I/O load,"shippingservice-1 shows elevated container filesystem writes (+0.04 SHAP) and memory failures (+0.03 SHAP). As a leaf service at depth 3, it is the most likely root cause. The anomaly is consistent with a container read I/O bottleneck.",['adservice2-0'],['container read I/O load'],[1647818816],3978,12502.75,True,[],"{
+  ""component"": ""shippingservice-1"",
+  ""timestamp"": ""2022-03-21 07:15:00"",
+  ""reason"": ""container read I/O load"",
+  ""explanation"": ""shippingservice-1 shows elevated container filesystem writes (+0.04 SHAP) and memory failures (+0.03 SHAP). As a leaf service at depth 3, it is the most likely root cause. The anomaly is consistent with a container read I/O bottleneck.""
+}","=== INCIDENT SUMMARY ===
+Cloudbed: cloudbed-1
+Incident: cloudbed-1_2022-03-21_0700
+Time Window: 2022-03-21 07:00:00 to 2022-03-21 07:30:00
+Services: 30 | Edges: 138 | Traces: 8502
+
+=== TOP SUSPECTS ==",Exp4_ranked_no_shap,B,False
+cloudbed-1_2022-03-21_0730,task_1,shippingservice-1,2022-03-21 07:45:00,container read I/O load,"shippingservice-1 shows elevated container filesystem writes (+0.04 SHAP) and memory failures (+0.03 SHAP). As a leaf service at depth 3, it is the most likely root cause. The anomaly is consistent with a container read I/O bottleneck.","['node-6', 'productcatalogservice-0']","['node disk read I/O consumption', 'container CPU load']","[1647819971, 1647820502]",3986,49015.77,True,[],"{
+  ""component"": ""shippingservice-1"",
+  ""timestamp"": ""2022-03-21 07:45:00"",
+  ""reason"": ""container read I/O load"",
+  ""explanation"": ""shippingservice-1 shows elevated container filesystem writes (+0.04 SHAP) and memory failures (+0.03 SHAP). As a leaf service at depth 3, it is the most likely root cause. The anomaly is consistent with a container read I/O bottleneck.""
+}","=== INCIDENT SUMMARY ===
+Cloudbed: cloudbed-1
+Incident: cloudbed-1_2022-03-21_0730
+Time Window: 2022-03-21 07:30:00 to 2022-03-21 08:00:00
+Services: 30 | Edges: 138 | Traces: 8551
+
+=== TOP SUSPECTS ==",Exp4_ranked_no_shap,B,False

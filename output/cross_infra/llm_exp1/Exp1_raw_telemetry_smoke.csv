@@ -1,0 +1,45 @@
+incident_id,task_type,predicted_component,predicted_timestamp,predicted_reason,explanation,ground_truth_components,ground_truth_reasons,ground_truth_timestamps,tokens_used,latency_ms,valid,validation_errors,raw_response,context_snippet,experiment,cloudbed
+cloudbed-1_2022-03-20_0830,task_2,adservice-grpc,2022-03-20 08:30:00,java_nio_BufferPool_TotalCapacity.direct,"adservice-grpc shows consistently high java_nio_BufferPool_TotalCapacity.direct values (57343.0), indicating a potential memory bottleneck.","['adservice', 'cartservice']","['container network latency', 'container network latency']","[1647737329, 1647736751]",1661,10946.71,False,"[""Predicted component 'adservice-grpc' not found in graph nodes""]","{
+  ""component"": ""adservice-grpc"",
+  ""timestamp"": ""2022-03-20 08:30:00"",
+  ""reason"": ""java_nio_BufferPool_TotalCapacity.direct"",
+  ""explanation"": ""adservice-grpc shows consistently high java_nio_BufferPool_TotalCapacity.direct values (57343.0), indicating a potential memory bottleneck.""
+}","Cloudbed: cloudbed-1
+Time Window: 1647734400 to 1647738000
+
+--- Service Metrics ---
+  adservice-grpc: rr=100.0, sr=100.0, mrt=2.4106741573065102ms, count=89
+  adservice-grpc: rr=100.0, sr=100.0, mrt=2",Exp1_raw_telemetry,cloudbed-1
+cloudbed-1_2022-03-20_0900,task_6,adservice-grpc,2022-03-20 09:23:41,java_nio_BufferPool_TotalCapacity.direct,"adservice-grpc shows consistently high java_nio_BufferPool_TotalCapacity direct values (+57343.0), indicating a potential memory bottleneck or inefficient buffer usage.",['shippingservice-1'],['container read I/O load'],[1647738546],1719,4300.39,False,"[""Predicted component 'adservice-grpc' not found in graph nodes""]","{
+  ""component"": ""adservice-grpc"",
+  ""timestamp"": ""2022-03-20 09:23:41"",
+  ""reason"": ""java_nio_BufferPool_TotalCapacity.direct"",
+  ""explanation"": ""adservice-grpc shows consistently high java_nio_BufferPool_TotalCapacity direct values (+57343.0), indicating a potential memory bottleneck or inefficient buffer usage.""
+}","Cloudbed: cloudbed-1
+Time Window: 1647736200 to 1647739800
+
+--- Service Metrics ---
+  adservice-grpc: rr=100.0, sr=100.0, mrt=2.5488235294216257ms, count=85
+  adservice-grpc: rr=100.0, sr=100.0, mrt=2",Exp1_raw_telemetry,cloudbed-1
+cloudbed-2_2022-03-20_0830,task_3,adservice-0,2022-03-20 00:00:53,NullPointerException,"The adservice-0 instance experienced a NullPointerException, indicating a programming error. This is likely the root cause of the incident.","['recommendationservice2-0', 'node-6']","['container write I/O load', 'node CPU load']","[1647736507, 1647737295]",1774,4210.24,False,['Predicted timestamp 2022-03-20 00:00:53 is outside incident window (1647736200 - 1647738000)'],"{
+  ""component"": ""adservice-0"",
+  ""timestamp"": ""2022-03-20 00:00:53"",
+  ""reason"": ""NullPointerException"",
+  ""explanation"": ""The adservice-0 instance experienced a NullPointerException, indicating a programming error. This is likely the root cause of the incident.""
+}","Cloudbed: cloudbed-2
+Time Window: 1647734400 to 1647738000
+
+--- Service Metrics ---
+  adservice-grpc: rr=100.0, sr=39.473684210526315, mrt=2.314473684210067ms, count=76
+  adservice-grpc: rr=100.0, sr=",Exp1_raw_telemetry,cloudbed-2
+cloudbed-2_2022-03-20_0900,task_2,currencyservice-1,2022-03-20 09:06:06,container memory consumption,"currencyservice-1 shows elevated container memory usage, with multiple instances experiencing high memory consumption. As a leaf service at depth 3, it is the most likely root cause.",['cartservice2-0'],['container memory load'],[1647739015],1786,4308.73,True,[],"{
+  ""component"": ""currencyservice-1"",
+  ""timestamp"": ""2022-03-20 09:06:06"",
+  ""reason"": ""container memory consumption"",
+  ""explanation"": ""currencyservice-1 shows elevated container memory usage, with multiple instances experiencing high memory consumption. As a leaf service at depth 3, it is the most likely root cause.""
+}","Cloudbed: cloudbed-2
+Time Window: 1647736200 to 1647739800
+
+--- Service Metrics ---
+  adservice-grpc: rr=100.0, sr=47.22222222222222, mrt=2.1874999999991918ms, count=72
+  adservice-grpc: rr=100.0, sr=",Exp1_raw_telemetry,cloudbed-2

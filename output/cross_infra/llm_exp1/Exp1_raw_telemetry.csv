@@ -1,0 +1,815 @@
+incident_id,task_type,predicted_component,predicted_timestamp,predicted_reason,explanation,ground_truth_components,ground_truth_reasons,ground_truth_timestamps,tokens_used,latency_ms,valid,validation_errors,raw_response,context_snippet,experiment,cloudbed
+cloudbed-1_2022-03-20_0830,task_2,adservice-grpc,2022-03-20 08:30:00,java_nio_BufferPool_TotalCapacity.direct,"adservice-grpc shows consistently high java_nio_BufferPool_TotalCapacity.direct values (57343.0), indicating a potential memory bottleneck or inefficient buffer usage.","['adservice', 'cartservice']","['container network latency', 'container network latency']","[1647737329, 1647736751]",1661,3282.65,False,"[""Predicted component 'adservice-grpc' not found in graph nodes""]","{
+  ""component"": ""adservice-grpc"",
+  ""timestamp"": ""2022-03-20 08:30:00"",
+  ""reason"": ""java_nio_BufferPool_TotalCapacity.direct"",
+  ""explanation"": ""adservice-grpc shows consistently high java_nio_BufferPool_TotalCapacity.direct values (57343.0), indicating a potential memory bottleneck or inefficient buffer usage.""
+}","Cloudbed: cloudbed-1
+Time Window: 1647734400 to 1647738000
+
+--- Service Metrics ---
+  adservice-grpc: rr=100.0, sr=100.0, mrt=2.4106741573065102ms, count=89
+  adservice-grpc: rr=100.0, sr=100.0, mrt=2",Exp1_raw_telemetry,cloudbed-1
+cloudbed-1_2022-03-20_0900,task_6,adservice-grpc,2022-03-20 09:23:41,java_nio_BufferPool_TotalCapacity.direct,"adservice-grpc shows consistently high java_nio_BufferPool_TotalCapacity direct values (+57343.0), indicating a potential memory bottleneck or inefficient buffer usage.",['shippingservice-1'],['container read I/O load'],[1647738546],1719,3277.9,False,"[""Predicted component 'adservice-grpc' not found in graph nodes""]","{
+  ""component"": ""adservice-grpc"",
+  ""timestamp"": ""2022-03-20 09:23:41"",
+  ""reason"": ""java_nio_BufferPool_TotalCapacity.direct"",
+  ""explanation"": ""adservice-grpc shows consistently high java_nio_BufferPool_TotalCapacity direct values (+57343.0), indicating a potential memory bottleneck or inefficient buffer usage.""
+}","Cloudbed: cloudbed-1
+Time Window: 1647736200 to 1647739800
+
+--- Service Metrics ---
+  adservice-grpc: rr=100.0, sr=100.0, mrt=2.5488235294216257ms, count=85
+  adservice-grpc: rr=100.0, sr=100.0, mrt=2",Exp1_raw_telemetry,cloudbed-1
+cloudbed-1_2022-03-20_0930,task_1,adservice-grpc,2022-03-20 09:30:00,container CPU load,"adservice-grpc shows elevated mrt values (+0.04 SHAP) and is a leaf service at depth 1, indicating it is the most likely root cause. The anomaly is consistent with a container CPU bottleneck.",['emailservice-0'],['container read I/O load'],[1647741299],1678,4327.38,False,"[""Predicted component 'adservice-grpc' not found in graph nodes""]","{
+  ""component"": ""adservice-grpc"",
+  ""timestamp"": ""2022-03-20 09:30:00"",
+  ""reason"": ""container CPU load"",
+  ""explanation"": ""adservice-grpc shows elevated mrt values (+0.04 SHAP) and is a leaf service at depth 1, indicating it is the most likely root cause. The anomaly is consistent with a container CPU bottleneck.""
+}","Cloudbed: cloudbed-1
+Time Window: 1647738000 to 1647741600
+
+--- Service Metrics ---
+  adservice-grpc: rr=100.0, sr=100.0, mrt=2.474999999992724ms, count=80
+  adservice-grpc: rr=100.0, sr=100.0, mrt=2.",Exp1_raw_telemetry,cloudbed-1
+cloudbed-1_2022-03-20_1000,task_1,adservice-grpc,2022-03-20 09:29:06,container CPU load,"adservice-grpc shows elevated mrt values (+0.04 SHAP) and is a leaf service at depth 3, indicating a container CPU bottleneck.",['node-1'],['node memory consumption'],[1647743133],1655,4028.6,False,"[""Predicted component 'adservice-grpc' not found in graph nodes"", 'Predicted timestamp 2022-03-20 09:29:06 is outside incident window (1647741600 - 1647743400)']","{
+  ""component"": ""adservice-grpc"",
+  ""timestamp"": ""2022-03-20 09:29:06"",
+  ""reason"": ""container CPU load"",
+  ""explanation"": ""adservice-grpc shows elevated mrt values (+0.04 SHAP) and is a leaf service at depth 3, indicating a container CPU bottleneck.""
+}","Cloudbed: cloudbed-1
+Time Window: 1647739800 to 1647743400
+
+--- Service Metrics ---
+  adservice-grpc: rr=100.0, sr=100.0, mrt=2.515527950307667ms, count=161
+  adservice-grpc: rr=100.0, sr=100.0, mrt=2",Exp1_raw_telemetry,cloudbed-1
+cloudbed-1_2022-03-20_1030,task_6,adservice-grpc,2022-03-20 10:30:37,java_nio_BufferPool_TotalCapacity.direct,"adservice-grpc shows consistently high java_nio_BufferPool_TotalCapacity.direct values (+57343.0), indicating a potential memory bottleneck or inefficient buffer usage.",['node-1'],['node memory consumption'],[1647744727],1690,4352.68,False,"[""Predicted component 'adservice-grpc' not found in graph nodes""]","{
+  ""component"": ""adservice-grpc"",
+  ""timestamp"": ""2022-03-20 10:30:37"",
+  ""reason"": ""java_nio_BufferPool_TotalCapacity.direct"",
+  ""explanation"": ""adservice-grpc shows consistently high java_nio_BufferPool_TotalCapacity.direct values (+57343.0), indicating a potential memory bottleneck or inefficient buffer usage.""
+}","Cloudbed: cloudbed-1
+Time Window: 1647741600 to 1647745200
+
+--- Service Metrics ---
+  adservice-grpc: rr=100.0, sr=100.0, mrt=2.515527950307667ms, count=161
+  adservice-grpc: rr=100.0, sr=100.0, mrt=2",Exp1_raw_telemetry,cloudbed-1
+cloudbed-1_2022-03-20_1100,task_3,adservice-grpc,2022-03-20 11:10:45,high request latency,"adservice-grpc shows consistently high mean response time (mrt) across multiple requests, indicating a potential bottleneck or issue within the service. As a leaf service at depth 1, it is likely the root cause of the incident.",['shippingservice-1'],['container memory load'],[1647746396],1745,4416.02,False,"[""Predicted component 'adservice-grpc' not found in graph nodes""]","{
+  ""component"": ""adservice-grpc"",
+  ""timestamp"": ""2022-03-20 11:10:45"",
+  ""reason"": ""high request latency"",
+  ""explanation"": ""adservice-grpc shows consistently high mean response time (mrt) across multiple requests, indicating a potential bottleneck or issue within the service. As a leaf service at depth 1, it is likely the root cause of the incident.""
+}","Cloudbed: cloudbed-1
+Time Window: 1647743400 to 1647747000
+
+--- Service Metrics ---
+  adservice-grpc: rr=100.0, sr=100.0, mrt=2.50204678362968ms, count=171
+  adservice-grpc: rr=100.0, sr=100.0, mrt=2.",Exp1_raw_telemetry,cloudbed-1
+cloudbed-1_2022-03-20_1130,task_2,adservice-grpc,2022-03-20 11:30:00,container CPU load,"adservice-grpc shows elevated mean response time (mrt) across multiple requests, indicating a potential bottleneck. As a leaf service at depth 1, it is the most likely root cause.",['recommendationservice'],['container network packet corruption'],[1647747326],1721,4300.38,False,"[""Predicted component 'adservice-grpc' not found in graph nodes""]","{
+  ""component"": ""adservice-grpc"",
+  ""timestamp"": ""2022-03-20 11:30:00"",
+  ""reason"": ""container CPU load"",
+  ""explanation"": ""adservice-grpc shows elevated mean response time (mrt) across multiple requests, indicating a potential bottleneck. As a leaf service at depth 1, it is the most likely root cause.""
+}","Cloudbed: cloudbed-1
+Time Window: 1647745200 to 1647748800
+
+--- Service Metrics ---
+  adservice-grpc: rr=100.0, sr=100.0, mrt=2.439999999999002ms, count=210
+  adservice-grpc: rr=100.0, sr=100.0, mrt=2",Exp1_raw_telemetry,cloudbed-1
+cloudbed-1_2022-03-20_1200,task_6,adservice-grpc,2022-03-20 12:00:05,high latency and increased request count,"The adservice-grpc service shows consistently high latency (mrt) across multiple requests, with some instances exceeding 2.5ms. Additionally, the request count is elevated, indicating a potential bottleneck or resource contention issue.","['node-1', 'recommendationservice']","['node disk read I/O consumption', 'container CPU load']","[1647749271, 1647749457]",1790,4522.21,False,"[""Predicted component 'adservice-grpc' not found in graph nodes""]","{
+  ""component"": ""adservice-grpc"",
+  ""timestamp"": ""2022-03-20 12:00:05"",
+  ""reason"": ""high latency and increased request count"",
+  ""explanation"": ""The adservice-grpc service shows consistently high latency (mrt) across multiple requests, with some instances exceeding 2.5ms. Additionally, the request count is elevated, indicating a potential bottleneck or resource contention issue.""
+}","Cloudbed: cloudbed-1
+Time Window: 1647747000 to 1647750600
+
+--- Service Metrics ---
+  adservice-grpc: rr=100.0, sr=100.0, mrt=2.545882352941907ms, count=255
+  adservice-grpc: rr=100.0, sr=100.0, mrt=2",Exp1_raw_telemetry,cloudbed-1
+cloudbed-1_2022-03-20_1300,task_5,currencyservice-2,2022-03-20 13:29:06,java_nio_BufferPool_TotalCapacity.direct,"currencyservice-2 shows elevated java_nio_BufferPool_TotalCapacity direct (+57343.0), indicating a potential memory bottleneck.",['node-2'],['node disk write I/O consumption'],[1647753199],1672,4054.65,True,[],"{
+  ""component"": ""currencyservice-2"",
+  ""timestamp"": ""2022-03-20 13:29:06"",
+  ""reason"": ""java_nio_BufferPool_TotalCapacity.direct"",
+  ""explanation"": ""currencyservice-2 shows elevated java_nio_BufferPool_TotalCapacity direct (+57343.0), indicating a potential memory bottleneck.""
+}","Cloudbed: cloudbed-1
+Time Window: 1647750600 to 1647754200
+
+--- Service Metrics ---
+  adservice-grpc: rr=100.0, sr=100.0, mrt=2.523922413793806ms, count=232
+  adservice-grpc: rr=100.0, sr=100.0, mrt=2",Exp1_raw_telemetry,cloudbed-1
+cloudbed-1_2022-03-20_1330,task_1,adservice-grpc,2022-03-20 13:30:00,container CPU load,"adservice-grpc shows elevated mean response time (mrt) across multiple metrics, indicating a potential container CPU bottleneck. As an entry-point service with high edge error rates (>1%), it is likely the root cause of the incident.","['node-4', 'node-6']","['node CPU load', 'node CPU load']","[1647754788, 1647755511]",1675,4466.72,False,"[""Predicted component 'adservice-grpc' not found in graph nodes""]","{
+  ""component"": ""adservice-grpc"",
+  ""timestamp"": ""2022-03-20 13:30:00"",
+  ""reason"": ""container CPU load"",
+  ""explanation"": ""adservice-grpc shows elevated mean response time (mrt) across multiple metrics, indicating a potential container CPU bottleneck. As an entry-point service with high edge error rates (>1%), it is likely the root cause of the incident.""
+}","Cloudbed: cloudbed-1
+Time Window: 1647752400 to 1647756000
+
+--- Service Metrics ---
+  adservice-grpc: rr=100.0, sr=100.0, mrt=2.523922413793806ms, count=232
+  adservice-grpc: rr=100.0, sr=100.0, mrt=2",Exp1_raw_telemetry,cloudbed-1
+cloudbed-1_2022-03-20_1400,task_1,adservice-grpc,2022-03-20 14:15:02,container CPU load,"adservice-grpc shows elevated mrt values (+0.04 SHAP) and is a leaf service at depth 1, indicating it is the most likely root cause. The anomaly is consistent with a container CPU bottleneck.","['shippingservice', 'recommendationservice2-0']","['container CPU load', 'container process termination']","[1647757395, 1647756886]",1667,4581.47,False,"[""Predicted component 'adservice-grpc' not found in graph nodes""]","{
+  ""component"": ""adservice-grpc"",
+  ""timestamp"": ""2022-03-20 14:15:02"",
+  ""reason"": ""container CPU load"",
+  ""explanation"": ""adservice-grpc shows elevated mrt values (+0.04 SHAP) and is a leaf service at depth 1, indicating it is the most likely root cause. The anomaly is consistent with a container CPU bottleneck.""
+}","Cloudbed: cloudbed-1
+Time Window: 1647754200 to 1647757800
+
+--- Service Metrics ---
+  adservice-grpc: rr=100.0, sr=100.0, mrt=2.654525862066356ms, count=232
+  adservice-grpc: rr=100.0, sr=100.0, mrt=2",Exp1_raw_telemetry,cloudbed-1
+cloudbed-1_2022-03-20_1500,task_2,adservice-grpc,2022-03-20 15:10:00,container CPU load,"adservice-grpc shows consistently high mean response times (mrt) across multiple measurements, indicating a potential bottleneck. As a leaf service at depth 1, it is the most likely root cause.",['shippingservice'],['container process termination'],[1647761243],1710,4229.72,False,"[""Predicted component 'adservice-grpc' not found in graph nodes""]","{
+  ""component"": ""adservice-grpc"",
+  ""timestamp"": ""2022-03-20 15:10:00"",
+  ""reason"": ""container CPU load"",
+  ""explanation"": ""adservice-grpc shows consistently high mean response times (mrt) across multiple measurements, indicating a potential bottleneck. As a leaf service at depth 1, it is the most likely root cause.""
+}","Cloudbed: cloudbed-1
+Time Window: 1647757800 to 1647761400
+
+--- Service Metrics ---
+  adservice-grpc: rr=100.0, sr=100.0, mrt=2.498132780086079ms, count=241
+  adservice-grpc: rr=100.0, sr=100.0, mrt=2",Exp1_raw_telemetry,cloudbed-1
+cloudbed-1_2022-03-20_1600,task_2,adservice-grpc,2022-03-20 16:15:51,container CPU load,"adservice-grpc shows elevated mean response time (mrt) across multiple metrics, indicating a potential bottleneck. As a leaf service at depth 1, it is the most likely root cause.",['shippingservice-1'],['container network packet retransmission'],[1647763803],1729,4266.34,False,"[""Predicted component 'adservice-grpc' not found in graph nodes""]","{
+  ""component"": ""adservice-grpc"",
+  ""timestamp"": ""2022-03-20 16:15:51"",
+  ""reason"": ""container CPU load"",
+  ""explanation"": ""adservice-grpc shows elevated mean response time (mrt) across multiple metrics, indicating a potential bottleneck. As a leaf service at depth 1, it is the most likely root cause.""
+}","Cloudbed: cloudbed-1
+Time Window: 1647761400 to 1647765000
+
+--- Service Metrics ---
+  adservice-grpc: rr=100.0, sr=100.0, mrt=2.445333333333126ms, count=225
+  adservice-grpc: rr=100.0, sr=100.0, mrt=2",Exp1_raw_telemetry,cloudbed-1
+cloudbed-1_2022-03-20_1630,task_5,adservice-grpc,2022-03-20 16:35:06,java_nio_BufferPool_TotalCapacity.direct,"adservice-grpc shows consistently high java_nio_BufferPool_TotalCapacity direct values (+57343.0), indicating a potential memory bottleneck or inefficient buffer usage.",['currencyservice-0'],['container network packet corruption'],[1647765104],1653,4187.91,False,"[""Predicted component 'adservice-grpc' not found in graph nodes""]","{
+  ""component"": ""adservice-grpc"",
+  ""timestamp"": ""2022-03-20 16:35:06"",
+  ""reason"": ""java_nio_BufferPool_TotalCapacity.direct"",
+  ""explanation"": ""adservice-grpc shows consistently high java_nio_BufferPool_TotalCapacity direct values (+57343.0), indicating a potential memory bottleneck or inefficient buffer usage.""
+}","Cloudbed: cloudbed-1
+Time Window: 1647763200 to 1647766800
+
+--- Service Metrics ---
+  adservice-grpc: rr=100.0, sr=100.0, mrt=2.5218884120145693ms, count=233
+  adservice-grpc: rr=100.0, sr=100.0, mrt=",Exp1_raw_telemetry,cloudbed-1
+cloudbed-1_2022-03-20_1700,task_3,adservice-grpc,2022-03-20 17:14:33,java_nio_BufferPool_TotalCapacity.direct,"adservice-grpc shows consistently high java_nio_BufferPool_TotalCapacity direct values (+57343.0), indicating a potential memory bottleneck or buffer pool exhaustion issue.","['node-4', 'paymentservice']","['node CPU spike', 'container process termination']","[1647767561, 1647768199]",1622,4212.92,False,"[""Predicted component 'adservice-grpc' not found in graph nodes""]","{
+  ""component"": ""adservice-grpc"",
+  ""timestamp"": ""2022-03-20 17:14:33"",
+  ""reason"": ""java_nio_BufferPool_TotalCapacity.direct"",
+  ""explanation"": ""adservice-grpc shows consistently high java_nio_BufferPool_TotalCapacity direct values (+57343.0), indicating a potential memory bottleneck or buffer pool exhaustion issue.""
+}","Cloudbed: cloudbed-1
+Time Window: 1647765000 to 1647768600
+
+--- Service Metrics ---
+  adservice-grpc: rr=100.0, sr=100.0, mrt=2.6694444444461074ms, count=252
+  adservice-grpc: rr=100.0, sr=100.0, mrt=",Exp1_raw_telemetry,cloudbed-1
+cloudbed-1_2022-03-20_1730,task_1,adservice-grpc,2022-03-20 17:30:00,high request latency,"adservice-grpc shows consistently high mean response time (mrt) across multiple requests, indicating a potential bottleneck or issue within the service. As an entry-point service, it is likely to be a root cause of the system failure.",['node-5'],['node disk write I/O consumption'],[1647769222],1705,4446.07,False,"[""Predicted component 'adservice-grpc' not found in graph nodes""]","{
+  ""component"": ""adservice-grpc"",
+  ""timestamp"": ""2022-03-20 17:30:00"",
+  ""reason"": ""high request latency"",
+  ""explanation"": ""adservice-grpc shows consistently high mean response time (mrt) across multiple requests, indicating a potential bottleneck or issue within the service. As an entry-point service, it is likely to be a root cause of the system failure.""
+}","Cloudbed: cloudbed-1
+Time Window: 1647766800 to 1647770400
+
+--- Service Metrics ---
+  adservice-grpc: rr=100.0, sr=100.0, mrt=2.6694444444461074ms, count=252
+  adservice-grpc: rr=100.0, sr=100.0, mrt=",Exp1_raw_telemetry,cloudbed-1
+cloudbed-1_2022-03-20_1800,task_2,adservice-grpc,2022-03-20 18:15:08,java_nio_BufferPool_TotalCapacity.direct,"The adservice-grpc service shows consistently high java_nio_BufferPool_TotalCapacity.direct values (57343.0), indicating a potential memory or buffer pool issue. As the leaf service with the highest SHAP value, it is likely the root cause of the incident.","['paymentservice', 'emailservice']","['container memory load', 'container network packet corruption']","[1647770808, 1647771846]",1583,4710.2,False,"[""Predicted component 'adservice-grpc' not found in graph nodes""]","{
+  ""component"": ""adservice-grpc"",
+  ""timestamp"": ""2022-03-20 18:15:08"",
+  ""reason"": ""java_nio_BufferPool_TotalCapacity.direct"",
+  ""explanation"": ""The adservice-grpc service shows consistently high java_nio_BufferPool_TotalCapacity.direct values (57343.0), indicating a potential memory or buffer pool issue. As the leaf service with the highest SHAP value, it is likely the root cause of the incident.""
+}","Cloudbed: cloudbed-1
+Time Window: 1647768600 to 1647772200
+
+--- Service Metrics ---
+  adservice-grpc: rr=100.0, sr=100.0, mrt=2.676628352488994ms, count=261
+  adservice-grpc: rr=100.0, sr=100.0, mrt=2",Exp1_raw_telemetry,cloudbed-1
+cloudbed-1_2022-03-20_1900,task_6,adservice-grpc,2022-03-20 19:28:48,java_nio_BufferPool_TotalCapacity.direct,"adservice-grpc shows elevated java_nio_BufferPool_TotalCapacity direct (+57343.0) at depth 3, indicating a potential memory bottleneck.",['frontend-2'],['container network packet retransmission'],[1647774333],1699,4122.3,False,"[""Predicted component 'adservice-grpc' not found in graph nodes""]","{
+  ""component"": ""adservice-grpc"",
+  ""timestamp"": ""2022-03-20 19:28:48"",
+  ""reason"": ""java_nio_BufferPool_TotalCapacity.direct"",
+  ""explanation"": ""adservice-grpc shows elevated java_nio_BufferPool_TotalCapacity direct (+57343.0) at depth 3, indicating a potential memory bottleneck.""
+}","Cloudbed: cloudbed-1
+Time Window: 1647772200 to 1647775800
+
+--- Service Metrics ---
+  adservice-grpc: rr=100.0, sr=100.0, mrt=2.5349498327781ms, count=299
+  adservice-grpc: rr=100.0, sr=100.0, mrt=2.5",Exp1_raw_telemetry,cloudbed-1
+cloudbed-1_2022-03-20_1930,task_6,adservice-grpc,2022-03-20 19:30:00,container CPU load,"adservice-grpc shows elevated mean response time (mrt) across multiple instances, indicating a potential bottleneck. As a leaf service at depth 1, it is the most likely root cause.",['node-4'],['node disk read I/O consumption'],[1647776146],1706,4166.73,False,"[""Predicted component 'adservice-grpc' not found in graph nodes""]","{
+  ""component"": ""adservice-grpc"",
+  ""timestamp"": ""2022-03-20 19:30:00"",
+  ""reason"": ""container CPU load"",
+  ""explanation"": ""adservice-grpc shows elevated mean response time (mrt) across multiple instances, indicating a potential bottleneck. As a leaf service at depth 1, it is the most likely root cause.""
+}","Cloudbed: cloudbed-1
+Time Window: 1647774000 to 1647777600
+
+--- Service Metrics ---
+  adservice-grpc: rr=100.0, sr=100.0, mrt=2.5349498327781ms, count=299
+  adservice-grpc: rr=100.0, sr=100.0, mrt=2.5",Exp1_raw_telemetry,cloudbed-1
+cloudbed-1_2022-03-20_2000,task_6,adservice-grpc,2022-03-20 20:15:25,high latency and increased request count,"The adservice-grpc service shows consistently high latency (mrt) and a large number of requests, indicating a potential bottleneck or overload. As the leaf service with the highest edge error rate (>1%), it is likely the root cause of the incident.",['shippingservice2-0'],['container CPU load'],[1647778982],1726,4820.19,False,"[""Predicted component 'adservice-grpc' not found in graph nodes""]","{
+  ""component"": ""adservice-grpc"",
+  ""timestamp"": ""2022-03-20 20:15:25"",
+  ""reason"": ""high latency and increased request count"",
+  ""explanation"": ""The adservice-grpc service shows consistently high latency (mrt) and a large number of requests, indicating a potential bottleneck or overload. As the leaf service with the highest edge error rate (>1%), it is likely the root cause of the incident.""
+}","Cloudbed: cloudbed-1
+Time Window: 1647775800 to 1647779400
+
+--- Service Metrics ---
+  adservice-grpc: rr=100.0, sr=100.0, mrt=2.5583050847448154ms, count=295
+  adservice-grpc: rr=100.0, sr=100.0, mrt=",Exp1_raw_telemetry,cloudbed-1
+cloudbed-1_2022-03-20_2100,task_5,adservice-grpc,2022-03-20 21:14:58,java_nio_BufferPool_TotalCapacity.direct,"adservice-grpc shows elevated java_nio_BufferPool_TotalCapacity direct (+57343.0), indicating a potential memory bottleneck.",['emailservice'],['container packet loss'],[1647782181],1648,4011.34,False,"[""Predicted component 'adservice-grpc' not found in graph nodes""]","{
+  ""component"": ""adservice-grpc"",
+  ""timestamp"": ""2022-03-20 21:14:58"",
+  ""reason"": ""java_nio_BufferPool_TotalCapacity.direct"",
+  ""explanation"": ""adservice-grpc shows elevated java_nio_BufferPool_TotalCapacity direct (+57343.0), indicating a potential memory bottleneck.""
+}","Cloudbed: cloudbed-1
+Time Window: 1647779400 to 1647783000
+
+--- Service Metrics ---
+  adservice-grpc: rr=100.0, sr=100.0, mrt=2.6467289719665335ms, count=214
+  adservice-grpc: rr=100.0, sr=100.0, mrt=",Exp1_raw_telemetry,cloudbed-1
+cloudbed-1_2022-03-20_2130,task_4,adservice-grpc,2022-03-20 21:36:38,container CPU load,"adservice-grpc shows elevated mean response time (mrt) across multiple requests, indicating a potential bottleneck. As a leaf service at depth 1, it is the most likely root cause.","['cartservice-0', 'node-1']","['container memory load', 'node disk space consumption']","[1647783016, 1647784337]",1677,4195.43,False,"[""Predicted component 'adservice-grpc' not found in graph nodes""]","{
+  ""component"": ""adservice-grpc"",
+  ""timestamp"": ""2022-03-20 21:36:38"",
+  ""reason"": ""container CPU load"",
+  ""explanation"": ""adservice-grpc shows elevated mean response time (mrt) across multiple requests, indicating a potential bottleneck. As a leaf service at depth 1, it is the most likely root cause.""
+}","Cloudbed: cloudbed-1
+Time Window: 1647781200 to 1647784800
+
+--- Service Metrics ---
+  adservice-grpc: rr=100.0, sr=100.0, mrt=2.6467289719665335ms, count=214
+  adservice-grpc: rr=100.0, sr=100.0, mrt=",Exp1_raw_telemetry,cloudbed-1
+cloudbed-1_2022-03-20_2200,task_6,adservice-grpc,2022-03-20 22:14:00,container CPU load,"adservice-grpc shows consistently high mean response times (mrt) across multiple requests, indicating a potential bottleneck. As a leaf service at depth 3, it is the most likely root cause.",['frontend-1'],['container network latency'],[1647784872],1685,4192.8,False,"[""Predicted component 'adservice-grpc' not found in graph nodes""]","{
+  ""component"": ""adservice-grpc"",
+  ""timestamp"": ""2022-03-20 22:14:00"",
+  ""reason"": ""container CPU load"",
+  ""explanation"": ""adservice-grpc shows consistently high mean response times (mrt) across multiple requests, indicating a potential bottleneck. As a leaf service at depth 3, it is the most likely root cause.""
+}","Cloudbed: cloudbed-1
+Time Window: 1647783000 to 1647786600
+
+--- Service Metrics ---
+  adservice-grpc: rr=100.0, sr=100.0, mrt=2.532812500005093ms, count=64
+  adservice-grpc: rr=100.0, sr=100.0, mrt=2.",Exp1_raw_telemetry,cloudbed-1
+cloudbed-1_2022-03-20_2230,task_3,adservice-grpc,2022-03-20 22:30:00,high request latency,"The adservice-grpc service shows consistently high request latencies (mrt) across multiple requests, indicating a potential bottleneck or issue within the service. As a leaf service at depth 1, it is likely the root cause of the failure.",['node-3'],['node disk read I/O consumption'],[1647788164],1733,4505.64,False,"[""Predicted component 'adservice-grpc' not found in graph nodes""]","{
+  ""component"": ""adservice-grpc"",
+  ""timestamp"": ""2022-03-20 22:30:00"",
+  ""reason"": ""high request latency"",
+  ""explanation"": ""The adservice-grpc service shows consistently high request latencies (mrt) across multiple requests, indicating a potential bottleneck or issue within the service. As a leaf service at depth 1, it is likely the root cause of the failure.""
+}","Cloudbed: cloudbed-1
+Time Window: 1647784800 to 1647788400
+
+--- Service Metrics ---
+  adservice-grpc: rr=100.0, sr=100.0, mrt=2.532812500005093ms, count=64
+  adservice-grpc: rr=100.0, sr=100.0, mrt=2.",Exp1_raw_telemetry,cloudbed-1
+cloudbed-1_2022-03-20_2300,task_7,adservice-grpc,2022-03-20 23:00:02,container CPU load,"adservice-grpc shows consistently high mean response times (mrt) across multiple requests, indicating a potential bottleneck. As an entry-point service with no propagation paths, it is likely the root cause of the failure.",['checkoutservice-2'],['container memory load'],[1647788966],1714,4469.16,False,"[""Predicted component 'adservice-grpc' not found in graph nodes""]","{
+  ""component"": ""adservice-grpc"",
+  ""timestamp"": ""2022-03-20 23:00:02"",
+  ""reason"": ""container CPU load"",
+  ""explanation"": ""adservice-grpc shows consistently high mean response times (mrt) across multiple requests, indicating a potential bottleneck. As an entry-point service with no propagation paths, it is likely the root cause of the failure.""
+}","Cloudbed: cloudbed-1
+Time Window: 1647786600 to 1647790200
+
+--- Service Metrics ---
+  adservice-grpc: rr=100.0, sr=100.0, mrt=2.3974999999947615ms, count=80
+  adservice-grpc: rr=100.0, sr=100.0, mrt=2",Exp1_raw_telemetry,cloudbed-1
+cloudbed-1_2022-03-21_0030,task_7,adservice-grpc,2022-03-21 00:30:18,java_nio_BufferPool_TotalCapacity.direct,"adservice-grpc shows consistently high java_nio_BufferPool_TotalCapacity.direct values (57343.0), indicating a potential memory bottleneck. As an entry-point service, it is likely the root cause of the issue.",['cartservice'],['container network packet retransmission'],[1647794245],1627,4430.3,False,"[""Predicted component 'adservice-grpc' not found in graph nodes""]","{
+  ""component"": ""adservice-grpc"",
+  ""timestamp"": ""2022-03-21 00:30:18"",
+  ""reason"": ""java_nio_BufferPool_TotalCapacity.direct"",
+  ""explanation"": ""adservice-grpc shows consistently high java_nio_BufferPool_TotalCapacity.direct values (57343.0), indicating a potential memory bottleneck. As an entry-point service, it is likely the root cause of the issue.""
+}","Cloudbed: cloudbed-1
+Time Window: 1647792000 to 1647795600
+
+--- Service Metrics ---
+  adservice-grpc: rr=100.0, sr=100.0, mrt=2.6788659793824032ms, count=97
+  adservice-grpc: rr=100.0, sr=100.0, mrt=2",Exp1_raw_telemetry,cloudbed-1
+cloudbed-1_2022-03-21_0100,task_1,adservice-grpc,2022-03-21 01:23:06,high latency and increased request count,"The adservice-grpc service shows high latency (mrt) and increased request count, indicating a potential bottleneck or issue within the service. As a leaf service at depth 1, it is likely the root cause of the incident.","['cartservice-0', 'productcatalogservice-2']","['container network packet retransmission', 'container read I/O load']","[1647796005, 1647796830]",1757,4621.47,False,"[""Predicted component 'adservice-grpc' not found in graph nodes""]","{
+  ""component"": ""adservice-grpc"",
+  ""timestamp"": ""2022-03-21 01:23:06"",
+  ""reason"": ""high latency and increased request count"",
+  ""explanation"": ""The adservice-grpc service shows high latency (mrt) and increased request count, indicating a potential bottleneck or issue within the service. As a leaf service at depth 1, it is likely the root cause of the incident.""
+}","Cloudbed: cloudbed-1
+Time Window: 1647793800 to 1647797400
+
+--- Service Metrics ---
+  adservice-grpc: rr=100.0, sr=100.0, mrt=2.5731343283533437ms, count=67
+  adservice-grpc: rr=100.0, sr=100.0, mrt=2",Exp1_raw_telemetry,cloudbed-1
+cloudbed-1_2022-03-21_0130,task_5,adservice-grpc,2022-03-21 01:30:00,container CPU load,"adservice-grpc shows elevated mean response time (mrt) across multiple instances, indicating a potential container CPU bottleneck. As an entry-point service with high edge error rates (>1%), it is likely the root cause of the incident.",['node-5'],['node disk read I/O consumption'],[1647798275],1667,4398.17,False,"[""Predicted component 'adservice-grpc' not found in graph nodes""]","{
+  ""component"": ""adservice-grpc"",
+  ""timestamp"": ""2022-03-21 01:30:00"",
+  ""reason"": ""container CPU load"",
+  ""explanation"": ""adservice-grpc shows elevated mean response time (mrt) across multiple instances, indicating a potential container CPU bottleneck. As an entry-point service with high edge error rates (>1%), it is likely the root cause of the incident.""
+}","Cloudbed: cloudbed-1
+Time Window: 1647795600 to 1647799200
+
+--- Service Metrics ---
+  adservice-grpc: rr=100.0, sr=100.0, mrt=2.5731343283533437ms, count=67
+  adservice-grpc: rr=100.0, sr=100.0, mrt=2",Exp1_raw_telemetry,cloudbed-1
+cloudbed-1_2022-03-21_0200,task_2,adservice-grpc,2022-03-21 02:14:01,container CPU load,"adservice-grpc shows elevated mean response time (mrt) across multiple requests, indicating a potential bottleneck. As a leaf service at depth 3, it is the most likely root cause.","['node-5', 'recommendationservice']","['node disk write I/O consumption', 'container process termination']","[1647800098, 1647800799]",1742,4374.96,False,"[""Predicted component 'adservice-grpc' not found in graph nodes""]","{
+  ""component"": ""adservice-grpc"",
+  ""timestamp"": ""2022-03-21 02:14:01"",
+  ""reason"": ""container CPU load"",
+  ""explanation"": ""adservice-grpc shows elevated mean response time (mrt) across multiple requests, indicating a potential bottleneck. As a leaf service at depth 3, it is the most likely root cause.""
+}","Cloudbed: cloudbed-1
+Time Window: 1647797400 to 1647801000
+
+--- Service Metrics ---
+  adservice-grpc: rr=100.0, sr=100.0, mrt=2.6999999999994584ms, count=86
+  adservice-grpc: rr=100.0, sr=100.0, mrt=2",Exp1_raw_telemetry,cloudbed-1
+cloudbed-1_2022-03-21_0300,task_7,adservice-grpc,2022-03-21 03:26:41,container CPU load,"adservice-grpc shows consistently high mean response times (mrt) across multiple requests, indicating a potential bottleneck. As a leaf service at depth 1, it is the most likely root cause.",['checkoutservice'],['container network packet corruption'],[1647803448],1734,4283.69,False,"[""Predicted component 'adservice-grpc' not found in graph nodes""]","{
+  ""component"": ""adservice-grpc"",
+  ""timestamp"": ""2022-03-21 03:26:41"",
+  ""reason"": ""container CPU load"",
+  ""explanation"": ""adservice-grpc shows consistently high mean response times (mrt) across multiple requests, indicating a potential bottleneck. As a leaf service at depth 1, it is the most likely root cause.""
+}","Cloudbed: cloudbed-1
+Time Window: 1647801000 to 1647804600
+
+--- Service Metrics ---
+  adservice-grpc: rr=100.0, sr=100.0, mrt=2.4999999999974962ms, count=93
+  adservice-grpc: rr=100.0, sr=100.0, mrt=2",Exp1_raw_telemetry,cloudbed-1
+cloudbed-1_2022-03-21_0330,task_7,adservice-grpc,2022-03-21 03:59:06,container CPU load,"adservice-grpc shows consistently high request rates (rr=100.0) and low mean response times (mrt), indicating a bottleneck in the service. The anomaly is consistent with a container CPU load issue.",['node-6'],['node disk write I/O consumption'],[1647805154],1728,4389.09,False,"[""Predicted component 'adservice-grpc' not found in graph nodes""]","{
+  ""component"": ""adservice-grpc"",
+  ""timestamp"": ""2022-03-21 03:59:06"",
+  ""reason"": ""container CPU load"",
+  ""explanation"": ""adservice-grpc shows consistently high request rates (rr=100.0) and low mean response times (mrt), indicating a bottleneck in the service. The anomaly is consistent with a container CPU load issue.""
+}","Cloudbed: cloudbed-1
+Time Window: 1647802800 to 1647806400
+
+--- Service Metrics ---
+  adservice-grpc: rr=100.0, sr=98.78048780487805, mrt=14.595731707318208ms, count=82
+  adservice-grpc: rr=100.0, sr=",Exp1_raw_telemetry,cloudbed-1
+cloudbed-1_2022-03-21_0430,task_4,adservice-grpc,2022-03-21 04:32:52,container CPU load,"adservice-grpc shows elevated mean response time (mrt) across multiple instances, indicating a potential bottleneck. As a leaf service at depth 1, it is the most likely root cause.",['cartservice'],['container network packet retransmission'],[1647808364],1700,4203.65,False,"[""Predicted component 'adservice-grpc' not found in graph nodes""]","{
+  ""component"": ""adservice-grpc"",
+  ""timestamp"": ""2022-03-21 04:32:52"",
+  ""reason"": ""container CPU load"",
+  ""explanation"": ""adservice-grpc shows elevated mean response time (mrt) across multiple instances, indicating a potential bottleneck. As a leaf service at depth 1, it is the most likely root cause.""
+}","Cloudbed: cloudbed-1
+Time Window: 1647806400 to 1647810000
+
+--- Service Metrics ---
+  adservice-grpc: rr=100.0, sr=100.0, mrt=2.8645348837165985ms, count=86
+  adservice-grpc: rr=100.0, sr=100.0, mrt=2",Exp1_raw_telemetry,cloudbed-1
+cloudbed-1_2022-03-21_0530,task_1,adservice-grpc,2022-03-21 05:38:23,container CPU load,"adservice-grpc shows elevated mean response time (mrt) across multiple instances, indicating a potential container CPU bottleneck. As an entry-point service with high edge error rates (>1%), it is likely the root cause of the incident.",['shippingservice2-0'],['container network packet corruption'],[1647812163],1750,4617.34,False,"[""Predicted component 'adservice-grpc' not found in graph nodes""]","{
+  ""component"": ""adservice-grpc"",
+  ""timestamp"": ""2022-03-21 05:38:23"",
+  ""reason"": ""container CPU load"",
+  ""explanation"": ""adservice-grpc shows elevated mean response time (mrt) across multiple instances, indicating a potential container CPU bottleneck. As an entry-point service with high edge error rates (>1%), it is likely the root cause of the incident.""
+}","Cloudbed: cloudbed-1
+Time Window: 1647810000 to 1647813600
+
+--- Service Metrics ---
+  adservice-grpc: rr=100.0, sr=100.0, mrt=2.7034722222241623ms, count=72
+  adservice-grpc: rr=100.0, sr=100.0, mrt=2",Exp1_raw_telemetry,cloudbed-1
+cloudbed-1_2022-03-21_0700,task_4,adservice-grpc,2022-03-21 07:22:08,container CPU load,"adservice-grpc shows elevated mean response time (mrt) across multiple metrics, indicating a potential bottleneck. As a leaf service at depth 1, it is the most likely root cause.",['adservice2-0'],['container read I/O load'],[1647818816],1737,4308.48,False,"[""Predicted component 'adservice-grpc' not found in graph nodes""]","{
+  ""component"": ""adservice-grpc"",
+  ""timestamp"": ""2022-03-21 07:22:08"",
+  ""reason"": ""container CPU load"",
+  ""explanation"": ""adservice-grpc shows elevated mean response time (mrt) across multiple metrics, indicating a potential bottleneck. As a leaf service at depth 1, it is the most likely root cause.""
+}","Cloudbed: cloudbed-1
+Time Window: 1647815400 to 1647819000
+
+--- Service Metrics ---
+  adservice-grpc: rr=100.0, sr=100.0, mrt=2.680128205122832ms, count=78
+  adservice-grpc: rr=100.0, sr=100.0, mrt=2.",Exp1_raw_telemetry,cloudbed-1
+cloudbed-1_2022-03-21_0730,task_1,adservice-grpc,2022-03-21 07:34:45,container network receive packets dropped,"adservice-grpc shows elevated mrt values (+0.04 SHAP) and is a leaf service at depth 1, indicating a potential container network issue.","['node-6', 'productcatalogservice-0']","['node disk read I/O consumption', 'container CPU load']","[1647819971, 1647820502]",1702,4089.58,False,"[""Predicted component 'adservice-grpc' not found in graph nodes""]","{
+  ""component"": ""adservice-grpc"",
+  ""timestamp"": ""2022-03-21 07:34:45"",
+  ""reason"": ""container network receive packets dropped"",
+  ""explanation"": ""adservice-grpc shows elevated mrt values (+0.04 SHAP) and is a leaf service at depth 1, indicating a potential container network issue.""
+}","Cloudbed: cloudbed-1
+Time Window: 1647817200 to 1647820800
+
+--- Service Metrics ---
+  adservice-grpc: rr=100.0, sr=100.0, mrt=2.528260869551045ms, count=69
+  adservice-grpc: rr=100.0, sr=100.0, mrt=2.",Exp1_raw_telemetry,cloudbed-1
+cloudbed-2_2022-03-20_0830,task_3,adservice-0,2022-03-20 00:00:53,NullPointerException,"The adservice-0 instance experienced a NullPointerException, indicating a programming error. This is likely the root cause of the incident.","['recommendationservice2-0', 'node-6']","['container write I/O load', 'node CPU load']","[1647736507, 1647737295]",1774,4078.1,False,['Predicted timestamp 2022-03-20 00:00:53 is outside incident window (1647736200 - 1647738000)'],"{
+  ""component"": ""adservice-0"",
+  ""timestamp"": ""2022-03-20 00:00:53"",
+  ""reason"": ""NullPointerException"",
+  ""explanation"": ""The adservice-0 instance experienced a NullPointerException, indicating a programming error. This is likely the root cause of the incident.""
+}","Cloudbed: cloudbed-2
+Time Window: 1647734400 to 1647738000
+
+--- Service Metrics ---
+  adservice-grpc: rr=100.0, sr=39.473684210526315, mrt=2.314473684210067ms, count=76
+  adservice-grpc: rr=100.0, sr=",Exp1_raw_telemetry,cloudbed-2
+cloudbed-2_2022-03-20_0900,task_2,currencyservice-1,2022-03-20 09:06:06,container memory consumption,"currencyservice-1 shows elevated container memory usage, with multiple instances experiencing high memory consumption. As a leaf service at depth 3, it is the most likely root cause.",['cartservice2-0'],['container memory load'],[1647739015],1786,4318.69,True,[],"{
+  ""component"": ""currencyservice-1"",
+  ""timestamp"": ""2022-03-20 09:06:06"",
+  ""reason"": ""container memory consumption"",
+  ""explanation"": ""currencyservice-1 shows elevated container memory usage, with multiple instances experiencing high memory consumption. As a leaf service at depth 3, it is the most likely root cause.""
+}","Cloudbed: cloudbed-2
+Time Window: 1647736200 to 1647739800
+
+--- Service Metrics ---
+  adservice-grpc: rr=100.0, sr=47.22222222222222, mrt=2.1874999999991918ms, count=72
+  adservice-grpc: rr=100.0, sr=",Exp1_raw_telemetry,cloudbed-2
+cloudbed-2_2022-03-20_0930,task_6,adservice-0,2022-03-20 09:13:33,NullPointerException,"The adservice-0 instance experienced a NullPointerException at AdService.java:186, indicating a programming error. This is likely the root cause of the incident.",['productcatalogservice'],['container network packet corruption'],[1647740269],1762,4196.3,False,['Predicted timestamp 2022-03-20 09:13:33 is outside incident window (1647739800 - 1647741600)'],"{
+  ""component"": ""adservice-0"",
+  ""timestamp"": ""2022-03-20 09:13:33"",
+  ""reason"": ""NullPointerException"",
+  ""explanation"": ""The adservice-0 instance experienced a NullPointerException at AdService.java:186, indicating a programming error. This is likely the root cause of the incident.""
+}","Cloudbed: cloudbed-2
+Time Window: 1647738000 to 1647741600
+
+--- Service Metrics ---
+  adservice-grpc: rr=100.0, sr=47.22222222222222, mrt=2.1874999999991918ms, count=72
+  adservice-grpc: rr=100.0, sr=",Exp1_raw_telemetry,cloudbed-2
+cloudbed-2_2022-03-20_1030,task_3,adservice-0,2022-03-20 10:33:57,NullPointerException,"The adservice-0 instance experienced a NullPointerException at hipstershop.AdService.getRandomAds(AdService.java:193), indicating a programming error. This is consistent with the elevated error rates and latency in the adservice-grpc service metrics.","['currencyservice-0', 'node-4']","['container read I/O load', 'node disk read I/O consumption']","[1647743634, 1647744775]",1779,5286.47,True,[],"{
+  ""component"": ""adservice-0"",
+  ""timestamp"": ""2022-03-20 10:33:57"",
+  ""reason"": ""NullPointerException"",
+  ""explanation"": ""The adservice-0 instance experienced a NullPointerException at hipstershop.AdService.getRandomAds(AdService.java:193), indicating a programming error. This is consistent with the elevated error rates and latency in the adservice-grpc service metrics.""
+}","Cloudbed: cloudbed-2
+Time Window: 1647741600 to 1647745200
+
+--- Service Metrics ---
+  adservice-grpc: rr=100.0, sr=57.98816568047337, mrt=2.2979289940833914ms, count=169
+  adservice-grpc: rr=100.0, sr",Exp1_raw_telemetry,cloudbed-2
+cloudbed-2_2022-03-20_1100,task_6,adservice-0,2022-03-20 11:23:57,java.lang.NullPointerException,"The adservice-0 instance experienced a NullPointerException in the getRandomAds method at line 193 of AdService.java, indicating a programming error or data inconsistency. This is consistent with a leaf service experiencing an unexpected failure.","['recommendationservice2-0', 'frontend-0']","['container CPU load', 'container CPU load']","[1647745687, 1647746749]",1787,4538.64,True,[],"{
+  ""component"": ""adservice-0"",
+  ""timestamp"": ""2022-03-20 11:23:57"",
+  ""reason"": ""java.lang.NullPointerException"",
+  ""explanation"": ""The adservice-0 instance experienced a NullPointerException in the getRandomAds method at line 193 of AdService.java, indicating a programming error or data inconsistency. This is consistent with a leaf service experiencing an unexpected failure.""
+}","Cloudbed: cloudbed-2
+Time Window: 1647743400 to 1647747000
+
+--- Service Metrics ---
+  adservice-grpc: rr=100.0, sr=58.791208791208796, mrt=2.274999999999616ms, count=182
+  adservice-grpc: rr=100.0, sr",Exp1_raw_telemetry,cloudbed-2
+cloudbed-2_2022-03-20_1130,task_1,adservice-grpc,2022-03-20 11:45:59,java_nio_BufferPool_TotalCapacity.direct,"adservice-grpc shows consistently high java_nio_BufferPool_TotalCapacity direct values (+57343.0), indicating a potential memory bottleneck.",['adservice-1'],['container network packet retransmission'],[1647748348],1782,4164.5,False,"[""Predicted component 'adservice-grpc' not found in graph nodes""]","{
+  ""component"": ""adservice-grpc"",
+  ""timestamp"": ""2022-03-20 11:45:59"",
+  ""reason"": ""java_nio_BufferPool_TotalCapacity.direct"",
+  ""explanation"": ""adservice-grpc shows consistently high java_nio_BufferPool_TotalCapacity direct values (+57343.0), indicating a potential memory bottleneck.""
+}","Cloudbed: cloudbed-2
+Time Window: 1647745200 to 1647748800
+
+--- Service Metrics ---
+  adservice-grpc: rr=100.0, sr=56.502242152466366, mrt=2.2970852017937218ms, count=223
+  adservice-grpc: rr=100.0, s",Exp1_raw_telemetry,cloudbed-2
+cloudbed-2_2022-03-20_1200,task_5,adservice-1,2022-03-20 12:00:00,java_nio_BufferPool_TotalCapacity.direct load,"adservice-1 shows consistently high java_nio_BufferPool_TotalCapacity.direct values (57343.0), indicating a potential memory or buffer pool issue, which is likely the root cause of the incident.",['currencyservice'],['container read I/O load'],[1647749225],1763,4610.48,True,[],"{
+  ""component"": ""adservice-1"",
+  ""timestamp"": ""2022-03-20 12:00:00"",
+  ""reason"": ""java_nio_BufferPool_TotalCapacity.direct load"",
+  ""explanation"": ""adservice-1 shows consistently high java_nio_BufferPool_TotalCapacity.direct values (57343.0), indicating a potential memory or buffer pool issue, which is likely the root cause of the incident.""
+}","Cloudbed: cloudbed-2
+Time Window: 1647747000 to 1647750600
+
+--- Service Metrics ---
+  adservice-grpc: rr=100.0, sr=56.97674418604651, mrt=2.337790697674509ms, count=258
+  adservice-grpc: rr=100.0, sr=",Exp1_raw_telemetry,cloudbed-2
+cloudbed-2_2022-03-20_1230,task_2,adservice-grpc,2022-03-20 12:30:59,java_nio_BufferPool_TotalCapacity.direct,"adservice-grpc shows consistently high java_nio_BufferPool_TotalCapacity.direct values (+57343.0), indicating a potential memory bottleneck or allocation issue.","['shippingservice', 'node-4']","['container read I/O load', 'node CPU load']","[1647750907, 1647752146]",1792,4148.41,False,"[""Predicted component 'adservice-grpc' not found in graph nodes""]","{
+  ""component"": ""adservice-grpc"",
+  ""timestamp"": ""2022-03-20 12:30:59"",
+  ""reason"": ""java_nio_BufferPool_TotalCapacity.direct"",
+  ""explanation"": ""adservice-grpc shows consistently high java_nio_BufferPool_TotalCapacity.direct values (+57343.0), indicating a potential memory bottleneck or allocation issue.""
+}","Cloudbed: cloudbed-2
+Time Window: 1647748800 to 1647752400
+
+--- Service Metrics ---
+  adservice-grpc: rr=100.0, sr=56.97674418604651, mrt=2.337790697674509ms, count=258
+  adservice-grpc: rr=100.0, sr=",Exp1_raw_telemetry,cloudbed-2
+cloudbed-2_2022-03-20_1300,task_5,adservice-grpc,2022-03-20 13:25:08,high request rate and response time,"adservice-grpc shows consistently high request rates (rr=100.0) and response times (mrt=2.3ms to 2.4ms), indicating a potential bottleneck or overload.",['node-5'],['node disk read I/O consumption'],[1647753141],1832,4689.8,False,"[""Predicted component 'adservice-grpc' not found in graph nodes""]","{
+  ""component"": ""adservice-grpc"",
+  ""timestamp"": ""2022-03-20 13:25:08"",
+  ""reason"": ""high request rate and response time"",
+  ""explanation"": ""adservice-grpc shows consistently high request rates (rr=100.0) and response times (mrt=2.3ms to 2.4ms), indicating a potential bottleneck or overload.""
+}","Cloudbed: cloudbed-2
+Time Window: 1647750600 to 1647754200
+
+--- Service Metrics ---
+  adservice-grpc: rr=100.0, sr=54.807692307692314, mrt=2.319711538461818ms, count=208
+  adservice-grpc: rr=100.0, sr",Exp1_raw_telemetry,cloudbed-2
+cloudbed-2_2022-03-20_1400,task_3,currencyservice-0,2022-03-20 14:23:57,high conversion request rate,"currencyservice-0 shows a high number of conversion requests, with all messages being 'conversion request successful'. This suggests that the service is experiencing a high load due to an external factor, such as a propagation path from another service.","['checkoutservice', 'recommendationservice']","['container read I/O load', 'container network latency']","[1647756782, 1647756033]",1761,4530.65,True,[],"{
+  ""component"": ""currencyservice-0"",
+  ""timestamp"": ""2022-03-20 14:23:57"",
+  ""reason"": ""high conversion request rate"",
+  ""explanation"": ""currencyservice-0 shows a high number of conversion requests, with all messages being 'conversion request successful'. This suggests that the service is experiencing a high load due to an external factor, such as a propagation path from another service.""
+}","Cloudbed: cloudbed-2
+Time Window: 1647754200 to 1647757800
+
+--- Service Metrics ---
+  adservice-grpc: rr=100.0, sr=55.46218487394958, mrt=2.2976890756301542ms, count=238
+  adservice-grpc: rr=100.0, sr",Exp1_raw_telemetry,cloudbed-2
+cloudbed-2_2022-03-20_1430,task_2,adservice-grpc,2022-03-20 14:30:00,high request rate and response time,"adservice-grpc shows consistently high request rates (rr=100.0) and response times (mrt=2.3ms to 2.4ms), indicating a potential bottleneck or overload.",['emailservice-1'],['container write I/O load'],[1647757979],1719,4314.52,False,"[""Predicted component 'adservice-grpc' not found in graph nodes""]","{
+  ""component"": ""adservice-grpc"",
+  ""timestamp"": ""2022-03-20 14:30:00"",
+  ""reason"": ""high request rate and response time"",
+  ""explanation"": ""adservice-grpc shows consistently high request rates (rr=100.0) and response times (mrt=2.3ms to 2.4ms), indicating a potential bottleneck or overload.""
+}","Cloudbed: cloudbed-2
+Time Window: 1647756000 to 1647759600
+
+--- Service Metrics ---
+  adservice-grpc: rr=100.0, sr=54.807692307692314, mrt=2.3382211538466016ms, count=208
+  adservice-grpc: rr=100.0, s",Exp1_raw_telemetry,cloudbed-2
+cloudbed-2_2022-03-20_1500,task_2,adservice-0,2022-03-20 07:25:11,NullPointerException in getAdsByCategory method,"The NullPointerException occurred while executing the runnable io.grpc.internal.ServerImpl$JumpToApplicationThreadServerStreamListener$1HalfC in adservice-0. This is a leaf service at depth 2, indicating it is likely the root cause of the failure.","['checkoutservice-0', 'emailservice']","['container CPU load', 'container network packet retransmission']","[1647759731, 1647761261]",1811,10168.74,False,['Predicted timestamp 2022-03-20 07:25:11 is outside incident window (1647759600 - 1647761400)'],"{
+  ""component"": ""adservice-0"",
+  ""timestamp"": ""2022-03-20 07:25:11"",
+  ""reason"": ""NullPointerException in getAdsByCategory method"",
+  ""explanation"": ""The NullPointerException occurred while executing the runnable io.grpc.internal.ServerImpl$JumpToApplicationThreadServerStreamListener$1HalfC in adservice-0. This is a leaf service at depth 2, indicating it is likely the root cause of the failure.""
+}","Cloudbed: cloudbed-2
+Time Window: 1647757800 to 1647761400
+
+--- Service Metrics ---
+  adservice-grpc: rr=100.0, sr=56.355932203389834, mrt=2.2783898305082775ms, count=236
+  adservice-grpc: rr=100.0, s",Exp1_raw_telemetry,cloudbed-2
+cloudbed-2_2022-03-20_1530,task_3,adservice-0,2022-03-20 07:25:11,NullPointerException in AdService.getAdsByCategory(),"The adservice-0 instance experienced a NullPointerException while executing the getAdsByCategory method, indicating an issue with the service's internal state or data processing. This is consistent with a root cause occurrence at this time.","['node-2', 'node-6']","['node CPU load', 'node CPU spike']","[1647762523, 1647763127]",1798,4600.19,False,['Predicted timestamp 2022-03-20 07:25:11 is outside incident window (1647761400 - 1647763200)'],"{
+  ""component"": ""adservice-0"",
+  ""timestamp"": ""2022-03-20 07:25:11"",
+  ""reason"": ""NullPointerException in AdService.getAdsByCategory()"",
+  ""explanation"": ""The adservice-0 instance experienced a NullPointerException while executing the getAdsByCategory method, indicating an issue with the service's internal state or data processing. This is consistent with a root cause occurrence at this time.""
+}","Cloudbed: cloudbed-2
+Time Window: 1647759600 to 1647763200
+
+--- Service Metrics ---
+  adservice-grpc: rr=100.0, sr=52.60663507109005, mrt=2.388151658767883ms, count=211
+  adservice-grpc: rr=100.0, sr=",Exp1_raw_telemetry,cloudbed-2
+cloudbed-2_2022-03-20_1600,task_6,adservice-grpc,2022-03-20 16:14:09,java_nio_BufferPool_TotalCapacity.direct,"adservice-grpc shows consistently high java_nio_BufferPool_TotalCapacity.direct values (57343.0), indicating a potential memory bottleneck or buffer pool exhaustion issue.",['emailservice-0'],['container network packet retransmission'],[1647764883],1746,4154.57,False,"[""Predicted component 'adservice-grpc' not found in graph nodes""]","{
+  ""component"": ""adservice-grpc"",
+  ""timestamp"": ""2022-03-20 16:14:09"",
+  ""reason"": ""java_nio_BufferPool_TotalCapacity.direct"",
+  ""explanation"": ""adservice-grpc shows consistently high java_nio_BufferPool_TotalCapacity.direct values (57343.0), indicating a potential memory bottleneck or buffer pool exhaustion issue.""
+}","Cloudbed: cloudbed-2
+Time Window: 1647761400 to 1647765000
+
+--- Service Metrics ---
+  adservice-grpc: rr=100.0, sr=53.36134453781513, mrt=2.3151260504201683ms, count=238
+  adservice-grpc: rr=100.0, sr",Exp1_raw_telemetry,cloudbed-2
+cloudbed-2_2022-03-20_1630,task_7,adservice-grpc,2022-03-20 16:35:18,java_nio_BufferPool_TotalCapacity.direct,"adservice-grpc shows consistently high java_nio_BufferPool_TotalCapacity.direct values (57343.0), indicating a potential memory bottleneck. As an entry-point service, it is likely the root cause of the incident.",['cartservice-0'],['container network latency'],[1647766236],1787,4615.68,False,"[""Predicted component 'adservice-grpc' not found in graph nodes""]","{
+  ""component"": ""adservice-grpc"",
+  ""timestamp"": ""2022-03-20 16:35:18"",
+  ""reason"": ""java_nio_BufferPool_TotalCapacity.direct"",
+  ""explanation"": ""adservice-grpc shows consistently high java_nio_BufferPool_TotalCapacity.direct values (57343.0), indicating a potential memory bottleneck. As an entry-point service, it is likely the root cause of the incident.""
+}","Cloudbed: cloudbed-2
+Time Window: 1647763200 to 1647766800
+
+--- Service Metrics ---
+  adservice-grpc: rr=100.0, sr=53.36134453781513, mrt=2.3151260504201683ms, count=238
+  adservice-grpc: rr=100.0, sr",Exp1_raw_telemetry,cloudbed-2
+cloudbed-2_2022-03-20_1730,task_1,currencyservice-2,2022-03-20 17:30:81,high request volume,"currencyservice-2 shows a high number of conversion requests, with multiple logs indicating successful conversions and received requests. This is consistent with a service experiencing high load due to increased traffic.",['adservice2-0'],['container network latency'],[1647769665],1721,4294.1,False,"[""Predicted timestamp '2022-03-20 17:30:81' is not a valid datetime""]","{
+  ""component"": ""currencyservice-2"",
+  ""timestamp"": ""2022-03-20 17:30:81"",
+  ""reason"": ""high request volume"",
+  ""explanation"": ""currencyservice-2 shows a high number of conversion requests, with multiple logs indicating successful conversions and received requests. This is consistent with a service experiencing high load due to increased traffic.""
+}","Cloudbed: cloudbed-2
+Time Window: 1647766800 to 1647770400
+
+--- Service Metrics ---
+  adservice-grpc: rr=100.0, sr=54.0650406504065, mrt=2.3353658536590096ms, count=246
+  adservice-grpc: rr=100.0, sr=",Exp1_raw_telemetry,cloudbed-2
+cloudbed-2_2022-03-20_1830,task_6,adservice-grpc,2022-03-20 18:34:04,high request rate and response time,"adservice-grpc shows consistently high request rates (rr=100.0) and response times (mrt=2.396289752650413ms), indicating a potential bottleneck or overload.",['node-2'],['node disk space consumption'],[1647772907],1759,4282.98,False,"[""Predicted component 'adservice-grpc' not found in graph nodes""]","{
+  ""component"": ""adservice-grpc"",
+  ""timestamp"": ""2022-03-20 18:34:04"",
+  ""reason"": ""high request rate and response time"",
+  ""explanation"": ""adservice-grpc shows consistently high request rates (rr=100.0) and response times (mrt=2.396289752650413ms), indicating a potential bottleneck or overload.""
+}","Cloudbed: cloudbed-2
+Time Window: 1647770400 to 1647774000
+
+--- Service Metrics ---
+  adservice-grpc: rr=100.0, sr=72.08480565371025, mrt=2.396289752650413ms, count=283
+  adservice-grpc: rr=100.0, sr=",Exp1_raw_telemetry,cloudbed-2
+cloudbed-2_2022-03-20_1900,task_5,adservice-grpc,2022-03-20 19:15:00,container CPU load,"adservice-grpc shows consistently high request rates (rr=100.0) and response times (mrt=2.4ms), indicating a potential bottleneck in the service. The leaf service at depth 1 is likely experiencing container CPU load issues.",['node-3'],['node CPU spike'],[1647775423],1818,4731.96,False,"[""Predicted component 'adservice-grpc' not found in graph nodes""]","{
+  ""component"": ""adservice-grpc"",
+  ""timestamp"": ""2022-03-20 19:15:00"",
+  ""reason"": ""container CPU load"",
+  ""explanation"": ""adservice-grpc shows consistently high request rates (rr=100.0) and response times (mrt=2.4ms), indicating a potential bottleneck in the service. The leaf service at depth 1 is likely experiencing container CPU load issues.""
+}","Cloudbed: cloudbed-2
+Time Window: 1647772200 to 1647775800
+
+--- Service Metrics ---
+  adservice-grpc: rr=100.0, sr=72.54237288135593, mrt=2.364237288135633ms, count=295
+  adservice-grpc: rr=100.0, sr=",Exp1_raw_telemetry,cloudbed-2
+cloudbed-2_2022-03-20_1930,task_2,adservice-grpc,2022-03-20 19:30:33,container CPU load,"adservice-grpc shows elevated response times (rr=100.0) and mean request time (mrt) across multiple instances, indicating a potential container CPU bottleneck.",['recommendationservice-2'],['container memory load'],[1647776532],1795,4077.46,False,"[""Predicted component 'adservice-grpc' not found in graph nodes""]","{
+  ""component"": ""adservice-grpc"",
+  ""timestamp"": ""2022-03-20 19:30:33"",
+  ""reason"": ""container CPU load"",
+  ""explanation"": ""adservice-grpc shows elevated response times (rr=100.0) and mean request time (mrt) across multiple instances, indicating a potential container CPU bottleneck.""
+}","Cloudbed: cloudbed-2
+Time Window: 1647774000 to 1647777600
+
+--- Service Metrics ---
+  adservice-grpc: rr=100.0, sr=71.56549520766772, mrt=2.346485623003232ms, count=313
+  adservice-grpc: rr=100.0, sr=",Exp1_raw_telemetry,cloudbed-2
+cloudbed-2_2022-03-20_2030,task_6,adservice-0,2022-03-20 12:21:24,NullPointerException,The adservice-0 shows a NullPointerException in the getAdsByCategory method at line 186. This is likely due to a programming error or incorrect data being passed to the method.,['productcatalogservice'],['container network packet retransmission'],[1647781132],1800,4242.14,False,['Predicted timestamp 2022-03-20 12:21:24 is outside incident window (1647779400 - 1647781200)'],"{
+  ""component"": ""adservice-0"",
+  ""timestamp"": ""2022-03-20 12:21:24"",
+  ""reason"": ""NullPointerException"",
+  ""explanation"": ""The adservice-0 shows a NullPointerException in the getAdsByCategory method at line 186. This is likely due to a programming error or incorrect data being passed to the method.""
+}","Cloudbed: cloudbed-2
+Time Window: 1647777600 to 1647781200
+
+--- Service Metrics ---
+  adservice-grpc: rr=100.0, sr=72.36363636363636, mrt=2.336545454545624ms, count=275
+  adservice-grpc: rr=100.0, sr=",Exp1_raw_telemetry,cloudbed-2
+cloudbed-2_2022-03-20_2100,task_3,adservice-grpc,2022-03-20 21:14:22,high request latency,"adservice-grpc shows consistently high request latency (mrt > 2.3ms) across multiple instances, indicating a potential bottleneck or issue within the service.",['node-6'],['node disk write I/O consumption'],[1647782273],1781,4080.66,False,"[""Predicted component 'adservice-grpc' not found in graph nodes""]","{
+  ""component"": ""adservice-grpc"",
+  ""timestamp"": ""2022-03-20 21:14:22"",
+  ""reason"": ""high request latency"",
+  ""explanation"": ""adservice-grpc shows consistently high request latency (mrt > 2.3ms) across multiple instances, indicating a potential bottleneck or issue within the service.""
+}","Cloudbed: cloudbed-2
+Time Window: 1647779400 to 1647783000
+
+--- Service Metrics ---
+  adservice-grpc: rr=100.0, sr=71.875, mrt=2.3950520833335154ms, count=192
+  adservice-grpc: rr=100.0, sr=71.875, mr",Exp1_raw_telemetry,cloudbed-2
+cloudbed-2_2022-03-20_2130,task_7,adservice-grpc,2022-03-20 21:30:12,high request rate and response time,"adservice-grpc shows consistently high request rates (rr=100.0) and response times (mrt=2.3-2.4ms), indicating a potential bottleneck or overload.",['node-6'],['node disk write I/O consumption'],[1647784693],1776,4307.34,False,"[""Predicted component 'adservice-grpc' not found in graph nodes""]","{
+  ""component"": ""adservice-grpc"",
+  ""timestamp"": ""2022-03-20 21:30:12"",
+  ""reason"": ""high request rate and response time"",
+  ""explanation"": ""adservice-grpc shows consistently high request rates (rr=100.0) and response times (mrt=2.3-2.4ms), indicating a potential bottleneck or overload.""
+}","Cloudbed: cloudbed-2
+Time Window: 1647781200 to 1647784800
+
+--- Service Metrics ---
+  adservice-grpc: rr=100.0, sr=71.875, mrt=2.3950520833335154ms, count=192
+  adservice-grpc: rr=100.0, sr=71.875, mr",Exp1_raw_telemetry,cloudbed-2
+cloudbed-2_2022-03-20_2200,task_1,adservice-grpc,2022-03-20 22:14:05,high request rate and response time,"adservice-grpc shows high request rates (rr=100.0) and elevated response times (mrt=2.261267605632819ms), indicating a potential bottleneck or overload.",['recommendationservice'],['container write I/O load'],[1647785991],1783,4272.07,False,"[""Predicted component 'adservice-grpc' not found in graph nodes""]","{
+  ""component"": ""adservice-grpc"",
+  ""timestamp"": ""2022-03-20 22:14:05"",
+  ""reason"": ""high request rate and response time"",
+  ""explanation"": ""adservice-grpc shows high request rates (rr=100.0) and elevated response times (mrt=2.261267605632819ms), indicating a potential bottleneck or overload.""
+}","Cloudbed: cloudbed-2
+Time Window: 1647783000 to 1647786600
+
+--- Service Metrics ---
+  adservice-grpc: rr=100.0, sr=73.23943661971832, mrt=2.261267605632819ms, count=71
+  adservice-grpc: rr=100.0, sr=7",Exp1_raw_telemetry,cloudbed-2
+cloudbed-2_2022-03-20_2230,task_2,cartservice-0,2022-03-20 22:59:44,container memory consumption,"cartservice-0 shows elevated java_nio_BufferPool_TotalCapacity.direct (+57343.0) and is a leaf service at depth 3, indicating container memory consumption as the root cause.",['shippingservice'],['container network packet retransmission'],[1647787471],1826,4345.16,True,[],"{
+  ""component"": ""cartservice-0"",
+  ""timestamp"": ""2022-03-20 22:59:44"",
+  ""reason"": ""container memory consumption"",
+  ""explanation"": ""cartservice-0 shows elevated java_nio_BufferPool_TotalCapacity.direct (+57343.0) and is a leaf service at depth 3, indicating container memory consumption as the root cause.""
+}","Cloudbed: cloudbed-2
+Time Window: 1647784800 to 1647788400
+
+--- Service Metrics ---
+  adservice-grpc: rr=100.0, sr=73.23943661971832, mrt=2.261267605632819ms, count=71
+  adservice-grpc: rr=100.0, sr=7",Exp1_raw_telemetry,cloudbed-2
+cloudbed-2_2022-03-20_2300,task_7,adservice-grpc,2022-03-20 23:14:39,high request latency and error rate,"adservice-grpc shows high request latency (mrt > 2ms) and error rates (>1%) across multiple instances, indicating a potential bottleneck or issue within the service. As an entry-point service, it is likely to be a root cause of the incident.",['node-6'],['node disk write I/O consumption'],[1647789748],1773,4991.83,False,"[""Predicted component 'adservice-grpc' not found in graph nodes""]","{
+  ""component"": ""adservice-grpc"",
+  ""timestamp"": ""2022-03-20 23:14:39"",
+  ""reason"": ""high request latency and error rate"",
+  ""explanation"": ""adservice-grpc shows high request latency (mrt > 2ms) and error rates (>1%) across multiple instances, indicating a potential bottleneck or issue within the service. As an entry-point service, it is likely to be a root cause of the incident.""
+}","Cloudbed: cloudbed-2
+Time Window: 1647786600 to 1647790200
+
+--- Service Metrics ---
+  adservice-grpc: rr=100.0, sr=69.33333333333334, mrt=2.074666666665192ms, count=75
+  adservice-grpc: rr=100.0, sr=6",Exp1_raw_telemetry,cloudbed-2
+cloudbed-2_2022-03-21_0000,task_3,currencyservice-0,2022-03-21 00:20:08,conversion request successful,"currencyservice-0 shows a high number of conversion requests, with multiple successful conversions in quick succession. This is indicative of a bottleneck or overload in the service.","['node-2', 'shippingservice-0']","['node disk read I/O consumption', 'container network packet retransmission']","[1647792456, 1647793099]",1743,4173.93,True,[],"{
+  ""component"": ""currencyservice-0"",
+  ""timestamp"": ""2022-03-21 00:20:08"",
+  ""reason"": ""conversion request successful"",
+  ""explanation"": ""currencyservice-0 shows a high number of conversion requests, with multiple successful conversions in quick succession. This is indicative of a bottleneck or overload in the service.""
+}","Cloudbed: cloudbed-2
+Time Window: 1647790200 to 1647793800
+
+--- Service Metrics ---
+  adservice-grpc: rr=100.0, sr=70.88607594936708, mrt=2.620886075949588ms, count=79
+  adservice-grpc: rr=100.0, sr=6",Exp1_raw_telemetry,cloudbed-2
+cloudbed-2_2022-03-21_0030,task_1,currencyservice-2,2022-03-21 00:38:58,container memory consumption,"currencyservice-2 shows elevated java_nio_BufferPool_TotalCapacity.direct (+57343.0) and is a leaf service at depth 3, indicating container memory consumption as the root cause.",['frontend-2'],['container read I/O load'],[1647794809],1747,4384.11,True,[],"{
+  ""component"": ""currencyservice-2"",
+  ""timestamp"": ""2022-03-21 00:38:58"",
+  ""reason"": ""container memory consumption"",
+  ""explanation"": ""currencyservice-2 shows elevated java_nio_BufferPool_TotalCapacity.direct (+57343.0) and is a leaf service at depth 3, indicating container memory consumption as the root cause.""
+}","Cloudbed: cloudbed-2
+Time Window: 1647792000 to 1647795600
+
+--- Service Metrics ---
+  adservice-grpc: rr=100.0, sr=76.57657657657657, mrt=2.7792792792811145ms, count=111
+  adservice-grpc: rr=100.0, sr",Exp1_raw_telemetry,cloudbed-2
+cloudbed-2_2022-03-21_0130,task_2,adservice-grpc,2022-03-21 01:59:23,java_nio_BufferPool_TotalCapacity.direct,"adservice-grpc shows consistently high java_nio_BufferPool_TotalCapacity.direct values (57343.0), indicating a potential memory bottleneck or inefficient buffer usage.","['paymentservice-0', 'adservice-0']","['container network packet retransmission', 'container process termination']","[1647798485, 1647797643]",1774,4360.38,False,"[""Predicted component 'adservice-grpc' not found in graph nodes""]","{
+  ""component"": ""adservice-grpc"",
+  ""timestamp"": ""2022-03-21 01:59:23"",
+  ""reason"": ""java_nio_BufferPool_TotalCapacity.direct"",
+  ""explanation"": ""adservice-grpc shows consistently high java_nio_BufferPool_TotalCapacity.direct values (57343.0), indicating a potential memory bottleneck or inefficient buffer usage.""
+}","Cloudbed: cloudbed-2
+Time Window: 1647795600 to 1647799200
+
+--- Service Metrics ---
+  adservice-grpc: rr=100.0, sr=78.18181818181819, mrt=2.578181818183194ms, count=55
+  adservice-grpc: rr=100.0, sr=7",Exp1_raw_telemetry,cloudbed-2
+cloudbed-2_2022-03-21_0200,task_5,adservice-grpc,2022-03-21 02:14:23,container CPU load,"adservice-grpc shows elevated response times (mrt) and error rates (>1%), indicating a potential container CPU bottleneck. As an entry-point service, it is likely the root cause of the incident.",['node-2'],['node disk space consumption'],[1647799707],1784,4426.96,False,"[""Predicted component 'adservice-grpc' not found in graph nodes""]","{
+  ""component"": ""adservice-grpc"",
+  ""timestamp"": ""2022-03-21 02:14:23"",
+  ""reason"": ""container CPU load"",
+  ""explanation"": ""adservice-grpc shows elevated response times (mrt) and error rates (>1%), indicating a potential container CPU bottleneck. As an entry-point service, it is likely the root cause of the incident.""
+}","Cloudbed: cloudbed-2
+Time Window: 1647797400 to 1647801000
+
+--- Service Metrics ---
+  adservice-grpc: rr=100.0, sr=77.14285714285715, mrt=2.492857142857974ms, count=70
+  adservice-grpc: rr=100.0, sr=7",Exp1_raw_telemetry,cloudbed-2
+cloudbed-2_2022-03-21_0230,task_6,adservice-grpc,2022-03-21 02:30:05,java_nio_BufferPool_TotalCapacity.direct high usage,"adservice-grpc shows consistently high java_nio_BufferPool_TotalCapacity.direct values across multiple instances, indicating a potential bottleneck in the service's buffer pool. This is consistent with a root cause related to memory or I/O performance.",['cartservice'],['container network packet corruption'],[1647801135],1794,4740.73,False,"[""Predicted component 'adservice-grpc' not found in graph nodes""]","{
+  ""component"": ""adservice-grpc"",
+  ""timestamp"": ""2022-03-21 02:30:05"",
+  ""reason"": ""java_nio_BufferPool_TotalCapacity.direct high usage"",
+  ""explanation"": ""adservice-grpc shows consistently high java_nio_BufferPool_TotalCapacity.direct values across multiple instances, indicating a potential bottleneck in the service's buffer pool. This is consistent with a root cause related to memory or I/O performance.""
+}","Cloudbed: cloudbed-2
+Time Window: 1647799200 to 1647802800
+
+--- Service Metrics ---
+  adservice-grpc: rr=100.0, sr=74.64788732394366, mrt=2.3612676056337207ms, count=71
+  adservice-grpc: rr=100.0, sr=",Exp1_raw_telemetry,cloudbed-2
+cloudbed-2_2022-03-21_0300,task_3,adservice-grpc,2022-03-21 03:14:06,container CPU load,"adservice-grpc shows elevated request rates (rr=100.0) and service response times (mrt=2.5768292682946705ms), indicating a potential container CPU bottleneck. As an entry-point service, it is likely the root cause of the issue.",['node-5'],['node disk space consumption'],[1647804189],1744,4710.75,False,"[""Predicted component 'adservice-grpc' not found in graph nodes""]","{
+  ""component"": ""adservice-grpc"",
+  ""timestamp"": ""2022-03-21 03:14:06"",
+  ""reason"": ""container CPU load"",
+  ""explanation"": ""adservice-grpc shows elevated request rates (rr=100.0) and service response times (mrt=2.5768292682946705ms), indicating a potential container CPU bottleneck. As an entry-point service, it is likely the root cause of the issue.""
+}","Cloudbed: cloudbed-2
+Time Window: 1647801000 to 1647804600
+
+--- Service Metrics ---
+  adservice-grpc: rr=100.0, sr=75.60975609756098, mrt=2.5768292682946705ms, count=82
+  adservice-grpc: rr=100.0, sr=",Exp1_raw_telemetry,cloudbed-2
+cloudbed-2_2022-03-21_0330,task_7,currencyservice-2,2022-03-21 03:29:09,java_nio_BufferPool_TotalCapacity.direct,"currencyservice-2 shows elevated java_nio_BufferPool_TotalCapacity direct (+57343.0), indicating a potential memory bottleneck, and is a leaf service at depth 3.",['recommendationservice-1'],['container process termination'],[1647806025],1763,4482.64,False,['Predicted timestamp 2022-03-21 03:29:09 is outside incident window (1647804600 - 1647806400)'],"{
+  ""component"": ""currencyservice-2"",
+  ""timestamp"": ""2022-03-21 03:29:09"",
+  ""reason"": ""java_nio_BufferPool_TotalCapacity.direct"",
+  ""explanation"": ""currencyservice-2 shows elevated java_nio_BufferPool_TotalCapacity direct (+57343.0), indicating a potential memory bottleneck, and is a leaf service at depth 3.""
+}","Cloudbed: cloudbed-2
+Time Window: 1647802800 to 1647806400
+
+--- Service Metrics ---
+  adservice-grpc: rr=100.0, sr=75.60975609756098, mrt=2.5768292682946705ms, count=82
+  adservice-grpc: rr=100.0, sr=",Exp1_raw_telemetry,cloudbed-2
+cloudbed-2_2022-03-21_0400,task_2,adservice-grpc,2022-03-21 04:14:27,java_nio_BufferPool_TotalCapacity.direct,"adservice-grpc shows consistently high java_nio_BufferPool_TotalCapacity.direct values (57343.0), indicating a potential memory or buffer pool issue, which is likely causing the service to malfunction.",['emailservice'],['container read I/O load'],[1647807214],1727,4548.2,False,"[""Predicted component 'adservice-grpc' not found in graph nodes""]","{
+  ""component"": ""adservice-grpc"",
+  ""timestamp"": ""2022-03-21 04:14:27"",
+  ""reason"": ""java_nio_BufferPool_TotalCapacity.direct"",
+  ""explanation"": ""adservice-grpc shows consistently high java_nio_BufferPool_TotalCapacity.direct values (57343.0), indicating a potential memory or buffer pool issue, which is likely causing the service to malfunction.""
+}","Cloudbed: cloudbed-2
+Time Window: 1647804600 to 1647808200
+
+--- Service Metrics ---
+  adservice-grpc: rr=100.0, sr=78.75, mrt=2.475ms, count=80
+  adservice-grpc: rr=100.0, sr=78.75, mrt=2.475ms, count",Exp1_raw_telemetry,cloudbed-2
+cloudbed-2_2022-03-21_0430,task_6,adservice-grpc,2022-03-21 04:37:47,container CPU load,"adservice-grpc shows elevated request rates (rr=100.0) and high mean response times (mrt=2.4893333333338767ms), indicating a potential bottleneck in the service. As a leaf service, it is more likely to be the root cause of the issue.",['cartservice'],['container packet loss'],[1647808427],1728,4782.84,False,"[""Predicted component 'adservice-grpc' not found in graph nodes""]","{
+  ""component"": ""adservice-grpc"",
+  ""timestamp"": ""2022-03-21 04:37:47"",
+  ""reason"": ""container CPU load"",
+  ""explanation"": ""adservice-grpc shows elevated request rates (rr=100.0) and high mean response times (mrt=2.4893333333338767ms), indicating a potential bottleneck in the service. As a leaf service, it is more likely to be the root cause of the issue.""
+}","Cloudbed: cloudbed-2
+Time Window: 1647806400 to 1647810000
+
+--- Service Metrics ---
+  adservice-grpc: rr=100.0, sr=78.75, mrt=2.475ms, count=80
+  adservice-grpc: rr=100.0, sr=78.75, mrt=2.475ms, count",Exp1_raw_telemetry,cloudbed-2
+cloudbed-2_2022-03-21_0500,task_4,adservice-0,2022-03-21 05:00:06,NullPointerException in AdService.getAdsByCategory(),"The adservice-0 service shows a NullPointerException in the getAdsByCategory() method, indicating an issue with the AdService. This is consistent with a root cause at the leaf service level.",['productcatalogservice-0'],['container write I/O load'],[1647811370],1797,4662.1,True,[],"{
+  ""component"": ""adservice-0"",
+  ""timestamp"": ""2022-03-21 05:00:06"",
+  ""reason"": ""NullPointerException in AdService.getAdsByCategory()"",
+  ""explanation"": ""The adservice-0 service shows a NullPointerException in the getAdsByCategory() method, indicating an issue with the AdService. This is consistent with a root cause at the leaf service level.""
+}","Cloudbed: cloudbed-2
+Time Window: 1647808200 to 1647811800
+
+--- Service Metrics ---
+  adservice-grpc: rr=100.0, sr=79.26829268292683, mrt=2.6987804878033166ms, count=82
+  adservice-grpc: rr=100.0, sr=",Exp1_raw_telemetry,cloudbed-2
+cloudbed-2_2022-03-21_0600,task_4,adservice-grpc,2022-03-21 06:23:01,container CPU load,"adservice-grpc shows elevated request rates (rr=100.0) and high mean response times (mrt=2.678915662654179ms), indicating a potential bottleneck in the service. The anomaly is consistent with a container CPU load issue.",['node-4'],['node memory consumption'],[1647814829],1771,4571.09,False,"[""Predicted component 'adservice-grpc' not found in graph nodes""]","{
+  ""component"": ""adservice-grpc"",
+  ""timestamp"": ""2022-03-21 06:23:01"",
+  ""reason"": ""container CPU load"",
+  ""explanation"": ""adservice-grpc shows elevated request rates (rr=100.0) and high mean response times (mrt=2.678915662654179ms), indicating a potential bottleneck in the service. The anomaly is consistent with a container CPU load issue.""
+}","Cloudbed: cloudbed-2
+Time Window: 1647811800 to 1647815400
+
+--- Service Metrics ---
+  adservice-grpc: rr=100.0, sr=80.82191780821918, mrt=2.6136986301360294ms, count=73
+  adservice-grpc: rr=100.0, sr=",Exp1_raw_telemetry,cloudbed-2
+cloudbed-2_2022-03-21_0630,task_6,currencyservice-2,2022-03-21 06:59:40,conversion request successful,"currencyservice-2 shows repeated conversion requests and successful conversions, indicating a potential bottleneck or overload. As a leaf service at depth 3, it is the most likely root cause.",['recommendationservice-1'],['container network packet corruption'],[1647816272],1710,4361.18,True,[],"{
+  ""component"": ""currencyservice-2"",
+  ""timestamp"": ""2022-03-21 06:59:40"",
+  ""reason"": ""conversion request successful"",
+  ""explanation"": ""currencyservice-2 shows repeated conversion requests and successful conversions, indicating a potential bottleneck or overload. As a leaf service at depth 3, it is the most likely root cause.""
+}","Cloudbed: cloudbed-2
+Time Window: 1647813600 to 1647817200
+
+--- Service Metrics ---
+  adservice-grpc: rr=100.0, sr=76.31578947368422, mrt=2.3789473684235802ms, count=76
+  adservice-grpc: rr=100.0, sr=",Exp1_raw_telemetry,cloudbed-2
+cloudbed-2_2022-03-21_0700,task_4,adservice-grpc,2022-03-21 07:24:04,java_nio_BufferPool_TotalCapacity.direct,"adservice-grpc shows elevated java_nio_BufferPool_TotalCapacity.direct (57343.0) across multiple metrics, indicating a potential memory bottleneck.",['frontend'],['container network latency'],[1647818792],1820,4440.85,False,"[""Predicted component 'adservice-grpc' not found in graph nodes""]","{
+  ""component"": ""adservice-grpc"",
+  ""timestamp"": ""2022-03-21 07:24:04"",
+  ""reason"": ""java_nio_BufferPool_TotalCapacity.direct"",
+  ""explanation"": ""adservice-grpc shows elevated java_nio_BufferPool_TotalCapacity.direct (57343.0) across multiple metrics, indicating a potential memory bottleneck.""
+}","Cloudbed: cloudbed-2
+Time Window: 1647815400 to 1647819000
+
+--- Service Metrics ---
+  adservice-grpc: rr=100.0, sr=89.70588235294117, mrt=2.5801470588237008ms, count=68
+  adservice-grpc: rr=100.0, sr=",Exp1_raw_telemetry,cloudbed-2
+cloudbed-2_2022-03-21_0730,task_4,adservice-grpc,2022-03-21 11:02:57,java_nio_BufferPool_TotalCapacity.direct,"adservice-grpc shows elevated java_nio_BufferPool_TotalCapacity direct (+57343.0) across multiple instances, indicating a potential memory bottleneck.",['node-4'],['node CPU load'],[1647820076],1838,4187.99,False,"[""Predicted component 'adservice-grpc' not found in graph nodes"", 'Predicted timestamp 2022-03-21 11:02:57 is outside incident window (1647819000 - 1647820800)']","{
+  ""component"": ""adservice-grpc"",
+  ""timestamp"": ""2022-03-21 11:02:57"",
+  ""reason"": ""java_nio_BufferPool_TotalCapacity.direct"",
+  ""explanation"": ""adservice-grpc shows elevated java_nio_BufferPool_TotalCapacity direct (+57343.0) across multiple instances, indicating a potential memory bottleneck.""
+}","Cloudbed: cloudbed-2
+Time Window: 1647817200 to 1647820800
+
+--- Service Metrics ---
+  adservice-grpc: rr=100.0, sr=89.70588235294117, mrt=2.5801470588237008ms, count=68
+  adservice-grpc: rr=100.0, sr=",Exp1_raw_telemetry,cloudbed-2

@@ -1,0 +1,38 @@
+section,metric,old,new,delta,change,note
+a. ranking,Top-1 accuracy,0.3378,0.27027,-0.06752999999999998,decreased,Old = single cloudbed-1-trained model on all 74 (cloudbed-1 in-sample); new = pooled out-of-sample
+a. ranking,Top-3 accuracy,0.3514,0.283784,-0.06761600000000001,decreased,Old = single cloudbed-1-trained model on all 74 (cloudbed-1 in-sample); new = pooled out-of-sample
+a. ranking,Top-5 accuracy,0.3514,0.310811,-0.040588999999999986,decreased,Old = single cloudbed-1-trained model on all 74 (cloudbed-1 in-sample); new = pooled out-of-sample
+a. ranking,MRR,0.3355,0.273327,-0.062173000000000034,decreased,Old = single cloudbed-1-trained model on all 74 (cloudbed-1 in-sample); new = pooled out-of-sample
+a. ranking,ROC-AUC (node-level),0.9405,0.843596,-0.09690399999999999,decreased,Old = single cloudbed-1-trained model on all 74 (cloudbed-1 in-sample); new = pooled out-of-sample
+a. ranking,Precision,0.7083,0.215909,-0.492391,decreased,Old threshold 0.5; new uses per-fold CV thresholds
+a. ranking,Recall,0.5,0.558824,0.05882399999999999,increased,Old threshold 0.5; new uses per-fold CV thresholds
+a. ranking,F1,0.5862,0.311475,-0.27472500000000005,decreased,Old threshold 0.5; new uses per-fold CV thresholds
+b. component accuracy,Exp1_raw_telemetry,0.04225352112676056,0.04054054054054054,-0.0017129805862200198,decreased,Old denominator drops missing/invalid responses; new denominator is 74 with invalid counted incorrect
+b. component accuracy,Exp2_evidence_graph,0.04054054054054054,0.04054054054054054,0.0,unchanged,Old denominator drops missing/invalid responses; new denominator is 74 with invalid counted incorrect
+b. component accuracy,Exp3_graph_no_rank_4k,0.04054054054054054,0.04054054054054054,0.0,unchanged,Old denominator drops missing/invalid responses; new denominator is 74 with invalid counted incorrect
+b. component accuracy,Exp4_ranked_no_shap,0.0945945945945946,0.06756756756756757,-0.02702702702702703,decreased,Old denominator drops missing/invalid responses; new denominator is 74 with invalid counted incorrect
+b. component accuracy,Exp5_ranked_shap,0.16216216216216217,0.10810810810810811,-0.05405405405405406,decreased,Old denominator drops missing/invalid responses; new denominator is 74 with invalid counted incorrect
+d. cost,Exp1_raw_telemetry mean tokens,472.0405405405405,472.0405405405405,0.0,unchanged,"Reused responses, so unchanged"
+d. cost,Exp1_raw_telemetry mean latency ms,3344.2478378378382,3344.2478378378382,0.0,unchanged,"Reused responses, so unchanged"
+d. cost,Exp2_evidence_graph mean tokens,491.85135135135135,491.85135135135135,0.0,unchanged,"Reused responses, so unchanged"
+d. cost,Exp2_evidence_graph mean latency ms,3554.8793243243244,3554.8793243243244,0.0,unchanged,"Reused responses, so unchanged"
+d. cost,Exp3_graph_no_rank_4k mean tokens,491.85135135135135,491.85135135135135,0.0,unchanged,"Reused responses, so unchanged"
+d. cost,Exp3_graph_no_rank_4k mean latency ms,3574.9197297297296,3574.9197297297296,0.0,unchanged,"Reused responses, so unchanged"
+d. cost,Exp4_ranked_no_shap mean tokens,3952.2567567567567,3679.2702702702704,-272.9864864864862,decreased,Exp4/5 cloudbed-1 rerun with Fold B model
+d. cost,Exp4_ranked_no_shap mean latency ms,14234.614459459459,15641.956081081082,1407.3416216216228,increased,Exp4/5 cloudbed-1 rerun with Fold B model
+d. cost,Exp5_ranked_shap mean tokens,3978.5,3717.162162162162,-261.3378378378379,decreased,Exp4/5 cloudbed-1 rerun with Fold B model
+d. cost,Exp5_ranked_shap mean latency ms,5067.2224324324325,10200.001081081082,5132.778648648649,increased,Exp4/5 cloudbed-1 rerun with Fold B model
+b. component accuracy (per infra),Exp1_raw_telemetry cloudbed-1,0.02857142857142857,0.02857142857142857,0.0,unchanged,Old denominator drops missing/invalid responses; new denominator is the infrastructure size with invalid counted incorrect
+b. component accuracy (per infra),Exp1_raw_telemetry cloudbed-2,0.05555555555555555,0.05128205128205128,-0.004273504273504272,decreased,Old denominator drops missing/invalid responses; new denominator is the infrastructure size with invalid counted incorrect
+b. component accuracy (per infra),Exp2_evidence_graph cloudbed-1,0.02857142857142857,0.02857142857142857,0.0,unchanged,Old denominator drops missing/invalid responses; new denominator is the infrastructure size with invalid counted incorrect
+b. component accuracy (per infra),Exp2_evidence_graph cloudbed-2,0.05128205128205128,0.05128205128205128,0.0,unchanged,Old denominator drops missing/invalid responses; new denominator is the infrastructure size with invalid counted incorrect
+b. component accuracy (per infra),Exp3_graph_no_rank_4k cloudbed-1,0.02857142857142857,0.02857142857142857,0.0,unchanged,Old denominator drops missing/invalid responses; new denominator is the infrastructure size with invalid counted incorrect
+b. component accuracy (per infra),Exp3_graph_no_rank_4k cloudbed-2,0.05128205128205128,0.05128205128205128,0.0,unchanged,Old denominator drops missing/invalid responses; new denominator is the infrastructure size with invalid counted incorrect
+b. component accuracy (per infra),Exp4_ranked_no_shap cloudbed-1,0.14285714285714285,0.08571428571428572,-0.057142857142857134,decreased,Old denominator drops missing/invalid responses; new denominator is the infrastructure size with invalid counted incorrect
+b. component accuracy (per infra),Exp4_ranked_no_shap cloudbed-2,0.05128205128205128,0.05128205128205128,0.0,unchanged,Old denominator drops missing/invalid responses; new denominator is the infrastructure size with invalid counted incorrect
+b. component accuracy (per infra),Exp5_ranked_shap cloudbed-1,0.2,0.08571428571428572,-0.1142857142857143,decreased,Old denominator drops missing/invalid responses; new denominator is the infrastructure size with invalid counted incorrect
+b. component accuracy (per infra),Exp5_ranked_shap cloudbed-2,0.1282051282051282,0.1282051282051282,0.0,unchanged,Old denominator drops missing/invalid responses; new denominator is the infrastructure size with invalid counted incorrect
+c. paired tests,McNemar Exp1 vs Exp5 raw p,0.015861,0.1796875,0.16382649999999999,increased,Old p from existing statistical_tests.csv (in-sample cloudbed-1 rankings); new p from pooled out-of-sample rankings
+c. paired tests,McNemar Exp3 vs Exp4 raw p,0.288844,0.7265625,0.4377185,increased,Old p from existing statistical_tests.csv (in-sample cloudbed-1 rankings); new p from pooled out-of-sample rankings
+c. paired tests,McNemar Exp4 vs Exp5 raw p,0.073638,0.25,0.17636200000000002,increased,Old p from existing statistical_tests.csv (in-sample cloudbed-1 rankings); new p from pooled out-of-sample rankings
+c. paired tests,Cochran's Q raw p,0.000419,0.130131725796285,0.129712725796285,increased,Old p from existing statistical_tests.csv; new p from the five recombined experiments

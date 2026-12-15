@@ -1,0 +1,889 @@
+incident_id,task_type,predicted_component,predicted_timestamp,predicted_reason,explanation,ground_truth_components,ground_truth_reasons,ground_truth_timestamps,tokens_used,latency_ms,valid,validation_errors,raw_response,context_snippet
+cloudbed-1_2022-03-20_0900,task_6,cartservice-1,2022-03-20 09:15:00,high memory usage,"cartservice-1 shows high memory usage (163.4320 MB) and elevated container filesystem writes (+0.04 SHAP). As a service at depth 0, it is the most likely root cause.",['shippingservice-1'],['container read I/O load'],[1647738546],7340,12057.97,True,[],"{
+  ""component"": ""cartservice-1"",
+  ""timestamp"": ""2022-03-20 09:15:00"",
+  ""reason"": ""high memory usage"",
+  ""explanation"": ""cartservice-1 shows high memory usage (163.4320 MB) and elevated container filesystem writes (+0.04 SHAP). As a service at depth 0, it is the most likely root cause.""
+}","=== INCIDENT SUMMARY ===
+Cloudbed: cloudbed-1
+Incident: cloudbed-1_2022-03-20_0900
+Time Window: 2022-03-20 09:00:00 to 2022-03-20 09:30:00
+Services: 40 | Edges: 158 | Traces: 8690
+
+=== TOP SUSPECTS =="
+cloudbed-1_2022-03-20_0930,task_1,emailservice-0,2022-03-20 09:30:00,container read I/O load,"emailservice-0 shows elevated container filesystem reads (+0.0178 SHAP), writes (+0.0173 SHAP), and IO time (+0.0141 SHAP). As a leaf service, it is the most likely root cause of the incident. The anomalies are consistent with a container read I/O bottleneck.",['emailservice-0'],['container read I/O load'],[1647741299],817,4214.02,True,[],"{
+  ""component"": ""emailservice-0"",
+  ""timestamp"": ""2022-03-20 09:30:00"",
+  ""reason"": ""container read I/O load"",
+  ""explanation"": ""emailservice-0 shows elevated container filesystem reads (+0.0178 SHAP), writes (+0.0173 SHAP), and IO time (+0.0141 SHAP). As a leaf service, it is the most likely root cause of the incident. The anomalies are consistent with a container read I/O bottleneck.""
+}","=== INCIDENT SUMMARY ===
+Cloudbed: cloudbed-1
+Incident: cloudbed-1_2022-03-20_0930
+Time Window: 2022-03-20 09:30:00 to 2022-03-20 10:00:00
+Services: 40 | Edges: 158 | Traces: 11603
+
+=== TOP SUSPECTS ="
+cloudbed-1_2022-03-20_1000,task_1,shippingservice-1,2022-03-20 09:09:06,container read I/O load,"shippingservice-1 shows elevated container filesystem writes (+0.04 SHAP) and memory failures (+0.03 SHAP). As a leaf service at depth 3, it is the most likely root cause. The anomaly is consistent with a container read I/O bottleneck.",['node-1'],['node memory consumption'],[1647743133],7869,5772.26,False,['Predicted timestamp 2022-03-20 09:09:06 is outside incident window (1647741600 - 1647743400)'],"{
+  ""component"": ""shippingservice-1"",
+  ""timestamp"": ""2022-03-20 09:09:06"",
+  ""reason"": ""container read I/O load"",
+  ""explanation"": ""shippingservice-1 shows elevated container filesystem writes (+0.04 SHAP) and memory failures (+0.03 SHAP). As a leaf service at depth 3, it is the most likely root cause. The anomaly is consistent with a container read I/O bottleneck.""
+}","=== INCIDENT SUMMARY ===
+Cloudbed: cloudbed-1
+Incident: cloudbed-1_2022-03-20_1000
+Time Window: 2022-03-20 10:00:00 to 2022-03-20 10:30:00
+Services: 40 | Edges: 158 | Traces: 16778
+
+=== TOP SUSPECTS ="
+cloudbed-1_2022-03-20_1030,task_6,cartservice-2,2022-03-20 10:30:00,container memory usage and network transmit load,"cartservice-2 shows elevated container memory usage (+0.04 SHAP) and network transmit load (+0.03 SHAP). As a service at depth 1, it is the most likely root cause. The anomaly is consistent with a resource bottleneck.",['node-1'],['node memory consumption'],[1647744727],6463,5845.18,True,[],"{
+  ""component"": ""cartservice-2"",
+  ""timestamp"": ""2022-03-20 10:30:00"",
+  ""reason"": ""container memory usage and network transmit load"",
+  ""explanation"": ""cartservice-2 shows elevated container memory usage (+0.04 SHAP) and network transmit load (+0.03 SHAP). As a service at depth 1, it is the most likely root cause. The anomaly is consistent with a resource bottleneck.""
+}","=== INCIDENT SUMMARY ===
+Cloudbed: cloudbed-1
+Incident: cloudbed-1_2022-03-20_1030
+Time Window: 2022-03-20 10:30:00 to 2022-03-20 11:00:00
+Services: 40 | Edges: 158 | Traces: 21004
+
+=== TOP SUSPECTS ="
+cloudbed-1_2022-03-20_1100,task_3,cartservice-2,2022-03-20 11:15:00,high-error rate and high CPU usage,"cartservice-2 shows a high error rate (48.0%) and high CPU usage, indicating a potential bottleneck in the service.",['shippingservice-1'],['container memory load'],[1647746396],7796,5061.45,True,[],"{
+  ""component"": ""cartservice-2"",
+  ""timestamp"": ""2022-03-20 11:15:00"",
+  ""reason"": ""high-error rate and high CPU usage"",
+  ""explanation"": ""cartservice-2 shows a high error rate (48.0%) and high CPU usage, indicating a potential bottleneck in the service.""
+}","=== INCIDENT SUMMARY ===
+Cloudbed: cloudbed-1
+Incident: cloudbed-1_2022-03-20_1100
+Time Window: 2022-03-20 11:00:00 to 2022-03-20 11:30:00
+Services: 40 | Edges: 158 | Traces: 23838
+
+=== TOP SUSPECTS ="
+cloudbed-1_2022-03-20_1130,task_2,shippingservice-1,2022-03-20 11:30:00,container read I/O load,"shippingservice-1 shows elevated container filesystem writes (+0.04 SHAP) and memory failures (+0.03 SHAP). As a leaf service at depth 3, it is the most likely root cause. The anomaly is consistent with a container read I/O bottleneck.",['recommendationservice'],['container network packet corruption'],[1647747326],7991,5926.97,True,[],"{
+  ""component"": ""shippingservice-1"",
+  ""timestamp"": ""2022-03-20 11:30:00"",
+  ""reason"": ""container read I/O load"",
+  ""explanation"": ""shippingservice-1 shows elevated container filesystem writes (+0.04 SHAP) and memory failures (+0.03 SHAP). As a leaf service at depth 3, it is the most likely root cause. The anomaly is consistent with a container read I/O bottleneck.""
+}","=== INCIDENT SUMMARY ===
+Cloudbed: cloudbed-1
+Incident: cloudbed-1_2022-03-20_1130
+Time Window: 2022-03-20 11:30:00 to 2022-03-20 12:00:00
+Services: 40 | Edges: 158 | Traces: 24713
+
+=== TOP SUSPECTS ="
+cloudbed-1_2022-03-20_1200,task_6,recommendationservice2-0,2022-03-20 12:00:00,container filesystem read and write load,"recommendationservice2-0 shows negative SHAP values for container filesystem read seconds (-0.0268) and writes merged (-0.0240), indicating elevated load on the service's filesystem operations. As a top suspect with high probability (0.3880), it is likely the root cause of the incident.","['node-1', 'recommendationservice']","['node disk read I/O consumption', 'container CPU load']","[1647749271, 1647749457]",809,4377.17,True,[],"{
+  ""component"": ""recommendationservice2-0"",
+  ""timestamp"": ""2022-03-20 12:00:00"",
+  ""reason"": ""container filesystem read and write load"",
+  ""explanation"": ""recommendationservice2-0 shows negative SHAP values for container filesystem read seconds (-0.0268) and writes merged (-0.0240), indicating elevated load on the service's filesystem operations. As a top suspect with high probability (0.3880), it is likely the root cause of the incident.""
+}","=== INCIDENT SUMMARY ===
+Cloudbed: cloudbed-1
+Incident: cloudbed-1_2022-03-20_1200
+Time Window: 2022-03-20 12:00:00 to 2022-03-20 12:30:00
+Services: 40 | Edges: 158 | Traces: 25397
+
+=== TOP SUSPECTS ="
+cloudbed-1_2022-03-20_1300,task_5,shippingservice-1,2022-03-20 13:09:06,container read I/O load,"shippingservice-1 shows elevated container filesystem writes (+0.04 SHAP) and memory failures (+0.03 SHAP). As a leaf service at depth 3, it is the most likely root cause. The anomaly is consistent with a container read I/O bottleneck.",['node-2'],['node disk write I/O consumption'],[1647753199],7974,5850.16,True,[],"{
+  ""component"": ""shippingservice-1"",
+  ""timestamp"": ""2022-03-20 13:09:06"",
+  ""reason"": ""container read I/O load"",
+  ""explanation"": ""shippingservice-1 shows elevated container filesystem writes (+0.04 SHAP) and memory failures (+0.03 SHAP). As a leaf service at depth 3, it is the most likely root cause. The anomaly is consistent with a container read I/O bottleneck.""
+}","=== INCIDENT SUMMARY ===
+Cloudbed: cloudbed-1
+Incident: cloudbed-1_2022-03-20_1300
+Time Window: 2022-03-20 13:00:00 to 2022-03-20 13:30:00
+Services: 40 | Edges: 158 | Traces: 26156
+
+=== TOP SUSPECTS ="
+cloudbed-1_2022-03-20_1330,task_1,cartservice-2,2022-03-20 13:45:00,container read I/O load,"cartservice-2 shows elevated container filesystem writes (+0.04 SHAP) and memory failures (+0.03 SHAP). As a service at depth 1, it is the most likely root cause. The anomaly is consistent with a container read I/O bottleneck.","['node-4', 'node-6']","['node CPU load', 'node CPU load']","[1647754788, 1647755511]",6509,5707.28,True,[],"{
+  ""component"": ""cartservice-2"",
+  ""timestamp"": ""2022-03-20 13:45:00"",
+  ""reason"": ""container read I/O load"",
+  ""explanation"": ""cartservice-2 shows elevated container filesystem writes (+0.04 SHAP) and memory failures (+0.03 SHAP). As a service at depth 1, it is the most likely root cause. The anomaly is consistent with a container read I/O bottleneck.""
+}","=== INCIDENT SUMMARY ===
+Cloudbed: cloudbed-1
+Incident: cloudbed-1_2022-03-20_1330
+Time Window: 2022-03-20 13:30:00 to 2022-03-20 14:00:00
+Services: 40 | Edges: 158 | Traces: 25749
+
+=== TOP SUSPECTS ="
+cloudbed-1_2022-03-20_1400,task_1,recommendationservice2-0,2022-03-20 14:10:00,container filesystem read I/O load,"recommendationservice2-0 shows elevated container filesystem reads (+0.0205 SHAP), indicating a potential bottleneck in its read I/O operations. As the top suspect with the highest probability (0.7576), it is likely the root cause of the incident. The anomaly is consistent with a container read I/O bottleneck.","['shippingservice', 'recommendationservice2-0']","['container CPU load', 'container process termination']","[1647757395, 1647756886]",828,4375.87,True,[],"{
+  ""component"": ""recommendationservice2-0"",
+  ""timestamp"": ""2022-03-20 14:10:00"",
+  ""reason"": ""container filesystem read I/O load"",
+  ""explanation"": ""recommendationservice2-0 shows elevated container filesystem reads (+0.0205 SHAP), indicating a potential bottleneck in its read I/O operations. As the top suspect with the highest probability (0.7576), it is likely the root cause of the incident. The anomaly is consistent with a container read I/O bottleneck.""
+}","=== INCIDENT SUMMARY ===
+Cloudbed: cloudbed-1
+Incident: cloudbed-1_2022-03-20_1400
+Time Window: 2022-03-20 14:00:00 to 2022-03-20 14:30:00
+Services: 40 | Edges: 158 | Traces: 25657
+
+=== TOP SUSPECTS ="
+cloudbed-1_2022-03-20_1600,task_2,shippingservice-1,2022-03-20 16:09:06,container read I/O load,"shippingservice-1 shows elevated container filesystem write seconds (+0.0191 SHAP), memory failures (+0.0174 SHAP), and filesystem I/O time (+0.0166 SHAP). As a leaf service, it is the most likely root cause. The anomalies are consistent with a container read I/O bottleneck.",['shippingservice-1'],['container network packet retransmission'],[1647763803],835,4226.55,True,[],"{
+  ""component"": ""shippingservice-1"",
+  ""timestamp"": ""2022-03-20 16:09:06"",
+  ""reason"": ""container read I/O load"",
+  ""explanation"": ""shippingservice-1 shows elevated container filesystem write seconds (+0.0191 SHAP), memory failures (+0.0174 SHAP), and filesystem I/O time (+0.0166 SHAP). As a leaf service, it is the most likely root cause. The anomalies are consistent with a container read I/O bottleneck.""
+}","=== INCIDENT SUMMARY ===
+Cloudbed: cloudbed-1
+Incident: cloudbed-1_2022-03-20_1600
+Time Window: 2022-03-20 16:00:00 to 2022-03-20 16:30:00
+Services: 40 | Edges: 158 | Traces: 26488
+
+=== TOP SUSPECTS ="
+cloudbed-1_2022-03-20_1630,task_5,cartservice-0,2022-03-20 16:45:00,container read I/O load,"cartservice-0 shows elevated container filesystem reads (+0.04 SHAP) and memory failures (+0.03 SHAP). As a service at depth 1, it is the most likely root cause. The anomaly is consistent with a container read I/O bottleneck.",['currencyservice-0'],['container network packet corruption'],[1647765104],4596,5740.14,True,[],"{
+  ""component"": ""cartservice-0"",
+  ""timestamp"": ""2022-03-20 16:45:00"",
+  ""reason"": ""container read I/O load"",
+  ""explanation"": ""cartservice-0 shows elevated container filesystem reads (+0.04 SHAP) and memory failures (+0.03 SHAP). As a service at depth 1, it is the most likely root cause. The anomaly is consistent with a container read I/O bottleneck.""
+}","=== INCIDENT SUMMARY ===
+Cloudbed: cloudbed-1
+Incident: cloudbed-1_2022-03-20_1630
+Time Window: 2022-03-20 16:30:00 to 2022-03-20 17:00:00
+Services: 40 | Edges: 158 | Traces: 26354
+
+=== TOP SUSPECTS ="
+cloudbed-1_2022-03-20_1700,task_3,paymentservice2-0,2022-03-20 17:10:00,container CPU load and filesystem usage,"Paymentservice2-0 shows elevated container CPU load average (-0.0263 SHAP) and filesystem usage trend (-0.0298 SHAP). As a leaf service, it is the most likely root cause of the incident. The anomalies are consistent with a resource bottleneck.","['node-4', 'paymentservice']","['node CPU spike', 'container process termination']","[1647767561, 1647768199]",814,4179.85,True,[],"{
+  ""component"": ""paymentservice2-0"",
+  ""timestamp"": ""2022-03-20 17:10:00"",
+  ""reason"": ""container CPU load and filesystem usage"",
+  ""explanation"": ""Paymentservice2-0 shows elevated container CPU load average (-0.0263 SHAP) and filesystem usage trend (-0.0298 SHAP). As a leaf service, it is the most likely root cause of the incident. The anomalies are consistent with a resource bottleneck.""
+}","=== INCIDENT SUMMARY ===
+Cloudbed: cloudbed-1
+Incident: cloudbed-1_2022-03-20_1700
+Time Window: 2022-03-20 17:00:00 to 2022-03-20 17:30:00
+Services: 40 | Edges: 158 | Traces: 27597
+
+=== TOP SUSPECTS ="
+cloudbed-1_2022-03-20_1730,task_1,paymentservice2-0,2022-03-20 17:30:00,container CPU load and filesystem usage,"Paymentservice2-0 shows elevated container CPU load (-0.0247 SHAP) and filesystem usage (-0.0289 SHAP). As a leaf service, it is the most likely root cause of the incident. The anomalies are consistent with a resource bottleneck.",['node-5'],['node disk write I/O consumption'],[1647769222],826,3973.24,True,[],"{
+  ""component"": ""paymentservice2-0"",
+  ""timestamp"": ""2022-03-20 17:30:00"",
+  ""reason"": ""container CPU load and filesystem usage"",
+  ""explanation"": ""Paymentservice2-0 shows elevated container CPU load (-0.0247 SHAP) and filesystem usage (-0.0289 SHAP). As a leaf service, it is the most likely root cause of the incident. The anomalies are consistent with a resource bottleneck.""
+}","=== INCIDENT SUMMARY ===
+Cloudbed: cloudbed-1
+Incident: cloudbed-1_2022-03-20_1730
+Time Window: 2022-03-20 17:30:00 to 2022-03-20 18:00:00
+Services: 40 | Edges: 158 | Traces: 30004
+
+=== TOP SUSPECTS ="
+cloudbed-1_2022-03-20_1800,task_2,shippingservice-1,2022-03-20 09:09:06,container read I/O load,"shippingservice-1 shows elevated container filesystem writes (+0.04 SHAP) and memory failures (+0.03 SHAP). As a leaf service at depth 3, it is the most likely root cause. The anomaly is consistent with a container read I/O bottleneck.","['paymentservice', 'emailservice']","['container memory load', 'container network packet corruption']","[1647770808, 1647771846]",7969,5883.38,False,['Predicted timestamp 2022-03-20 09:09:06 is outside incident window (1647770400 - 1647772200)'],"{
+  ""component"": ""shippingservice-1"",
+  ""timestamp"": ""2022-03-20 09:09:06"",
+  ""reason"": ""container read I/O load"",
+  ""explanation"": ""shippingservice-1 shows elevated container filesystem writes (+0.04 SHAP) and memory failures (+0.03 SHAP). As a leaf service at depth 3, it is the most likely root cause. The anomaly is consistent with a container read I/O bottleneck.""
+}","=== INCIDENT SUMMARY ===
+Cloudbed: cloudbed-1
+Incident: cloudbed-1_2022-03-20_1800
+Time Window: 2022-03-20 18:00:00 to 2022-03-20 18:30:00
+Services: 40 | Edges: 158 | Traces: 31083
+
+=== TOP SUSPECTS ="
+cloudbed-1_2022-03-20_1900,task_6,cartservice-2,2022-03-20 19:15:00,container memory usage anomaly,"cartservice-2 shows elevated container memory usage, with a peak of 1.2722 times the mean value. As a service at depth 0, it is likely to be the root cause of the failure.",['frontend-2'],['container network packet retransmission'],[1647774333],6920,5565.39,True,[],"{
+  ""component"": ""cartservice-2"",
+  ""timestamp"": ""2022-03-20 19:15:00"",
+  ""reason"": ""container memory usage anomaly"",
+  ""explanation"": ""cartservice-2 shows elevated container memory usage, with a peak of 1.2722 times the mean value. As a service at depth 0, it is likely to be the root cause of the failure.""
+}","=== INCIDENT SUMMARY ===
+Cloudbed: cloudbed-1
+Incident: cloudbed-1_2022-03-20_1900
+Time Window: 2022-03-20 19:00:00 to 2022-03-20 19:30:00
+Services: 40 | Edges: 158 | Traces: 32021
+
+=== TOP SUSPECTS ="
+cloudbed-1_2022-03-20_1930,task_6,paymentservice-1,2022-03-20 19:30:00,container memory consumption,"Paymentservice-1 is the top suspect with a probability of 0.4540, indicating it's the most likely root cause. The evidence shows negative SHAP values for container_memory_cache_changepoint (-0.0194), container_cpu_user_seconds_mean (-0.0170), and container_memory_failures.container.pgmajfault_peak_to_mean (-0.0143). As a leaf service, paymentservice-1 is more likely to be the root cause than entry-point services.",['node-4'],['node disk read I/O consumption'],[1647776146],817,5027.92,True,[],"{
+  ""component"": ""paymentservice-1"",
+  ""timestamp"": ""2022-03-20 19:30:00"",
+  ""reason"": ""container memory consumption"",
+  ""explanation"": ""Paymentservice-1 is the top suspect with a probability of 0.4540, indicating it's the most likely root cause. The evidence shows negative SHAP values for container_memory_cache_changepoint (-0.0194), container_cpu_user_seconds_mean (-0.0170), and container_memory_failures.container.pgmajfault_peak_to_mean (-0.0143). As a leaf service, paymentservice-1 is more likely to be the root cause than entry-point services.""
+}","=== INCIDENT SUMMARY ===
+Cloudbed: cloudbed-1
+Incident: cloudbed-1_2022-03-20_1930
+Time Window: 2022-03-20 19:30:00 to 2022-03-20 20:00:00
+Services: 40 | Edges: 158 | Traces: 31894
+
+=== TOP SUSPECTS ="
+cloudbed-1_2022-03-20_2000,task_6,shippingservice2-0,2022-03-20 20:00:00,container filesystem read I/O load,"shippingservice2-0 shows elevated container filesystem reads (+0.0195 SHAP), io time (+0.0151 SHAP), and limit (+0.0147 SHAP). As a leaf service, it is the most likely root cause. The anomalies are consistent with a container read I/O bottleneck.",['shippingservice2-0'],['container CPU load'],[1647778982],839,4172.44,True,[],"{
+  ""component"": ""shippingservice2-0"",
+  ""timestamp"": ""2022-03-20 20:00:00"",
+  ""reason"": ""container filesystem read I/O load"",
+  ""explanation"": ""shippingservice2-0 shows elevated container filesystem reads (+0.0195 SHAP), io time (+0.0151 SHAP), and limit (+0.0147 SHAP). As a leaf service, it is the most likely root cause. The anomalies are consistent with a container read I/O bottleneck.""
+}","=== INCIDENT SUMMARY ===
+Cloudbed: cloudbed-1
+Incident: cloudbed-1_2022-03-20_2000
+Time Window: 2022-03-20 20:00:00 to 2022-03-20 20:30:00
+Services: 40 | Edges: 158 | Traces: 30339
+
+=== TOP SUSPECTS ="
+cloudbed-1_2022-03-20_2100,task_5,currencyservice-0,2022-03-20 21:15:00,container CPU load and disk I/O issues,"currencyservice-0 shows elevated container CPU system seconds mean (-0.0192 SHAP) and disk write seconds autocorrelation lag1 (-0.0269 SHAP). As a leaf service, it is the most likely root cause. The anomalies are consistent with a container CPU load and disk I/O bottleneck.",['emailservice'],['container packet loss'],[1647782181],857,4334.4,True,[],"{
+  ""component"": ""currencyservice-0"",
+  ""timestamp"": ""2022-03-20 21:15:00"",
+  ""reason"": ""container CPU load and disk I/O issues"",
+  ""explanation"": ""currencyservice-0 shows elevated container CPU system seconds mean (-0.0192 SHAP) and disk write seconds autocorrelation lag1 (-0.0269 SHAP). As a leaf service, it is the most likely root cause. The anomalies are consistent with a container CPU load and disk I/O bottleneck.""
+}","=== INCIDENT SUMMARY ===
+Cloudbed: cloudbed-1
+Incident: cloudbed-1_2022-03-20_2100
+Time Window: 2022-03-20 21:00:00 to 2022-03-20 21:30:00
+Services: 40 | Edges: 158 | Traces: 22858
+
+=== TOP SUSPECTS ="
+cloudbed-1_2022-03-20_2130,task_4,cartservice-0,2022-03-20 21:30:00,container filesystem read I/O load,"cartservice-0 shows elevated container filesystem reads (+0.0174 SHAP), writes (+0.0167 SHAP), and IO time (+0.0157 SHAP). As the top suspect with a high probability (0.6697) and no propagation paths, it is the most likely root cause. The anomaly is consistent with a container read I/O bottleneck.","['cartservice-0', 'node-1']","['container memory load', 'node disk space consumption']","[1647783016, 1647784337]",824,4614.73,True,[],"{
+  ""component"": ""cartservice-0"",
+  ""timestamp"": ""2022-03-20 21:30:00"",
+  ""reason"": ""container filesystem read I/O load"",
+  ""explanation"": ""cartservice-0 shows elevated container filesystem reads (+0.0174 SHAP), writes (+0.0167 SHAP), and IO time (+0.0157 SHAP). As the top suspect with a high probability (0.6697) and no propagation paths, it is the most likely root cause. The anomaly is consistent with a container read I/O bottleneck.""
+}","=== INCIDENT SUMMARY ===
+Cloudbed: cloudbed-1
+Incident: cloudbed-1_2022-03-20_2130
+Time Window: 2022-03-20 21:30:00 to 2022-03-20 22:00:00
+Services: 40 | Edges: 158 | Traces: 16113
+
+=== TOP SUSPECTS ="
+cloudbed-1_2022-03-20_2230,task_3,cartservice-0,2022-03-20 22:30:00,High-error edges and services,"The high error rate in cartservice-0 is likely due to the high-error edges (>5%) between frontend-1, frontend2-0, frontend-0, and cartservice-0. Additionally, the high-error service (>10%) of cartservice-2, cartservice2-0, cartservice-0, and cartservice-1 suggests a potential issue with the cartservice component.",['node-3'],['node disk read I/O consumption'],[1647788164],7676,6616.08,True,[],"{
+  ""component"": ""cartservice-0"",
+  ""timestamp"": ""2022-03-20 22:30:00"",
+  ""reason"": ""High-error edges and services"",
+  ""explanation"": ""The high error rate in cartservice-0 is likely due to the high-error edges (>5%) between frontend-1, frontend2-0, frontend-0, and cartservice-0. Additionally, the high-error service (>10%) of cartservice-2, cartservice2-0, cartservice-0, and cartservice-1 suggests a potential issue with the cartservice component.""
+}","=== INCIDENT SUMMARY ===
+Cloudbed: cloudbed-1
+Incident: cloudbed-1_2022-03-20_2230
+Time Window: 2022-03-20 22:30:00 to 2022-03-20 23:00:00
+Services: 40 | Edges: 158 | Traces: 8314
+
+=== TOP SUSPECTS =="
+cloudbed-1_2022-03-20_2300,task_7,shippingservice-1,2022-03-20 23:15:00,container read I/O load,"shippingservice-1 shows elevated container filesystem writes (+0.04 SHAP) and memory failures (+0.03 SHAP). As a leaf service at depth 3, it is the most likely root cause. The anomaly is consistent with a container read I/O bottleneck.",['checkoutservice-2'],['container memory load'],[1647788966],7958,5947.3,True,[],"{
+  ""component"": ""shippingservice-1"",
+  ""timestamp"": ""2022-03-20 23:15:00"",
+  ""reason"": ""container read I/O load"",
+  ""explanation"": ""shippingservice-1 shows elevated container filesystem writes (+0.04 SHAP) and memory failures (+0.03 SHAP). As a leaf service at depth 3, it is the most likely root cause. The anomaly is consistent with a container read I/O bottleneck.""
+}","=== INCIDENT SUMMARY ===
+Cloudbed: cloudbed-1
+Incident: cloudbed-1_2022-03-20_2300
+Time Window: 2022-03-20 23:00:00 to 2022-03-20 23:30:00
+Services: 40 | Edges: 158 | Traces: 8416
+
+=== TOP SUSPECTS =="
+cloudbed-1_2022-03-20_0830,task_2,cartservice-2,2022-03-20 09:00:00,high-error rate,cartservice-2 shows a high error rate of 48.0% and is the most likely root cause due to its elevated container filesystem writes (+0.04 SHAP) and memory failures (+0.03 SHAP).,"['adservice', 'cartservice']","['container network latency', 'container network latency']","[1647737329, 1647736751]",7237,5532.96,True,[],"{
+  ""component"": ""cartservice-2"",
+  ""timestamp"": ""2022-03-20 09:00:00"",
+  ""reason"": ""high-error rate"",
+  ""explanation"": ""cartservice-2 shows a high error rate of 48.0% and is the most likely root cause due to its elevated container filesystem writes (+0.04 SHAP) and memory failures (+0.03 SHAP).""
+}","=== INCIDENT SUMMARY ===
+Cloudbed: cloudbed-1
+Incident: cloudbed-1_2022-03-20_0830
+Time Window: 2022-03-20 08:30:00 to 2022-03-20 09:00:00
+Services: 40 | Edges: 158 | Traces: 8512
+
+=== TOP SUSPECTS =="
+cloudbed-1_2022-03-20_2200,task_6,frontend-1,2022-03-20 22:00:06,container CPU load and disk write load,"The top suspect is frontend-1 with a probability of 0.5976. The evidence shows elevated container CPU load average (+0.0169) and disk write seconds (-0.0127), indicating a potential bottleneck in the service's processing power or storage I/O. As an entry-point service, it is likely that this issue propagated to other services.",['frontend-1'],['container network latency'],[1647784872],812,4805.38,True,[],"{
+  ""component"": ""frontend-1"",
+  ""timestamp"": ""2022-03-20 22:00:06"",
+  ""reason"": ""container CPU load and disk write load"",
+  ""explanation"": ""The top suspect is frontend-1 with a probability of 0.5976. The evidence shows elevated container CPU load average (+0.0169) and disk write seconds (-0.0127), indicating a potential bottleneck in the service's processing power or storage I/O. As an entry-point service, it is likely that this issue propagated to other services.""
+}","=== INCIDENT SUMMARY ===
+Cloudbed: cloudbed-1
+Incident: cloudbed-1_2022-03-20_2200
+Time Window: 2022-03-20 22:00:00 to 2022-03-20 22:30:00
+Services: 40 | Edges: 158 | Traces: 10462
+
+=== TOP SUSPECTS ="
+cloudbed-1_2022-03-20_1500,task_2,shippingservice-2,2022-03-20 15:00:00,container CPU load,"shippingservice-2 shows elevated container CPU load average (-0.0296 SHAP) and CFS periods changepoint (-0.0266 SHAP). As a leaf service, it is the most likely root cause. The anomaly is consistent with a container CPU bottleneck.",['shippingservice'],['container process termination'],[1647761243],826,4016.84,True,[],"{
+  ""component"": ""shippingservice-2"",
+  ""timestamp"": ""2022-03-20 15:00:00"",
+  ""reason"": ""container CPU load"",
+  ""explanation"": ""shippingservice-2 shows elevated container CPU load average (-0.0296 SHAP) and CFS periods changepoint (-0.0266 SHAP). As a leaf service, it is the most likely root cause. The anomaly is consistent with a container CPU bottleneck.""
+}","=== INCIDENT SUMMARY ===
+Cloudbed: cloudbed-1
+Incident: cloudbed-1_2022-03-20_1500
+Time Window: 2022-03-20 15:00:00 to 2022-03-20 15:30:00
+Services: 40 | Edges: 158 | Traces: 25697
+
+=== TOP SUSPECTS ="
+cloudbed-1_2022-03-21_0030,task_7,emailservice-0,2022-03-21 00:30:06,container filesystem write load,"emailservice-0 shows elevated container filesystem write lag (-0.0246 SHAP) and usage trend (-0.0202 SHAP). As a leaf service, it is the most likely root cause. The anomaly is consistent with a container filesystem write bottleneck.",['cartservice'],['container network packet retransmission'],[1647794245],830,3990.59,True,[],"{
+  ""component"": ""emailservice-0"",
+  ""timestamp"": ""2022-03-21 00:30:06"",
+  ""reason"": ""container filesystem write load"",
+  ""explanation"": ""emailservice-0 shows elevated container filesystem write lag (-0.0246 SHAP) and usage trend (-0.0202 SHAP). As a leaf service, it is the most likely root cause. The anomaly is consistent with a container filesystem write bottleneck.""
+}","=== INCIDENT SUMMARY ===
+Cloudbed: cloudbed-1
+Incident: cloudbed-1_2022-03-21_0030
+Time Window: 2022-03-21 00:30:00 to 2022-03-21 01:00:00
+Services: 40 | Edges: 158 | Traces: 8601
+
+=== TOP SUSPECTS =="
+cloudbed-1_2022-03-21_0100,task_1,cartservice-0,2022-03-21 01:15:00,memory mapped file anomaly,"cartservice-0 shows a significant increase in memory mapped files (+56.0853), indicating a potential issue with the service's memory management.","['cartservice-0', 'productcatalogservice-2']","['container network packet retransmission', 'container read I/O load']","[1647796005, 1647796830]",7576,5204.96,True,[],"{
+  ""component"": ""cartservice-0"",
+  ""timestamp"": ""2022-03-21 01:15:00"",
+  ""reason"": ""memory mapped file anomaly"",
+  ""explanation"": ""cartservice-0 shows a significant increase in memory mapped files (+56.0853), indicating a potential issue with the service's memory management.""
+}","=== INCIDENT SUMMARY ===
+Cloudbed: cloudbed-1
+Incident: cloudbed-1_2022-03-21_0100
+Time Window: 2022-03-21 01:00:00 to 2022-03-21 01:30:00
+Services: 40 | Edges: 158 | Traces: 8533
+
+=== TOP SUSPECTS =="
+cloudbed-1_2022-03-21_0130,task_5,cartservice-0,2022-03-21 01:45:00,high-error rate and high-container read I/O load,"cartservice-0 shows a high error rate (47.8%) and elevated container filesystem writes (+0.04 SHAP) and memory failures (+0.03 SHAP). As a service at depth 1, it is the most likely root cause of the failure.",['node-5'],['node disk read I/O consumption'],[1647798275],6066,6070.22,True,[],"{
+  ""component"": ""cartservice-0"",
+  ""timestamp"": ""2022-03-21 01:45:00"",
+  ""reason"": ""high-error rate and high-container read I/O load"",
+  ""explanation"": ""cartservice-0 shows a high error rate (47.8%) and elevated container filesystem writes (+0.04 SHAP) and memory failures (+0.03 SHAP). As a service at depth 1, it is the most likely root cause of the failure.""
+}","=== INCIDENT SUMMARY ===
+Cloudbed: cloudbed-1
+Incident: cloudbed-1_2022-03-21_0130
+Time Window: 2022-03-21 01:30:00 to 2022-03-21 02:00:00
+Services: 40 | Edges: 158 | Traces: 8529
+
+=== TOP SUSPECTS =="
+cloudbed-1_2022-03-21_0200,task_2,recommendationservice-2,2022-03-21 02:15:00,container CPU load average,"recommendationservice-2 has the highest probability of being the root cause with a SHAP value indicating elevated container CPU load average. As a leaf service, it is more likely to be the root cause than entry-point services.","['node-5', 'recommendationservice']","['node disk write I/O consumption', 'container process termination']","[1647800098, 1647800799]",812,3879.32,True,[],"{
+  ""component"": ""recommendationservice-2"",
+  ""timestamp"": ""2022-03-21 02:15:00"",
+  ""reason"": ""container CPU load average"",
+  ""explanation"": ""recommendationservice-2 has the highest probability of being the root cause with a SHAP value indicating elevated container CPU load average. As a leaf service, it is more likely to be the root cause than entry-point services.""
+}","=== INCIDENT SUMMARY ===
+Cloudbed: cloudbed-1
+Incident: cloudbed-1_2022-03-21_0200
+Time Window: 2022-03-21 02:00:00 to 2022-03-21 02:30:00
+Services: 40 | Edges: 158 | Traces: 8570
+
+=== TOP SUSPECTS =="
+cloudbed-1_2022-03-21_0330,task_7,cartservice-2,2022-03-21 03:45:00,High-error edges (>5%) and High-error services (>10%): cartservice-2 has a high error rate of 47.9%,"The anomaly is consistent with a service-level issue, as indicated by the high error rates in both edges and services.",['node-6'],['node disk write I/O consumption'],[1647805154],6430,5677.78,True,[],"{
+  ""component"": ""cartservice-2"",
+  ""timestamp"": ""2022-03-21 03:45:00"",
+  ""reason"": ""High-error edges (>5%) and High-error services (>10%): cartservice-2 has a high error rate of 47.9%"",
+  ""explanation"": ""The anomaly is consistent with a service-level issue, as indicated by the high error rates in both edges and services.""
+}","=== INCIDENT SUMMARY ===
+Cloudbed: cloudbed-1
+Incident: cloudbed-1_2022-03-21_0330
+Time Window: 2022-03-21 03:30:00 to 2022-03-21 04:00:00
+Services: 40 | Edges: 158 | Traces: 8531
+
+=== TOP SUSPECTS =="
+cloudbed-1_2022-03-21_0430,task_4,currencyservice-2,2022-03-21 04:45:00,container memory usage anomaly,"currencyservice-2 shows elevated container memory usage (+0.05 SHAP) and CPU usage (+0.02 SHAP). As a leaf service at depth 3, it is the most likely root cause.",['cartservice'],['container network packet retransmission'],[1647808364],7876,5630.04,True,[],"{
+  ""component"": ""currencyservice-2"",
+  ""timestamp"": ""2022-03-21 04:45:00"",
+  ""reason"": ""container memory usage anomaly"",
+  ""explanation"": ""currencyservice-2 shows elevated container memory usage (+0.05 SHAP) and CPU usage (+0.02 SHAP). As a leaf service at depth 3, it is the most likely root cause.""
+}","=== INCIDENT SUMMARY ===
+Cloudbed: cloudbed-1
+Incident: cloudbed-1_2022-03-21_0430
+Time Window: 2022-03-21 04:30:00 to 2022-03-21 05:00:00
+Services: 40 | Edges: 158 | Traces: 8398
+
+=== TOP SUSPECTS =="
+cloudbed-1_2022-03-21_0530,task_1,cartservice-2,2022-03-21 05:45:00,high-error rate,cartservice-2 shows a high error rate of 48.0% and is the most likely root cause of the failure.,['shippingservice2-0'],['container network packet corruption'],[1647812163],5632,5097.76,True,[],"{
+  ""component"": ""cartservice-2"",
+  ""timestamp"": ""2022-03-21 05:45:00"",
+  ""reason"": ""high-error rate"",
+  ""explanation"": ""cartservice-2 shows a high error rate of 48.0% and is the most likely root cause of the failure.""
+}","=== INCIDENT SUMMARY ===
+Cloudbed: cloudbed-1
+Incident: cloudbed-1_2022-03-21_0530
+Time Window: 2022-03-21 05:30:00 to 2022-03-21 06:00:00
+Services: 40 | Edges: 158 | Traces: 8541
+
+=== TOP SUSPECTS =="
+cloudbed-1_2022-03-21_0700,task_4,currencyservice-1,2022-03-21 07:10:00,container CPU load,"currencyservice-1 shows negative SHAP values for container filesystem writes, inodes free, and CPU load average changepoint. As a leaf service at the bottom of the call graph, it is likely that currencyservice-1 was experiencing high CPU usage, leading to errors propagated through the system.",['adservice2-0'],['container read I/O load'],[1647818816],814,4272.11,True,[],"{
+  ""component"": ""currencyservice-1"",
+  ""timestamp"": ""2022-03-21 07:10:00"",
+  ""reason"": ""container CPU load"",
+  ""explanation"": ""currencyservice-1 shows negative SHAP values for container filesystem writes, inodes free, and CPU load average changepoint. As a leaf service at the bottom of the call graph, it is likely that currencyservice-1 was experiencing high CPU usage, leading to errors propagated through the system.""
+}","=== INCIDENT SUMMARY ===
+Cloudbed: cloudbed-1
+Incident: cloudbed-1_2022-03-21_0700
+Time Window: 2022-03-21 07:00:00 to 2022-03-21 07:30:00
+Services: 30 | Edges: 138 | Traces: 8502
+
+=== TOP SUSPECTS =="
+cloudbed-1_2022-03-21_0730,task_1,cartservice-1,2022-03-21 07:45:00,memory usage anomaly,"cartservice-1 shows elevated memory usage (+0.05 SHAP) and container filesystem writes (+0.04 SHAP). As a leaf service at depth 3, it is the most likely root cause.","['node-6', 'productcatalogservice-0']","['node disk read I/O consumption', 'container CPU load']","[1647819971, 1647820502]",7882,5531.7,True,[],"{
+  ""component"": ""cartservice-1"",
+  ""timestamp"": ""2022-03-21 07:45:00"",
+  ""reason"": ""memory usage anomaly"",
+  ""explanation"": ""cartservice-1 shows elevated memory usage (+0.05 SHAP) and container filesystem writes (+0.04 SHAP). As a leaf service at depth 3, it is the most likely root cause.""
+}","=== INCIDENT SUMMARY ===
+Cloudbed: cloudbed-1
+Incident: cloudbed-1_2022-03-21_0730
+Time Window: 2022-03-21 07:30:00 to 2022-03-21 08:00:00
+Services: 30 | Edges: 138 | Traces: 8551
+
+=== TOP SUSPECTS =="
+cloudbed-1_2022-03-21_0300,task_7,adservice2-0,2022-03-21 03:15:00,container filesystem writes and I/O load,adservice2-0 is a leaf service with high container filesystem writes (-0.0371 SHAP) and I/O current peak to mean (-0.0215 SHAP). These anomalies are consistent with a root cause related to container filesystem usage and I/O load.,['checkoutservice'],['container network packet corruption'],[1647803448],814,4249.29,True,[],"{
+  ""component"": ""adservice2-0"",
+  ""timestamp"": ""2022-03-21 03:15:00"",
+  ""reason"": ""container filesystem writes and I/O load"",
+  ""explanation"": ""adservice2-0 is a leaf service with high container filesystem writes (-0.0371 SHAP) and I/O current peak to mean (-0.0215 SHAP). These anomalies are consistent with a root cause related to container filesystem usage and I/O load.""
+}","=== INCIDENT SUMMARY ===
+Cloudbed: cloudbed-1
+Incident: cloudbed-1_2022-03-21_0300
+Time Window: 2022-03-21 03:00:00 to 2022-03-21 03:30:00
+Services: 40 | Edges: 158 | Traces: 8553
+
+=== TOP SUSPECTS =="
+cloudbed-2_2022-03-20_0830,task_3,cartservice-1,2022-03-20 09:00:00,container memory max usage,"cartservice-1 shows elevated container memory max usage (+0.75 SHAP) and spectral entropy (0.4643). As a leaf service at depth 4, it is the most likely root cause.","['recommendationservice2-0', 'node-6']","['container write I/O load', 'node CPU load']","[1647736507, 1647737295]",7995,5566.86,True,[],"{
+  ""component"": ""cartservice-1"",
+  ""timestamp"": ""2022-03-20 09:00:00"",
+  ""reason"": ""container memory max usage"",
+  ""explanation"": ""cartservice-1 shows elevated container memory max usage (+0.75 SHAP) and spectral entropy (0.4643). As a leaf service at depth 4, it is the most likely root cause.""
+}","=== INCIDENT SUMMARY ===
+Cloudbed: cloudbed-2
+Incident: cloudbed-2_2022-03-20_0830
+Time Window: 2022-03-20 08:30:00 to 2022-03-20 09:00:00
+Services: 40 | Edges: 158 | Traces: 8660
+
+=== TOP SUSPECTS =="
+cloudbed-2_2022-03-20_0900,task_2,cartservice2-0,2022-03-20 09:15:00,container CPU load,"cartservice2-0 is the top suspect with a probability of 39.31%. The evidence shows negative SHAP values for container CPU load average, filesystem writes, and I/O current, indicating elevated CPU usage and potential bottlenecks in these areas. As a leaf service at depth 1, cartservice2-0 is likely the root cause of the incident.",['cartservice2-0'],['container memory load'],[1647739015],825,4690.49,True,[],"{
+  ""component"": ""cartservice2-0"",
+  ""timestamp"": ""2022-03-20 09:15:00"",
+  ""reason"": ""container CPU load"",
+  ""explanation"": ""cartservice2-0 is the top suspect with a probability of 39.31%. The evidence shows negative SHAP values for container CPU load average, filesystem writes, and I/O current, indicating elevated CPU usage and potential bottlenecks in these areas. As a leaf service at depth 1, cartservice2-0 is likely the root cause of the incident.""
+}","=== INCIDENT SUMMARY ===
+Cloudbed: cloudbed-2
+Incident: cloudbed-2_2022-03-20_0900
+Time Window: 2022-03-20 09:00:00 to 2022-03-20 09:30:00
+Services: 40 | Edges: 158 | Traces: 8721
+
+=== TOP SUSPECTS =="
+cloudbed-2_2022-03-20_0930,task_6,cartservice-0,2022-03-20 09:30:00,high-error rate due to container read I/O load,"cartservice-0 shows a high error rate (48.2%) and is connected to frontend-0, which also has a high error rate. This suggests that cartservice-0 may be the root cause of the failure.",['productcatalogservice'],['container network packet corruption'],[1647740269],3764,5694.18,True,[],"{
+  ""component"": ""cartservice-0"",
+  ""timestamp"": ""2022-03-20 09:30:00"",
+  ""reason"": ""high-error rate due to container read I/O load"",
+  ""explanation"": ""cartservice-0 shows a high error rate (48.2%) and is connected to frontend-0, which also has a high error rate. This suggests that cartservice-0 may be the root cause of the failure.""
+}","=== INCIDENT SUMMARY ===
+Cloudbed: cloudbed-2
+Incident: cloudbed-2_2022-03-20_0930
+Time Window: 2022-03-20 09:30:00 to 2022-03-20 10:00:00
+Services: 40 | Edges: 158 | Traces: 9926
+
+=== TOP SUSPECTS =="
+cloudbed-2_2022-03-20_1030,task_3,paymentservice-2,2022-03-20 10:45:00,container memory usage anomaly,"paymentservice-2 shows elevated container memory usage (+0.04 SHAP) and filesystem reads (+0.03 SHAP). As a leaf service at depth 3, it is the most likely root cause.","['currencyservice-0', 'node-4']","['container read I/O load', 'node disk read I/O consumption']","[1647743634, 1647744775]",7873,5544.59,True,[],"{
+  ""component"": ""paymentservice-2"",
+  ""timestamp"": ""2022-03-20 10:45:00"",
+  ""reason"": ""container memory usage anomaly"",
+  ""explanation"": ""paymentservice-2 shows elevated container memory usage (+0.04 SHAP) and filesystem reads (+0.03 SHAP). As a leaf service at depth 3, it is the most likely root cause.""
+}","=== INCIDENT SUMMARY ===
+Cloudbed: cloudbed-2
+Incident: cloudbed-2_2022-03-20_1030
+Time Window: 2022-03-20 10:30:00 to 2022-03-20 11:00:00
+Services: 40 | Edges: 158 | Traces: 21083
+
+=== TOP SUSPECTS ="
+cloudbed-2_2022-03-20_1100,task_6,currencyservice-0,2022-03-20 11:15:00,container filesystem write load,currencyservice-0 is a leaf service with high container filesystem writes (-0.0418 SHAP) and autocorrelated lag1 inodes free (-0.0208 SHAP). This anomaly is consistent with a container filesystem write bottleneck.,"['recommendationservice2-0', 'frontend-0']","['container CPU load', 'container CPU load']","[1647745687, 1647746749]",823,3927.89,True,[],"{
+  ""component"": ""currencyservice-0"",
+  ""timestamp"": ""2022-03-20 11:15:00"",
+  ""reason"": ""container filesystem write load"",
+  ""explanation"": ""currencyservice-0 is a leaf service with high container filesystem writes (-0.0418 SHAP) and autocorrelated lag1 inodes free (-0.0208 SHAP). This anomaly is consistent with a container filesystem write bottleneck.""
+}","=== INCIDENT SUMMARY ===
+Cloudbed: cloudbed-2
+Incident: cloudbed-2_2022-03-20_1100
+Time Window: 2022-03-20 11:00:00 to 2022-03-20 11:30:00
+Services: 40 | Edges: 158 | Traces: 23773
+
+=== TOP SUSPECTS ="
+cloudbed-2_2022-03-20_1130,task_1,recommendationservice2-0,2022-03-20 11:30:00,container filesystem writes and inode consumption,"The top suspect, recommendationservice2-0, shows negative SHAP values for container filesystem writes, inodes free, and CPU system seconds. As a leaf service at depth 1, it is the most likely root cause. The anomalies are consistent with a resource bottleneck or exhaustion.",['adservice-1'],['container network packet retransmission'],[1647748348],804,4254.89,True,[],"{
+  ""component"": ""recommendationservice2-0"",
+  ""timestamp"": ""2022-03-20 11:30:00"",
+  ""reason"": ""container filesystem writes and inode consumption"",
+  ""explanation"": ""The top suspect, recommendationservice2-0, shows negative SHAP values for container filesystem writes, inodes free, and CPU system seconds. As a leaf service at depth 1, it is the most likely root cause. The anomalies are consistent with a resource bottleneck or exhaustion.""
+}","=== INCIDENT SUMMARY ===
+Cloudbed: cloudbed-2
+Incident: cloudbed-2_2022-03-20_1130
+Time Window: 2022-03-20 11:30:00 to 2022-03-20 12:00:00
+Services: 40 | Edges: 158 | Traces: 25170
+
+=== TOP SUSPECTS ="
+cloudbed-2_2022-03-20_1200,task_5,currencyservice-1,2022-03-20 12:00:00,container filesystem write load and memory failures,"currencyservice-1 shows elevated container filesystem writes (-0.0289 SHAP) and memory failures (-0.0208 SHAP). As a leaf service, it is the most likely root cause. The anomalies are consistent with a container read I/O bottleneck or high memory usage.",['currencyservice'],['container read I/O load'],[1647749225],842,4111.79,True,[],"{
+  ""component"": ""currencyservice-1"",
+  ""timestamp"": ""2022-03-20 12:00:00"",
+  ""reason"": ""container filesystem write load and memory failures"",
+  ""explanation"": ""currencyservice-1 shows elevated container filesystem writes (-0.0289 SHAP) and memory failures (-0.0208 SHAP). As a leaf service, it is the most likely root cause. The anomalies are consistent with a container read I/O bottleneck or high memory usage.""
+}","=== INCIDENT SUMMARY ===
+Cloudbed: cloudbed-2
+Incident: cloudbed-2_2022-03-20_1200
+Time Window: 2022-03-20 12:00:00 to 2022-03-20 12:30:00
+Services: 40 | Edges: 158 | Traces: 26222
+
+=== TOP SUSPECTS ="
+cloudbed-2_2022-03-20_1230,task_2,shippingservice-1,2022-03-20 12:35:00,container CPU load,"shippingservice-1 shows elevated container CPU CFS periods spectral entropy (-0.0175 SHAP) and last seen peak to mean (-0.0161 SHAP). As a leaf service, it is the most likely root cause. The anomaly is consistent with a container CPU load issue.","['shippingservice', 'node-4']","['container read I/O load', 'node CPU load']","[1647750907, 1647752146]",838,4209.96,True,[],"{
+  ""component"": ""shippingservice-1"",
+  ""timestamp"": ""2022-03-20 12:35:00"",
+  ""reason"": ""container CPU load"",
+  ""explanation"": ""shippingservice-1 shows elevated container CPU CFS periods spectral entropy (-0.0175 SHAP) and last seen peak to mean (-0.0161 SHAP). As a leaf service, it is the most likely root cause. The anomaly is consistent with a container CPU load issue.""
+}","=== INCIDENT SUMMARY ===
+Cloudbed: cloudbed-2
+Incident: cloudbed-2_2022-03-20_1230
+Time Window: 2022-03-20 12:30:00 to 2022-03-20 13:00:00
+Services: 40 | Edges: 158 | Traces: 26669
+
+=== TOP SUSPECTS ="
+cloudbed-2_2022-03-20_1300,task_5,shippingservice-1,2022-03-20 13:09:06,container filesystem writes and inode consumption,"shippingservice-1 shows elevated container filesystem writes (-0.0512 SHAP) and inode consumption (-0.0249 SHAP). As a leaf service, it is the most likely root cause. The anomalies are consistent with a disk I/O bottleneck or high disk usage.",['node-5'],['node disk read I/O consumption'],[1647753141],842,4113.39,True,[],"{
+  ""component"": ""shippingservice-1"",
+  ""timestamp"": ""2022-03-20 13:09:06"",
+  ""reason"": ""container filesystem writes and inode consumption"",
+  ""explanation"": ""shippingservice-1 shows elevated container filesystem writes (-0.0512 SHAP) and inode consumption (-0.0249 SHAP). As a leaf service, it is the most likely root cause. The anomalies are consistent with a disk I/O bottleneck or high disk usage.""
+}","=== INCIDENT SUMMARY ===
+Cloudbed: cloudbed-2
+Incident: cloudbed-2_2022-03-20_1300
+Time Window: 2022-03-20 13:00:00 to 2022-03-20 13:30:00
+Services: 40 | Edges: 158 | Traces: 26110
+
+=== TOP SUSPECTS ="
+cloudbed-2_2022-03-20_1430,task_2,emailservice-1,2022-03-20 14:30:00,container CPU load,"emailservice-1 is the top suspect with a probability of 0.3077, indicating it is the most likely root cause. The evidence shows negative SHAP values for container CPU usage and filesystem usage, suggesting elevated loads on this leaf service.",['emailservice-1'],['container write I/O load'],[1647757979],820,3879.76,True,[],"{
+  ""component"": ""emailservice-1"",
+  ""timestamp"": ""2022-03-20 14:30:00"",
+  ""reason"": ""container CPU load"",
+  ""explanation"": ""emailservice-1 is the top suspect with a probability of 0.3077, indicating it is the most likely root cause. The evidence shows negative SHAP values for container CPU usage and filesystem usage, suggesting elevated loads on this leaf service.""
+}","=== INCIDENT SUMMARY ===
+Cloudbed: cloudbed-2
+Incident: cloudbed-2_2022-03-20_1430
+Time Window: 2022-03-20 14:30:00 to 2022-03-20 15:00:00
+Services: 40 | Edges: 158 | Traces: 25392
+
+=== TOP SUSPECTS ="
+cloudbed-2_2022-03-20_1500,task_2,currencyservice-1,2022-03-20 15:10:00,container memory mapped file anomaly,"currencyservice-1 shows elevated container memory mapped files (+21.22 SHAP), indicating a potential memory bottleneck.","['checkoutservice-0', 'emailservice']","['container CPU load', 'container network packet retransmission']","[1647759731, 1647761261]",7901,5043.4,True,[],"{
+  ""component"": ""currencyservice-1"",
+  ""timestamp"": ""2022-03-20 15:10:00"",
+  ""reason"": ""container memory mapped file anomaly"",
+  ""explanation"": ""currencyservice-1 shows elevated container memory mapped files (+21.22 SHAP), indicating a potential memory bottleneck.""
+}","=== INCIDENT SUMMARY ===
+Cloudbed: cloudbed-2
+Incident: cloudbed-2_2022-03-20_1500
+Time Window: 2022-03-20 15:00:00 to 2022-03-20 15:30:00
+Services: 40 | Edges: 158 | Traces: 25677
+
+=== TOP SUSPECTS ="
+cloudbed-2_2022-03-20_1530,task_3,cartservice-2,2022-03-20 15:45:00,high-error rate due to elevated container filesystem writes and memory failures,"cartservice-2 shows a high error rate of 48.0% with elevated container filesystem writes (+0.04 SHAP) and memory failures (+0.03 SHAP). As a service at depth 0, it is the most likely root cause.","['node-2', 'node-6']","['node CPU load', 'node CPU spike']","[1647762523, 1647763127]",7646,6073.65,True,[],"{
+  ""component"": ""cartservice-2"",
+  ""timestamp"": ""2022-03-20 15:45:00"",
+  ""reason"": ""high-error rate due to elevated container filesystem writes and memory failures"",
+  ""explanation"": ""cartservice-2 shows a high error rate of 48.0% with elevated container filesystem writes (+0.04 SHAP) and memory failures (+0.03 SHAP). As a service at depth 0, it is the most likely root cause.""
+}","=== INCIDENT SUMMARY ===
+Cloudbed: cloudbed-2
+Incident: cloudbed-2_2022-03-20_1530
+Time Window: 2022-03-20 15:30:00 to 2022-03-20 16:00:00
+Services: 40 | Edges: 158 | Traces: 26164
+
+=== TOP SUSPECTS ="
+cloudbed-2_2022-03-20_1600,task_6,cartservice-2,2022-03-20 16:15:00,high-error rate and high CPU usage,"cartservice-2 shows a high error rate (47.8%) and high CPU usage, indicating a potential bottleneck or resource exhaustion issue.",['emailservice-0'],['container network packet retransmission'],[1647764883],6781,5352.46,True,[],"{
+  ""component"": ""cartservice-2"",
+  ""timestamp"": ""2022-03-20 16:15:00"",
+  ""reason"": ""high-error rate and high CPU usage"",
+  ""explanation"": ""cartservice-2 shows a high error rate (47.8%) and high CPU usage, indicating a potential bottleneck or resource exhaustion issue.""
+}","=== INCIDENT SUMMARY ===
+Cloudbed: cloudbed-2
+Incident: cloudbed-2_2022-03-20_1600
+Time Window: 2022-03-20 16:00:00 to 2022-03-20 16:30:00
+Services: 40 | Edges: 158 | Traces: 26842
+
+=== TOP SUSPECTS ="
+cloudbed-2_2022-03-20_1830,task_6,frontend-0,2022-03-20 18:30:00,container CPU load,"The top suspect frontend-0 shows negative SHAP values for container filesystem usage, CPU cfs periods peak to mean, and CPU usage seconds standard deviation. As a leaf service at depth 1, it is the most likely root cause. The anomalies are consistent with a high CPU load causing performance issues.",['node-2'],['node disk space consumption'],[1647772907],812,4128.1,True,[],"{
+  ""component"": ""frontend-0"",
+  ""timestamp"": ""2022-03-20 18:30:00"",
+  ""reason"": ""container CPU load"",
+  ""explanation"": ""The top suspect frontend-0 shows negative SHAP values for container filesystem usage, CPU cfs periods peak to mean, and CPU usage seconds standard deviation. As a leaf service at depth 1, it is the most likely root cause. The anomalies are consistent with a high CPU load causing performance issues.""
+}","=== INCIDENT SUMMARY ===
+Cloudbed: cloudbed-2
+Incident: cloudbed-2_2022-03-20_1830
+Time Window: 2022-03-20 18:30:00 to 2022-03-20 19:00:00
+Services: 40 | Edges: 158 | Traces: 31795
+
+=== TOP SUSPECTS ="
+cloudbed-2_2022-03-20_1900,task_5,cartservice-1,2022-03-20 19:15:00,container memory usage anomaly,"cartservice-1 shows elevated container memory usage (+0.04 SHAP) and memory RSS (+0.03 SHAP). As a service at depth 0, it is the most likely root cause.",['node-3'],['node CPU spike'],[1647775423],7164,5528.96,True,[],"{
+  ""component"": ""cartservice-1"",
+  ""timestamp"": ""2022-03-20 19:15:00"",
+  ""reason"": ""container memory usage anomaly"",
+  ""explanation"": ""cartservice-1 shows elevated container memory usage (+0.04 SHAP) and memory RSS (+0.03 SHAP). As a service at depth 0, it is the most likely root cause.""
+}","=== INCIDENT SUMMARY ===
+Cloudbed: cloudbed-2
+Incident: cloudbed-2_2022-03-20_1900
+Time Window: 2022-03-20 19:00:00 to 2022-03-20 19:30:00
+Services: 40 | Edges: 158 | Traces: 32429
+
+=== TOP SUSPECTS ="
+cloudbed-2_2022-03-20_1930,task_2,recommendationservice-2,2022-03-20 19:30:00,container CPU load,"recommendationservice-2 is the top suspect with a probability of 0.4759, indicating elevated container CPU CFS periods peak to mean (-0.0357 SHAP), filesystem write seconds deviation (-0.0281 SHAP), and memory failures container pgmajfault peak to mean (-0.0171 SHAP). As a leaf service, it is the most likely root cause of the failure.",['recommendationservice-2'],['container memory load'],[1647776532],826,4749.0,True,[],"{
+  ""component"": ""recommendationservice-2"",
+  ""timestamp"": ""2022-03-20 19:30:00"",
+  ""reason"": ""container CPU load"",
+  ""explanation"": ""recommendationservice-2 is the top suspect with a probability of 0.4759, indicating elevated container CPU CFS periods peak to mean (-0.0357 SHAP), filesystem write seconds deviation (-0.0281 SHAP), and memory failures container pgmajfault peak to mean (-0.0171 SHAP). As a leaf service, it is the most likely root cause of the failure.""
+}","=== INCIDENT SUMMARY ===
+Cloudbed: cloudbed-2
+Incident: cloudbed-2_2022-03-20_1930
+Time Window: 2022-03-20 19:30:00 to 2022-03-20 20:00:00
+Services: 40 | Edges: 158 | Traces: 31982
+
+=== TOP SUSPECTS ="
+cloudbed-2_2022-03-20_2030,task_6,adservice-0,2022-03-20 20:30:00,container disk usage and write load,"adservice-0 shows elevated container filesystem usage (-0.0302 SHAP) and write seconds autocorrelation lag1 (-0.0229 SHAP). As a leaf service, it is the most likely root cause. The anomalies are consistent with a container disk usage bottleneck.",['productcatalogservice'],['container network packet retransmission'],[1647781132],827,3930.96,True,[],"{
+  ""component"": ""adservice-0"",
+  ""timestamp"": ""2022-03-20 20:30:00"",
+  ""reason"": ""container disk usage and write load"",
+  ""explanation"": ""adservice-0 shows elevated container filesystem usage (-0.0302 SHAP) and write seconds autocorrelation lag1 (-0.0229 SHAP). As a leaf service, it is the most likely root cause. The anomalies are consistent with a container disk usage bottleneck.""
+}","=== INCIDENT SUMMARY ===
+Cloudbed: cloudbed-2
+Incident: cloudbed-2_2022-03-20_2030
+Time Window: 2022-03-20 20:30:00 to 2022-03-20 21:00:00
+Services: 40 | Edges: 158 | Traces: 27573
+
+=== TOP SUSPECTS ="
+cloudbed-2_2022-03-20_2100,task_3,cartservice-1,2022-03-20 21:15:00,High-error rate and high-error edges,"Cartservice-1 has a high error rate of 47.9% and is involved in several high-error edges, indicating it may be the root cause of the failure.",['node-6'],['node disk write I/O consumption'],[1647782273],5258,5483.49,True,[],"{
+  ""component"": ""cartservice-1"",
+  ""timestamp"": ""2022-03-20 21:15:00"",
+  ""reason"": ""High-error rate and high-error edges"",
+  ""explanation"": ""Cartservice-1 has a high error rate of 47.9% and is involved in several high-error edges, indicating it may be the root cause of the failure.""
+}","=== INCIDENT SUMMARY ===
+Cloudbed: cloudbed-2
+Incident: cloudbed-2_2022-03-20_2100
+Time Window: 2022-03-20 21:00:00 to 2022-03-20 21:30:00
+Services: 40 | Edges: 158 | Traces: 23320
+
+=== TOP SUSPECTS ="
+cloudbed-2_2022-03-20_2130,task_7,cartservice-1,2022-03-20 21:30:00,container CPU load and disk I/O issues,"cartservice-1 has the highest probability of being the root cause (0.3022). The evidence shows negative SHAP values for container_fs_inodes_free, container_cpu_cfs_periods_peak_to_mean, and container_fs_io_current, indicating that these features contribute to the likelihood of cartservice-1 being the root cause. As a leaf service with high error rates (>1%), it is likely experiencing issues related to CPU load and disk I/O.",['node-6'],['node disk write I/O consumption'],[1647784693],814,5059.35,True,[],"{
+  ""component"": ""cartservice-1"",
+  ""timestamp"": ""2022-03-20 21:30:00"",
+  ""reason"": ""container CPU load and disk I/O issues"",
+  ""explanation"": ""cartservice-1 has the highest probability of being the root cause (0.3022). The evidence shows negative SHAP values for container_fs_inodes_free, container_cpu_cfs_periods_peak_to_mean, and container_fs_io_current, indicating that these features contribute to the likelihood of cartservice-1 being the root cause. As a leaf service with high error rates (>1%), it is likely experiencing issues related to CPU load and disk I/O.""
+}","=== INCIDENT SUMMARY ===
+Cloudbed: cloudbed-2
+Incident: cloudbed-2_2022-03-20_2130
+Time Window: 2022-03-20 21:30:00 to 2022-03-20 22:00:00
+Services: 40 | Edges: 158 | Traces: 16720
+
+=== TOP SUSPECTS ="
+cloudbed-2_2022-03-20_2200,task_1,recommendationservice2-0,2022-03-20 22:15:00,container CPU load,"recommendationservice2-0 has the highest probability of being the root cause with a probability of 0.3979. The evidence shows negative SHAP values for container_fs_write_seconds, container_cpu_cfs_periods_spectral_entropy, and container_cpu_usage_seconds_changepoint, indicating elevated CPU load and potential performance issues.",['recommendationservice'],['container write I/O load'],[1647785991],812,4298.82,True,[],"{
+  ""component"": ""recommendationservice2-0"",
+  ""timestamp"": ""2022-03-20 22:15:00"",
+  ""reason"": ""container CPU load"",
+  ""explanation"": ""recommendationservice2-0 has the highest probability of being the root cause with a probability of 0.3979. The evidence shows negative SHAP values for container_fs_write_seconds, container_cpu_cfs_periods_spectral_entropy, and container_cpu_usage_seconds_changepoint, indicating elevated CPU load and potential performance issues.""
+}","=== INCIDENT SUMMARY ===
+Cloudbed: cloudbed-2
+Incident: cloudbed-2_2022-03-20_2200
+Time Window: 2022-03-20 22:00:00 to 2022-03-20 22:30:00
+Services: 40 | Edges: 158 | Traces: 10612
+
+=== TOP SUSPECTS ="
+cloudbed-2_2022-03-20_2230,task_2,recommendationservice-2,2022-03-20 22:30:00,container I/O load,"recommendationservice-2 shows elevated container filesystem writes and I/O time, indicating a potential bottleneck. As one of the top suspects with high SHAP values for these features, it is likely the root cause of the failure.",['shippingservice'],['container network packet retransmission'],[1647787471],816,4125.65,True,[],"{
+  ""component"": ""recommendationservice-2"",
+  ""timestamp"": ""2022-03-20 22:30:00"",
+  ""reason"": ""container I/O load"",
+  ""explanation"": ""recommendationservice-2 shows elevated container filesystem writes and I/O time, indicating a potential bottleneck. As one of the top suspects with high SHAP values for these features, it is likely the root cause of the failure.""
+}","=== INCIDENT SUMMARY ===
+Cloudbed: cloudbed-2
+Incident: cloudbed-2_2022-03-20_2230
+Time Window: 2022-03-20 22:30:00 to 2022-03-20 23:00:00
+Services: 40 | Edges: 158 | Traces: 8547
+
+=== TOP SUSPECTS =="
+cloudbed-2_2022-03-20_2300,task_7,adservice-0,2022-03-20 23:10:00,container memory consumption,"adservice-0 shows elevated container memory failures (-0.0184 SHAP) and filesystem usage (-0.0178 SHAP). As a leaf service, it is the most likely root cause. The anomalies are consistent with a container experiencing high memory pressure.",['node-6'],['node disk write I/O consumption'],[1647789748],820,3903.92,True,[],"{
+  ""component"": ""adservice-0"",
+  ""timestamp"": ""2022-03-20 23:10:00"",
+  ""reason"": ""container memory consumption"",
+  ""explanation"": ""adservice-0 shows elevated container memory failures (-0.0184 SHAP) and filesystem usage (-0.0178 SHAP). As a leaf service, it is the most likely root cause. The anomalies are consistent with a container experiencing high memory pressure.""
+}","=== INCIDENT SUMMARY ===
+Cloudbed: cloudbed-2
+Incident: cloudbed-2_2022-03-20_2300
+Time Window: 2022-03-20 23:00:00 to 2022-03-20 23:30:00
+Services: 40 | Edges: 158 | Traces: 8592
+
+=== TOP SUSPECTS =="
+cloudbed-2_2022-03-20_1730,task_1,adservice-1,2022-03-20 17:30:00,container CPU load and disk I/O issues,"adservice-1 shows negative SHAP values for various disk I/O metrics, indicating elevated container write times and lag. As a leaf service at the bottom of the call graph, it is likely the root cause of the incident. The anomalies are consistent with a resource bottleneck affecting adservice-1's performance.",['adservice2-0'],['container network latency'],[1647769665],832,4284.57,True,[],"{
+  ""component"": ""adservice-1"",
+  ""timestamp"": ""2022-03-20 17:30:00"",
+  ""reason"": ""container CPU load and disk I/O issues"",
+  ""explanation"": ""adservice-1 shows negative SHAP values for various disk I/O metrics, indicating elevated container write times and lag. As a leaf service at the bottom of the call graph, it is likely the root cause of the incident. The anomalies are consistent with a resource bottleneck affecting adservice-1's performance.""
+}","=== INCIDENT SUMMARY ===
+Cloudbed: cloudbed-2
+Incident: cloudbed-2_2022-03-20_1730
+Time Window: 2022-03-20 17:30:00 to 2022-03-20 18:00:00
+Services: 40 | Edges: 158 | Traces: 29895
+
+=== TOP SUSPECTS ="
+cloudbed-2_2022-03-20_1630,task_7,cartservice-1,2022-03-20 16:45:00,high-error rate and anomalous container metrics,"cartservice-1 shows a high error rate (48.1%) and anomalous container metrics such as memory usage, CPU utilization, and network I/O. As a service with a fan-in of 7 and out-degree of 1, it is likely the root cause of the failure.",['cartservice-0'],['container network latency'],[1647766236],7595,6188.91,True,[],"{
+  ""component"": ""cartservice-1"",
+  ""timestamp"": ""2022-03-20 16:45:00"",
+  ""reason"": ""high-error rate and anomalous container metrics"",
+  ""explanation"": ""cartservice-1 shows a high error rate (48.1%) and anomalous container metrics such as memory usage, CPU utilization, and network I/O. As a service with a fan-in of 7 and out-degree of 1, it is likely the root cause of the failure.""
+}","=== INCIDENT SUMMARY ===
+Cloudbed: cloudbed-2
+Incident: cloudbed-2_2022-03-20_1630
+Time Window: 2022-03-20 16:30:00 to 2022-03-20 17:00:00
+Services: 40 | Edges: 158 | Traces: 27308
+
+=== TOP SUSPECTS ="
+cloudbed-2_2022-03-20_1400,task_3,checkoutservice-1,2022-03-20 14:00:00,container filesystem I/O load,"checkoutservice-1 shows elevated container filesystem I/O time (+0.0175 SHAP) and write seconds (+0.0167 SHAP). As a leaf service, it is the most likely root cause of the incident. The anomalies are consistent with a container filesystem bottleneck.","['checkoutservice', 'recommendationservice']","['container read I/O load', 'container network latency']","[1647756782, 1647756033]",833,4052.93,True,[],"{
+  ""component"": ""checkoutservice-1"",
+  ""timestamp"": ""2022-03-20 14:00:00"",
+  ""reason"": ""container filesystem I/O load"",
+  ""explanation"": ""checkoutservice-1 shows elevated container filesystem I/O time (+0.0175 SHAP) and write seconds (+0.0167 SHAP). As a leaf service, it is the most likely root cause of the incident. The anomalies are consistent with a container filesystem bottleneck.""
+}","=== INCIDENT SUMMARY ===
+Cloudbed: cloudbed-2
+Incident: cloudbed-2_2022-03-20_1400
+Time Window: 2022-03-20 14:00:00 to 2022-03-20 14:30:00
+Services: 40 | Edges: 158 | Traces: 25492
+
+=== TOP SUSPECTS ="
+cloudbed-2_2022-03-21_0000,task_3,cartservice-2,2022-03-21 00:15:00,"High-error service (>10%) and high-error edges (>5%): cartservice-2 has a 48.0% error rate, and it is the root cause of errors in all its outgoing edges.","cartservice-2 shows elevated error rates (48.0%), indicating a potential issue within the service itself. Additionally, all its outgoing edges have 100.0% error rates, suggesting that cartservice-2 is the root cause of these failures.","['node-2', 'shippingservice-0']","['node disk read I/O consumption', 'container network packet retransmission']","[1647792456, 1647793099]",6776,6697.86,True,[],"{
+  ""component"": ""cartservice-2"",
+  ""timestamp"": ""2022-03-21 00:15:00"",
+  ""reason"": ""High-error service (>10%) and high-error edges (>5%): cartservice-2 has a 48.0% error rate, and it is the root cause of errors in all its outgoing edges."",
+  ""explanation"": ""cartservice-2 shows elevated error rates (48.0%), indicating a potential issue within the service itself. Additionally, all its outgoing edges have 100.0% error rates, suggesting that cartservice-2 is the root cause of these failures.""
+}","=== INCIDENT SUMMARY ===
+Cloudbed: cloudbed-2
+Incident: cloudbed-2_2022-03-21_0000
+Time Window: 2022-03-21 00:00:00 to 2022-03-21 00:30:00
+Services: 40 | Edges: 158 | Traces: 4265
+
+=== TOP SUSPECTS =="
+cloudbed-2_2022-03-21_0030,task_1,cartservice-1,2022-03-21 00:45:12,high-error rate,"cartservice-1 shows a high error rate of 48.0%, indicating potential issues with the service's functionality or performance.",['frontend-2'],['container read I/O load'],[1647794809],7180,5204.58,True,[],"{
+  ""component"": ""cartservice-1"",
+  ""timestamp"": ""2022-03-21 00:45:12"",
+  ""reason"": ""high-error rate"",
+  ""explanation"": ""cartservice-1 shows a high error rate of 48.0%, indicating potential issues with the service's functionality or performance.""
+}","=== INCIDENT SUMMARY ===
+Cloudbed: cloudbed-2
+Incident: cloudbed-2_2022-03-21_0030
+Time Window: 2022-03-21 00:30:00 to 2022-03-21 01:00:00
+Services: 40 | Edges: 158 | Traces: 8498
+
+=== TOP SUSPECTS =="
+cloudbed-2_2022-03-21_0130,task_2,cartservice-0,2022-03-21 01:30:00,high-error rate and high CPU usage,"cartservice-0 has a high error rate of 48.0% and is experiencing high CPU usage, indicating potential performance issues or resource bottlenecks.","['paymentservice-0', 'adservice-0']","['container network packet retransmission', 'container process termination']","[1647798485, 1647797643]",6897,5417.07,True,[],"{
+  ""component"": ""cartservice-0"",
+  ""timestamp"": ""2022-03-21 01:30:00"",
+  ""reason"": ""high-error rate and high CPU usage"",
+  ""explanation"": ""cartservice-0 has a high error rate of 48.0% and is experiencing high CPU usage, indicating potential performance issues or resource bottlenecks.""
+}","=== INCIDENT SUMMARY ===
+Cloudbed: cloudbed-2
+Incident: cloudbed-2_2022-03-21_0130
+Time Window: 2022-03-21 01:30:00 to 2022-03-21 02:00:00
+Services: 40 | Edges: 158 | Traces: 8494
+
+=== TOP SUSPECTS =="
+cloudbed-2_2022-03-21_0200,task_5,cartservice-2,2022-03-21 02:15:00,high-error rate and high CPU usage,"cartservice-2 shows a high error rate (48.2%) and elevated CPU usage, indicating a potential bottleneck or resource exhaustion issue.",['node-2'],['node disk space consumption'],[1647799707],6672,5325.8,True,[],"{
+  ""component"": ""cartservice-2"",
+  ""timestamp"": ""2022-03-21 02:15:00"",
+  ""reason"": ""high-error rate and high CPU usage"",
+  ""explanation"": ""cartservice-2 shows a high error rate (48.2%) and elevated CPU usage, indicating a potential bottleneck or resource exhaustion issue.""
+}","=== INCIDENT SUMMARY ===
+Cloudbed: cloudbed-2
+Incident: cloudbed-2_2022-03-21_0200
+Time Window: 2022-03-21 02:00:00 to 2022-03-21 02:30:00
+Services: 40 | Edges: 158 | Traces: 8599
+
+=== TOP SUSPECTS =="
+cloudbed-2_2022-03-21_0230,task_6,cartservice-1,2022-03-21 02:30:00,high-error rate,"cartservice-1 shows a high error rate of 48.4%, indicating potential issues with its functionality or performance.",['cartservice'],['container network packet corruption'],[1647801135],6824,5135.71,True,[],"{
+  ""component"": ""cartservice-1"",
+  ""timestamp"": ""2022-03-21 02:30:00"",
+  ""reason"": ""high-error rate"",
+  ""explanation"": ""cartservice-1 shows a high error rate of 48.4%, indicating potential issues with its functionality or performance.""
+}","=== INCIDENT SUMMARY ===
+Cloudbed: cloudbed-2
+Incident: cloudbed-2_2022-03-21_0230
+Time Window: 2022-03-21 02:30:00 to 2022-03-21 03:00:00
+Services: 40 | Edges: 158 | Traces: 8467
+
+=== TOP SUSPECTS =="
+cloudbed-2_2022-03-21_0300,task_3,cartservice-1,2022-03-21 03:15:00,High-error rate and high CPU usage,"Cartservice-1 has a high error rate (48.5%) and is experiencing high CPU usage, which may be causing the failure of cloudbed-2.",['node-5'],['node disk space consumption'],[1647804189],5723,5605.58,True,[],"{
+  ""component"": ""cartservice-1"",
+  ""timestamp"": ""2022-03-21 03:15:00"",
+  ""reason"": ""High-error rate and high CPU usage"",
+  ""explanation"": ""Cartservice-1 has a high error rate (48.5%) and is experiencing high CPU usage, which may be causing the failure of cloudbed-2.""
+}","=== INCIDENT SUMMARY ===
+Cloudbed: cloudbed-2
+Incident: cloudbed-2_2022-03-21_0300
+Time Window: 2022-03-21 03:00:00 to 2022-03-21 03:30:00
+Services: 40 | Edges: 158 | Traces: 8471
+
+=== TOP SUSPECTS =="
+cloudbed-2_2022-03-21_0400,task_2,emailservice-1,2022-03-21 04:10:00,container memory consumption,"emailservice-1 shows elevated container memory failures (-0.0179 SHAP) and cache changepoint (-0.0170 SHAP). As a leaf service, it is the most likely root cause. The anomalies are consistent with a container memory bottleneck.",['emailservice'],['container read I/O load'],[1647807214],818,4092.7,True,[],"{
+  ""component"": ""emailservice-1"",
+  ""timestamp"": ""2022-03-21 04:10:00"",
+  ""reason"": ""container memory consumption"",
+  ""explanation"": ""emailservice-1 shows elevated container memory failures (-0.0179 SHAP) and cache changepoint (-0.0170 SHAP). As a leaf service, it is the most likely root cause. The anomalies are consistent with a container memory bottleneck.""
+}","=== INCIDENT SUMMARY ===
+Cloudbed: cloudbed-2
+Incident: cloudbed-2_2022-03-21_0400
+Time Window: 2022-03-21 04:00:00 to 2022-03-21 04:30:00
+Services: 40 | Edges: 158 | Traces: 8668
+
+=== TOP SUSPECTS =="
+cloudbed-2_2022-03-21_0430,task_6,emailservice-1,2022-03-21 04:30:00,container filesystem I/O load,"emailservice-1 shows elevated container filesystem writes (-0.0427 SHAP) and high I/O current (-0.0276 SHAP). As a leaf service, it is the most likely root cause. The anomaly is consistent with a container filesystem I/O bottleneck.",['cartservice'],['container packet loss'],[1647808427],821,4064.79,True,[],"{
+  ""component"": ""emailservice-1"",
+  ""timestamp"": ""2022-03-21 04:30:00"",
+  ""reason"": ""container filesystem I/O load"",
+  ""explanation"": ""emailservice-1 shows elevated container filesystem writes (-0.0427 SHAP) and high I/O current (-0.0276 SHAP). As a leaf service, it is the most likely root cause. The anomaly is consistent with a container filesystem I/O bottleneck.""
+}","=== INCIDENT SUMMARY ===
+Cloudbed: cloudbed-2
+Incident: cloudbed-2_2022-03-21_0430
+Time Window: 2022-03-21 04:30:00 to 2022-03-21 05:00:00
+Services: 40 | Edges: 158 | Traces: 8341
+
+=== TOP SUSPECTS =="
+cloudbed-2_2022-03-21_0500,task_4,productcatalogservice-0,2022-03-21 05:00:00,container CPU load,"productcatalogservice-0 is the top suspect with a probability of 0.5089, indicating it is the most likely root cause. The evidence shows negative SHAP values for container filesystem writes merged (-0.0227), container CPU usage seconds changepoint (-0.0207), and container CPU CFS periods spectral entropy (-0.0177). As a leaf service, productcatalogservice-0 is more likely to be the root cause than entry-point services.",['productcatalogservice-0'],['container write I/O load'],[1647811370],788,4986.04,True,[],"{
+  ""component"": ""productcatalogservice-0"",
+  ""timestamp"": ""2022-03-21 05:00:00"",
+  ""reason"": ""container CPU load"",
+  ""explanation"": ""productcatalogservice-0 is the top suspect with a probability of 0.5089, indicating it is the most likely root cause. The evidence shows negative SHAP values for container filesystem writes merged (-0.0227), container CPU usage seconds changepoint (-0.0207), and container CPU CFS periods spectral entropy (-0.0177). As a leaf service, productcatalogservice-0 is more likely to be the root cause than entry-point services.""
+}","=== INCIDENT SUMMARY ===
+Cloudbed: cloudbed-2
+Incident: cloudbed-2_2022-03-21_0500
+Time Window: 2022-03-21 05:00:00 to 2022-03-21 05:30:00
+Services: 40 | Edges: 158 | Traces: 8266
+
+=== TOP SUSPECTS =="
+cloudbed-2_2022-03-21_0600,task_4,cartservice-2,2022-03-21 06:15:00,high-error rate and high CPU usage,"cartservice-2 shows a high error rate (48.2%) and high CPU usage, indicating a potential bottleneck in the service.",['node-4'],['node memory consumption'],[1647814829],6949,5150.43,True,[],"{
+  ""component"": ""cartservice-2"",
+  ""timestamp"": ""2022-03-21 06:15:00"",
+  ""reason"": ""high-error rate and high CPU usage"",
+  ""explanation"": ""cartservice-2 shows a high error rate (48.2%) and high CPU usage, indicating a potential bottleneck in the service.""
+}","=== INCIDENT SUMMARY ===
+Cloudbed: cloudbed-2
+Incident: cloudbed-2_2022-03-21_0600
+Time Window: 2022-03-21 06:00:00 to 2022-03-21 06:30:00
+Services: 39 | Edges: 136 | Traces: 8605
+
+=== TOP SUSPECTS =="
+cloudbed-2_2022-03-21_0630,task_6,frontend-2,2022-03-21 06:45:00,high-error edges and high-latency services,"The frontend-2 service has a high error rate (100.0%) on the edge to cartservice2-0, indicating a potential issue with communication between these two services. Additionally, recommendationservice-1 has an average latency of 636.6ms, which may be contributing to the overall system failure.",['recommendationservice-1'],['container network packet corruption'],[1647816272],7966,6356.88,True,[],"{
+  ""component"": ""frontend-2"",
+  ""timestamp"": ""2022-03-21 06:45:00"",
+  ""reason"": ""high-error edges and high-latency services"",
+  ""explanation"": ""The frontend-2 service has a high error rate (100.0%) on the edge to cartservice2-0, indicating a potential issue with communication between these two services. Additionally, recommendationservice-1 has an average latency of 636.6ms, which may be contributing to the overall system failure.""
+}","=== INCIDENT SUMMARY ===
+Cloudbed: cloudbed-2
+Incident: cloudbed-2_2022-03-21_0630
+Time Window: 2022-03-21 06:30:00 to 2022-03-21 07:00:00
+Services: 40 | Edges: 158 | Traces: 8434
+
+=== TOP SUSPECTS =="
+cloudbed-2_2022-03-21_0730,task_4,cartservice-2,2022-03-21 07:45:00,high-error rate,"cartservice-2 shows a high error rate of 48.0% and is connected to frontend-1, which also has a high error rate. This suggests that cartservice-2 may be the root cause of the failure.",['node-4'],['node CPU load'],[1647820076],5978,5648.42,True,[],"{
+  ""component"": ""cartservice-2"",
+  ""timestamp"": ""2022-03-21 07:45:00"",
+  ""reason"": ""high-error rate"",
+  ""explanation"": ""cartservice-2 shows a high error rate of 48.0% and is connected to frontend-1, which also has a high error rate. This suggests that cartservice-2 may be the root cause of the failure.""
+}","=== INCIDENT SUMMARY ===
+Cloudbed: cloudbed-2
+Incident: cloudbed-2_2022-03-21_0730
+Time Window: 2022-03-21 07:30:00 to 2022-03-21 08:00:00
+Services: 40 | Edges: 158 | Traces: 8103
+
+=== TOP SUSPECTS =="
+cloudbed-2_2022-03-21_0700,task_4,frontend-1,2022-03-21 07:15:00,High-error edges (>5%),The high error rate between frontend-1 and cartservice-0 indicates a potential issue with the communication between these services.,['frontend'],['container network latency'],[1647818792],6098,5078.11,True,[],"{
+  ""component"": ""frontend-1"",
+  ""timestamp"": ""2022-03-21 07:15:00"",
+  ""reason"": ""High-error edges (>5%)"",
+  ""explanation"": ""The high error rate between frontend-1 and cartservice-0 indicates a potential issue with the communication between these services.""
+}","=== INCIDENT SUMMARY ===
+Cloudbed: cloudbed-2
+Incident: cloudbed-2_2022-03-21_0700
+Time Window: 2022-03-21 07:00:00 to 2022-03-21 07:30:00
+Services: 40 | Edges: 158 | Traces: 8129
+
+=== TOP SUSPECTS =="
+cloudbed-2_2022-03-21_0330,task_7,recommendationservice-1,2022-03-21 03:30:00,container filesystem usage and writes,"recommendationservice-1 has the highest probability of being the root cause with a probability of 0.1769. The evidence shows negative SHAP values for container filesystem usage and writes, indicating that these features increase the likelihood of the root cause. As a leaf service, it is more likely to be the root cause than entry-point services.",['recommendationservice-1'],['container process termination'],[1647806025],822,4583.82,True,[],"{
+  ""component"": ""recommendationservice-1"",
+  ""timestamp"": ""2022-03-21 03:30:00"",
+  ""reason"": ""container filesystem usage and writes"",
+  ""explanation"": ""recommendationservice-1 has the highest probability of being the root cause with a probability of 0.1769. The evidence shows negative SHAP values for container filesystem usage and writes, indicating that these features increase the likelihood of the root cause. As a leaf service, it is more likely to be the root cause than entry-point services.""
+}","=== INCIDENT SUMMARY ===
+Cloudbed: cloudbed-2
+Incident: cloudbed-2_2022-03-21_0330
+Time Window: 2022-03-21 03:30:00 to 2022-03-21 04:00:00
+Services: 40 | Edges: 158 | Traces: 8684
+
+=== TOP SUSPECTS =="

@@ -1,0 +1,815 @@
+incident_id,task_type,predicted_component,predicted_timestamp,predicted_reason,explanation,ground_truth_components,ground_truth_reasons,ground_truth_timestamps,tokens_used,latency_ms,valid,validation_errors,raw_response,context_snippet,experiment,cloudbed
+cloudbed-1_2022-03-20_0830,task_2,shippingservice-1,2022-03-20 09:00:00,container read I/O load,"shippingservice-1 shows elevated container filesystem writes and memory failures. As a leaf service at depth 3, it is the most likely root cause.","['adservice', 'cartservice']","['container network latency', 'container network latency']","[1647737329, 1647736751]",7961,5579.37,True,[],"{
+  ""component"": ""shippingservice-1"",
+  ""timestamp"": ""2022-03-20 09:00:00"",
+  ""reason"": ""container read I/O load"",
+  ""explanation"": ""shippingservice-1 shows elevated container filesystem writes and memory failures. As a leaf service at depth 3, it is the most likely root cause.""
+}","Cloudbed: cloudbed-1
+Time Window: 1647734400 to 1647738000
+
+--- Service Metrics ---
+  [1647734400] adservice-grpc: rr=100.0, sr=100.0, mrt=2.4106741573065102ms, count=89
+  [1647736140] adservice-grpc:",Exp1_raw_telemetry_balanced,cloudbed-1
+cloudbed-1_2022-03-20_0900,task_6,currencyservice-1,2022-03-20 09:15:00,grpc.hipstershop.CurrencyService/Convert failed,"currencyservice-1 shows elevated grpc call failures to CurrencyService/Convert (+0.05 SHAP). As a service at depth 2, it is the most likely root cause.",['shippingservice-1'],['container read I/O load'],[1647738546],8000,51670.2,True,[],"{
+  ""component"": ""currencyservice-1"",
+  ""timestamp"": ""2022-03-20 09:15:00"",
+  ""reason"": ""grpc.hipstershop.CurrencyService/Convert failed"",
+  ""explanation"": ""currencyservice-1 shows elevated grpc call failures to CurrencyService/Convert (+0.05 SHAP). As a service at depth 2, it is the most likely root cause.""
+}","Cloudbed: cloudbed-1
+Time Window: 1647736200 to 1647739800
+
+--- Service Metrics ---
+  [1647736200] adservice-grpc: rr=100.0, sr=100.0, mrt=2.5488235294216257ms, count=85
+  [1647737940] adservice-grpc:",Exp1_raw_telemetry_balanced,cloudbed-1
+cloudbed-1_2022-03-20_0930,task_1,currencyservice-2,2023-03-20 09:30:00,grpc.hipstershop.CurrencyService/Convert failed,"currencyservice-2 shows elevated grpc call latency and failure rate, indicating a potential issue with the CurrencyService/Convert method.",['emailservice-0'],['container read I/O load'],[1647741299],8000,46282.71,False,['Predicted timestamp 2023-03-20 09:30:00 is outside incident window (1647739800 - 1647741600)'],"{
+  ""component"": ""currencyservice-2"",
+  ""timestamp"": ""2023-03-20 09:30:00"",
+  ""reason"": ""grpc.hipstershop.CurrencyService/Convert failed"",
+  ""explanation"": ""currencyservice-2 shows elevated grpc call latency and failure rate, indicating a potential issue with the CurrencyService/Convert method.""
+}","Cloudbed: cloudbed-1
+Time Window: 1647738000 to 1647741600
+
+--- Service Metrics ---
+  [1647738000] adservice-grpc: rr=100.0, sr=100.0, mrt=2.474999999992724ms, count=80
+  [1647739740] adservice-grpc: ",Exp1_raw_telemetry_balanced,cloudbed-1
+cloudbed-1_2022-03-20_1000,task_1,shippingservice-2,2024-03-20 09:10:00,container read I/O load,"shippingservice-2 shows elevated container filesystem writes and memory failures. As a leaf service at depth 3, it is the most likely root cause of the failure.",['node-1'],['node memory consumption'],[1647743133],8000,46206.38,False,['Predicted timestamp 2024-03-20 09:10:00 is outside incident window (1647741600 - 1647743400)'],"{
+  ""component"": ""shippingservice-2"",
+  ""timestamp"": ""2024-03-20 09:10:00"",
+  ""reason"": ""container read I/O load"",
+  ""explanation"": ""shippingservice-2 shows elevated container filesystem writes and memory failures. As a leaf service at depth 3, it is the most likely root cause of the failure.""
+}","Cloudbed: cloudbed-1
+Time Window: 1647739800 to 1647743400
+
+--- Service Metrics ---
+  [1647739800] adservice-grpc: rr=100.0, sr=100.0, mrt=2.289500000001863ms, count=100
+  [1647741540] adservice-grpc:",Exp1_raw_telemetry_balanced,cloudbed-1
+cloudbed-1_2022-03-20_1030,task_6,currencyservice-2,2022-03-20 10:45:00,grpc.hipstershop.CurrencyService/Convert failed,"currencyservice-2 shows elevated grpc call failures to CurrencyService/Convert (+0.05 SHAP). As a service at depth 1, it is the most likely root cause. The anomaly is consistent with a service-level issue affecting currency conversion.",['node-1'],['node memory consumption'],[1647744727],8000,45570.04,True,[],"{
+  ""component"": ""currencyservice-2"",
+  ""timestamp"": ""2022-03-20 10:45:00"",
+  ""reason"": ""grpc.hipstershop.CurrencyService/Convert failed"",
+  ""explanation"": ""currencyservice-2 shows elevated grpc call failures to CurrencyService/Convert (+0.05 SHAP). As a service at depth 1, it is the most likely root cause. The anomaly is consistent with a service-level issue affecting currency conversion.""
+}","Cloudbed: cloudbed-1
+Time Window: 1647741600 to 1647745200
+
+--- Service Metrics ---
+  [1647741600] adservice-grpc: rr=100.0, sr=100.0, mrt=2.515527950307667ms, count=161
+  [1647743340] adservice-grpc:",Exp1_raw_telemetry_balanced,cloudbed-1
+cloudbed-1_2022-03-20_1100,task_3,currencyservice-1,2022-03-20 11:15:00,grpc.hipstershop.CurrencyService/Convert failed,"currencyservice-1 shows elevated grpc call failures and latency, indicating a potential issue with the CurrencyService/Convert method.",['shippingservice-1'],['container memory load'],[1647746396],8000,42542.25,True,[],"{
+  ""component"": ""currencyservice-1"",
+  ""timestamp"": ""2022-03-20 11:15:00"",
+  ""reason"": ""grpc.hipstershop.CurrencyService/Convert failed"",
+  ""explanation"": ""currencyservice-1 shows elevated grpc call failures and latency, indicating a potential issue with the CurrencyService/Convert method.""
+}","Cloudbed: cloudbed-1
+Time Window: 1647743400 to 1647747000
+
+--- Service Metrics ---
+  [1647743400] adservice-grpc: rr=100.0, sr=100.0, mrt=2.50204678362968ms, count=171
+  [1647745140] adservice-grpc: ",Exp1_raw_telemetry_balanced,cloudbed-1
+cloudbed-1_2022-03-20_1130,task_2,currencyservice-2,2022-03-20 11:45:00,grpc.hipstershop.CurrencyService/Convert latency spike,"currencyservice-2 shows elevated grpc.hipstershop.CurrencyService/Convert latency (+0.02 SHAP). As a service at depth 1, it is the most likely root cause of the failure.",['recommendationservice'],['container network packet corruption'],[1647747326],8000,47399.03,True,[],"{
+  ""component"": ""currencyservice-2"",
+  ""timestamp"": ""2022-03-20 11:45:00"",
+  ""reason"": ""grpc.hipstershop.CurrencyService/Convert latency spike"",
+  ""explanation"": ""currencyservice-2 shows elevated grpc.hipstershop.CurrencyService/Convert latency (+0.02 SHAP). As a service at depth 1, it is the most likely root cause of the failure.""
+}","Cloudbed: cloudbed-1
+Time Window: 1647745200 to 1647748800
+
+--- Service Metrics ---
+  [1647745200] adservice-grpc: rr=100.0, sr=100.0, mrt=2.439999999999002ms, count=210
+  [1647746940] adservice-grpc:",Exp1_raw_telemetry_balanced,cloudbed-1
+cloudbed-1_2022-03-20_1200,task_6,currencyservice-2,2023-03-20 12:15:06,grpc.hipstershop.CurrencyService/Convert failed with status 0,"currencyservice-2 shows elevated grpc.hipstershop.CurrencyService/Convert latency (+0.04 SHAP) and failure rate (+0.03 SHAP). As a leaf service at depth 3, it is the most likely root cause.","['node-1', 'recommendationservice']","['node disk read I/O consumption', 'container CPU load']","[1647749271, 1647749457]",8000,47346.99,False,['Predicted timestamp 2023-03-20 12:15:06 is outside incident window (1647748800 - 1647750600)'],"{
+  ""component"": ""currencyservice-2"",
+  ""timestamp"": ""2023-03-20 12:15:06"",
+  ""reason"": ""grpc.hipstershop.CurrencyService/Convert failed with status 0"",
+  ""explanation"": ""currencyservice-2 shows elevated grpc.hipstershop.CurrencyService/Convert latency (+0.04 SHAP) and failure rate (+0.03 SHAP). As a leaf service at depth 3, it is the most likely root cause.""
+}","Cloudbed: cloudbed-1
+Time Window: 1647747000 to 1647750600
+
+--- Service Metrics ---
+  [1647747000] adservice-grpc: rr=100.0, sr=100.0, mrt=2.545882352941907ms, count=255
+  [1647748740] adservice-grpc:",Exp1_raw_telemetry_balanced,cloudbed-1
+cloudbed-1_2022-03-20_1300,task_5,currencyservice-0,2022-03-20 13:05:00,grpc.hipstershop.CurrencyService/Convert failed,"currencyservice-0 shows elevated grpc.hipstershop.CurrencyService/Convert latency (+0.02 SHAP) and failure rate (+0.01 SHAP). As a leaf service at depth 2, it is the most likely root cause.",['node-2'],['node disk write I/O consumption'],[1647753199],8000,46394.91,True,[],"{
+  ""component"": ""currencyservice-0"",
+  ""timestamp"": ""2022-03-20 13:05:00"",
+  ""reason"": ""grpc.hipstershop.CurrencyService/Convert failed"",
+  ""explanation"": ""currencyservice-0 shows elevated grpc.hipstershop.CurrencyService/Convert latency (+0.02 SHAP) and failure rate (+0.01 SHAP). As a leaf service at depth 2, it is the most likely root cause.""
+}","Cloudbed: cloudbed-1
+Time Window: 1647750600 to 1647754200
+
+--- Service Metrics ---
+  [1647750600] adservice-grpc: rr=100.0, sr=100.0, mrt=2.505600000000559ms, count=250
+  [1647752340] adservice-grpc:",Exp1_raw_telemetry_balanced,cloudbed-1
+cloudbed-1_2022-03-20_1330,task_1,shippingservice-2,2023-03-20 13:45:00,container read I/O load,"shippingservice-2 shows elevated container filesystem writes and memory failures. As a leaf service at depth 3, it is the most likely root cause.","['node-4', 'node-6']","['node CPU load', 'node CPU load']","[1647754788, 1647755511]",8000,46502.95,False,['Predicted timestamp 2023-03-20 13:45:00 is outside incident window (1647754200 - 1647756000)'],"{
+  ""component"": ""shippingservice-2"",
+  ""timestamp"": ""2023-03-20 13:45:00"",
+  ""reason"": ""container read I/O load"",
+  ""explanation"": ""shippingservice-2 shows elevated container filesystem writes and memory failures. As a leaf service at depth 3, it is the most likely root cause.""
+}","Cloudbed: cloudbed-1
+Time Window: 1647752400 to 1647756000
+
+--- Service Metrics ---
+  [1647752400] adservice-grpc: rr=100.0, sr=100.0, mrt=2.523922413793806ms, count=232
+  [1647754140] adservice-grpc:",Exp1_raw_telemetry_balanced,cloudbed-1
+cloudbed-1_2022-03-20_1400,task_1,shippingservice-2,2023-03-20 14:29:06,container read I/O load,"shippingservice-2 shows elevated container filesystem writes and memory failures. As a leaf service at depth 3, it is the most likely root cause.","['shippingservice', 'recommendationservice2-0']","['container CPU load', 'container process termination']","[1647757395, 1647756886]",8000,43437.13,False,['Predicted timestamp 2023-03-20 14:29:06 is outside incident window (1647756000 - 1647757800)'],"{
+  ""component"": ""shippingservice-2"",
+  ""timestamp"": ""2023-03-20 14:29:06"",
+  ""reason"": ""container read I/O load"",
+  ""explanation"": ""shippingservice-2 shows elevated container filesystem writes and memory failures. As a leaf service at depth 3, it is the most likely root cause.""
+}","Cloudbed: cloudbed-1
+Time Window: 1647754200 to 1647757800
+
+--- Service Metrics ---
+  [1647754200] adservice-grpc: rr=100.0, sr=100.0, mrt=2.482857142858283ms, count=245
+  [1647755940] adservice-grpc:",Exp1_raw_telemetry_balanced,cloudbed-1
+cloudbed-1_2022-03-20_1500,task_2,currencyservice-2,2022-03-20 15:10:00,grpc.hipstershop.CurrencyService/Convert failure,"currencyservice-2 shows elevated grpc.hipstershop.CurrencyService/Convert latency (+0.05 SHAP) and error rate (+0.02 SHAP). As a leaf service at depth 3, it is the most likely root cause.",['shippingservice'],['container process termination'],[1647761243],8000,47186.05,True,[],"{
+  ""component"": ""currencyservice-2"",
+  ""timestamp"": ""2022-03-20 15:10:00"",
+  ""reason"": ""grpc.hipstershop.CurrencyService/Convert failure"",
+  ""explanation"": ""currencyservice-2 shows elevated grpc.hipstershop.CurrencyService/Convert latency (+0.05 SHAP) and error rate (+0.02 SHAP). As a leaf service at depth 3, it is the most likely root cause.""
+}","Cloudbed: cloudbed-1
+Time Window: 1647757800 to 1647761400
+
+--- Service Metrics ---
+  [1647757800] adservice-grpc: rr=100.0, sr=100.0, mrt=2.498132780086079ms, count=241
+  [1647759540] adservice-grpc:",Exp1_raw_telemetry_balanced,cloudbed-1
+cloudbed-1_2022-03-20_1600,task_2,currencyservice-2,2022-03-20 16:15:00,grpc.hipstershop.CurrencyService/Convert failed,"currencyservice-2 shows elevated grpc call failures to CurrencyService/Convert (+0.05 SHAP). As a leaf service at depth 3, it is the most likely root cause.",['shippingservice-1'],['container network packet retransmission'],[1647763803],8000,45847.77,True,[],"{
+  ""component"": ""currencyservice-2"",
+  ""timestamp"": ""2022-03-20 16:15:00"",
+  ""reason"": ""grpc.hipstershop.CurrencyService/Convert failed"",
+  ""explanation"": ""currencyservice-2 shows elevated grpc call failures to CurrencyService/Convert (+0.05 SHAP). As a leaf service at depth 3, it is the most likely root cause.""
+}","Cloudbed: cloudbed-1
+Time Window: 1647761400 to 1647765000
+
+--- Service Metrics ---
+  [1647761400] adservice-grpc: rr=100.0, sr=100.0, mrt=2.445333333333126ms, count=225
+  [1647763140] adservice-grpc:",Exp1_raw_telemetry_balanced,cloudbed-1
+cloudbed-1_2022-03-20_1630,task_5,shippingservice-2,2023-03-20 16:45:00,container read I/O load,"shippingservice-2 shows elevated container filesystem writes and memory failures. As a leaf service, it is the most likely root cause of the failure.",['currencyservice-0'],['container network packet corruption'],[1647765104],8000,46298.39,False,['Predicted timestamp 2023-03-20 16:45:00 is outside incident window (1647765000 - 1647766800)'],"{
+  ""component"": ""shippingservice-2"",
+  ""timestamp"": ""2023-03-20 16:45:00"",
+  ""reason"": ""container read I/O load"",
+  ""explanation"": ""shippingservice-2 shows elevated container filesystem writes and memory failures. As a leaf service, it is the most likely root cause of the failure.""
+}","Cloudbed: cloudbed-1
+Time Window: 1647763200 to 1647766800
+
+--- Service Metrics ---
+  [1647763200] adservice-grpc: rr=100.0, sr=100.0, mrt=2.5218884120145693ms, count=233
+  [1647764940] adservice-grpc",Exp1_raw_telemetry_balanced,cloudbed-1
+cloudbed-1_2022-03-20_1700,task_3,shippingservice-1,2022-03-20 09:09:06,container read I/O load,"shippingservice-1 shows elevated container filesystem writes and memory failures. As a leaf service at depth 3, it is the most likely root cause.","['node-4', 'paymentservice']","['node CPU spike', 'container process termination']","[1647767561, 1647768199]",8000,47457.21,False,['Predicted timestamp 2022-03-20 09:09:06 is outside incident window (1647766800 - 1647768600)'],"{
+  ""component"": ""shippingservice-1"",
+  ""timestamp"": ""2022-03-20 09:09:06"",
+  ""reason"": ""container read I/O load"",
+  ""explanation"": ""shippingservice-1 shows elevated container filesystem writes and memory failures. As a leaf service at depth 3, it is the most likely root cause.""
+}","Cloudbed: cloudbed-1
+Time Window: 1647765000 to 1647768600
+
+--- Service Metrics ---
+  [1647765000] adservice-grpc: rr=100.0, sr=100.0, mrt=2.5318518518565085ms, count=270
+  [1647766740] adservice-grpc",Exp1_raw_telemetry_balanced,cloudbed-1
+cloudbed-1_2022-03-20_1730,task_1,shippingservice-2,2023-03-20 17:45:00,container read I/O load,"shippingservice-2 shows elevated container filesystem writes and memory failures. As a leaf service at depth 3, it is the most likely root cause.",['node-5'],['node disk write I/O consumption'],[1647769222],8000,47045.95,False,['Predicted timestamp 2023-03-20 17:45:00 is outside incident window (1647768600 - 1647770400)'],"{
+  ""component"": ""shippingservice-2"",
+  ""timestamp"": ""2023-03-20 17:45:00"",
+  ""reason"": ""container read I/O load"",
+  ""explanation"": ""shippingservice-2 shows elevated container filesystem writes and memory failures. As a leaf service at depth 3, it is the most likely root cause.""
+}","Cloudbed: cloudbed-1
+Time Window: 1647766800 to 1647770400
+
+--- Service Metrics ---
+  [1647766800] adservice-grpc: rr=100.0, sr=100.0, mrt=2.6694444444461074ms, count=252
+  [1647768540] adservice-grpc",Exp1_raw_telemetry_balanced,cloudbed-1
+cloudbed-1_2022-03-20_1800,task_2,shippingservice-1,2022-03-20 18:15:00,container read I/O load,"shippingservice-1 shows elevated container filesystem writes and memory failures. As a leaf service at depth 3, it is the most likely root cause.","['paymentservice', 'emailservice']","['container memory load', 'container network packet corruption']","[1647770808, 1647771846]",8000,41500.42,True,[],"{
+  ""component"": ""shippingservice-1"",
+  ""timestamp"": ""2022-03-20 18:15:00"",
+  ""reason"": ""container read I/O load"",
+  ""explanation"": ""shippingservice-1 shows elevated container filesystem writes and memory failures. As a leaf service at depth 3, it is the most likely root cause.""
+}","Cloudbed: cloudbed-1
+Time Window: 1647768600 to 1647772200
+
+--- Service Metrics ---
+  [1647768600] adservice-grpc: rr=100.0, sr=100.0, mrt=2.541573033708214ms, count=267
+  [1647770340] adservice-grpc:",Exp1_raw_telemetry_balanced,cloudbed-1
+cloudbed-1_2022-03-20_1900,task_6,currencyservice-0,2022-03-20 19:10:00,grpc.hipstershop.CurrencyService/Convert request timeout,"currencyservice-0 shows elevated grpc request latency (+0.05 SHAP) and failed requests (+0.02 SHAP). As a leaf service at depth 2, it is the most likely root cause. The anomaly is consistent with a network or server bottleneck.",['frontend-2'],['container network packet retransmission'],[1647774333],8000,43717.7,True,[],"{
+  ""component"": ""currencyservice-0"",
+  ""timestamp"": ""2022-03-20 19:10:00"",
+  ""reason"": ""grpc.hipstershop.CurrencyService/Convert request timeout"",
+  ""explanation"": ""currencyservice-0 shows elevated grpc request latency (+0.05 SHAP) and failed requests (+0.02 SHAP). As a leaf service at depth 2, it is the most likely root cause. The anomaly is consistent with a network or server bottleneck.""
+}","Cloudbed: cloudbed-1
+Time Window: 1647772200 to 1647775800
+
+--- Service Metrics ---
+  [1647772200] adservice-grpc: rr=100.0, sr=100.0, mrt=2.517182130581792ms, count=291
+  [1647773940] adservice-grpc:",Exp1_raw_telemetry_balanced,cloudbed-1
+cloudbed-1_2022-03-20_1930,task_6,currencyservice-2,2023-02-20 19:45:00,grpc.hipstershop.CurrencyService/Convert failed,"currencyservice-2 shows elevated grpc call latency and failure rate, indicating a potential issue with the CurrencyService/Convert method.",['node-4'],['node disk read I/O consumption'],[1647776146],8000,42423.43,False,['Predicted timestamp 2023-02-20 19:45:00 is outside incident window (1647775800 - 1647777600)'],"{
+  ""component"": ""currencyservice-2"",
+  ""timestamp"": ""2023-02-20 19:45:00"",
+  ""reason"": ""grpc.hipstershop.CurrencyService/Convert failed"",
+  ""explanation"": ""currencyservice-2 shows elevated grpc call latency and failure rate, indicating a potential issue with the CurrencyService/Convert method.""
+}","Cloudbed: cloudbed-1
+Time Window: 1647774000 to 1647777600
+
+--- Service Metrics ---
+  [1647774000] adservice-grpc: rr=100.0, sr=100.0, mrt=2.5349498327781ms, count=299
+  [1647775740] adservice-grpc: r",Exp1_raw_telemetry_balanced,cloudbed-1
+cloudbed-1_2022-03-20_2000,task_6,currencyservice-2,2022-03-20 09:15:00,grpc.hipstershop.CurrencyService/Convert failed,"currencyservice-2 shows elevated grpc call latency and failure rate, indicating a potential issue with the CurrencyService/Convert method.",['shippingservice2-0'],['container CPU load'],[1647778982],8000,41133.46,False,['Predicted timestamp 2022-03-20 09:15:00 is outside incident window (1647777600 - 1647779400)'],"{
+  ""component"": ""currencyservice-2"",
+  ""timestamp"": ""2022-03-20 09:15:00"",
+  ""reason"": ""grpc.hipstershop.CurrencyService/Convert failed"",
+  ""explanation"": ""currencyservice-2 shows elevated grpc call latency and failure rate, indicating a potential issue with the CurrencyService/Convert method.""
+}","Cloudbed: cloudbed-1
+Time Window: 1647775800 to 1647779400
+
+--- Service Metrics ---
+  [1647775800] adservice-grpc: rr=100.0, sr=100.0, mrt=2.5583050847448154ms, count=295
+  [1647777540] adservice-grpc",Exp1_raw_telemetry_balanced,cloudbed-1
+cloudbed-1_2022-03-20_2100,task_5,currencyservice-0,2022-03-20 21:14:06,grpc.hipstershop.CurrencyService/Convert failed,"currencyservice-0 shows elevated grpc.hipstershop.CurrencyService/Convert latency (+0.02 SHAP) and failure rate (+0.01 SHAP). As a leaf service at depth 3, it is the most likely root cause.",['emailservice'],['container packet loss'],[1647782181],7996,42179.39,True,[],"{
+  ""component"": ""currencyservice-0"",
+  ""timestamp"": ""2022-03-20 21:14:06"",
+  ""reason"": ""grpc.hipstershop.CurrencyService/Convert failed"",
+  ""explanation"": ""currencyservice-0 shows elevated grpc.hipstershop.CurrencyService/Convert latency (+0.02 SHAP) and failure rate (+0.01 SHAP). As a leaf service at depth 3, it is the most likely root cause.""
+}","Cloudbed: cloudbed-1
+Time Window: 1647779400 to 1647783000
+
+--- Service Metrics ---
+  [1647779400] adservice-grpc: rr=100.0, sr=100.0, mrt=2.621341463416906ms, count=246
+  [1647781140] adservice-grpc:",Exp1_raw_telemetry_balanced,cloudbed-1
+cloudbed-1_2022-03-20_2130,task_4,currencyservice-2,2023-03-20 21:45:00,grpc.hipstershop.CurrencyService/Convert failed,"currencyservice-2 shows elevated grpc call failures to CurrencyService (+0.04 SHAP) and conversion errors (+0.03 SHAP). As a service at depth 1, it is the most likely root cause.","['cartservice-0', 'node-1']","['container memory load', 'node disk space consumption']","[1647783016, 1647784337]",8000,44910.83,False,['Predicted timestamp 2023-03-20 21:45:00 is outside incident window (1647783000 - 1647784800)'],"{
+  ""component"": ""currencyservice-2"",
+  ""timestamp"": ""2023-03-20 21:45:00"",
+  ""reason"": ""grpc.hipstershop.CurrencyService/Convert failed"",
+  ""explanation"": ""currencyservice-2 shows elevated grpc call failures to CurrencyService (+0.04 SHAP) and conversion errors (+0.03 SHAP). As a service at depth 1, it is the most likely root cause.""
+}","Cloudbed: cloudbed-1
+Time Window: 1647781200 to 1647784800
+
+--- Service Metrics ---
+  [1647781200] adservice-grpc: rr=100.0, sr=100.0, mrt=2.6467289719665335ms, count=214
+  [1647782940] adservice-grpc",Exp1_raw_telemetry_balanced,cloudbed-1
+cloudbed-1_2022-03-20_2200,task_6,currencyservice-2,2022-03-20 22:15:00,grpc.hipstershop.CurrencyService/Convert latency,"currencyservice-2 shows elevated grpc.hipstershop.CurrencyService/Convert latency. As a leaf service at depth 3, it is the most likely root cause.",['frontend-1'],['container network latency'],[1647784872],8000,46031.0,True,[],"{
+  ""component"": ""currencyservice-2"",
+  ""timestamp"": ""2022-03-20 22:15:00"",
+  ""reason"": ""grpc.hipstershop.CurrencyService/Convert latency"",
+  ""explanation"": ""currencyservice-2 shows elevated grpc.hipstershop.CurrencyService/Convert latency. As a leaf service at depth 3, it is the most likely root cause.""
+}","Cloudbed: cloudbed-1
+Time Window: 1647783000 to 1647786600
+
+--- Service Metrics ---
+  [1647783000] adservice-grpc: rr=100.0, sr=100.0, mrt=2.726433121019405ms, count=157
+  [1647784740] adservice-grpc:",Exp1_raw_telemetry_balanced,cloudbed-1
+cloudbed-1_2022-03-20_2230,task_3,emailservice-2,2023-03-20 22:45:00,high latency and failure to send order confirmation emails,"emailservice-2 shows elevated latency (+0.05 SHAP) and failure to send order confirmation emails, indicating a potential issue with the email sending process.",['node-3'],['node disk read I/O consumption'],[1647788164],8000,46052.9,False,['Predicted timestamp 2023-03-20 22:45:00 is outside incident window (1647786600 - 1647788400)'],"{
+  ""component"": ""emailservice-2"",
+  ""timestamp"": ""2023-03-20 22:45:00"",
+  ""reason"": ""high latency and failure to send order confirmation emails"",
+  ""explanation"": ""emailservice-2 shows elevated latency (+0.05 SHAP) and failure to send order confirmation emails, indicating a potential issue with the email sending process.""
+}","Cloudbed: cloudbed-1
+Time Window: 1647784800 to 1647788400
+
+--- Service Metrics ---
+  [1647784800] adservice-grpc: rr=100.0, sr=100.0, mrt=2.532812500005093ms, count=64
+  [1647786540] adservice-grpc: ",Exp1_raw_telemetry_balanced,cloudbed-1
+cloudbed-1_2022-03-20_2300,task_7,currencyservice-0,2022-03-20 23:14:33,grpc.hipstershop.CurrencyService/Convert failed,"currencyservice-0 shows elevated grpc call failures to CurrencyService/Convert (+0.04 SHAP) and increased latency in the CurrencyService/Convert method (+0.03 SHAP). As a critical service at depth 2, it is the most likely root cause of the failure.",['checkoutservice-2'],['container memory load'],[1647788966],8000,47602.95,True,[],"{
+  ""component"": ""currencyservice-0"",
+  ""timestamp"": ""2022-03-20 23:14:33"",
+  ""reason"": ""grpc.hipstershop.CurrencyService/Convert failed"",
+  ""explanation"": ""currencyservice-0 shows elevated grpc call failures to CurrencyService/Convert (+0.04 SHAP) and increased latency in the CurrencyService/Convert method (+0.03 SHAP). As a critical service at depth 2, it is the most likely root cause of the failure.""
+}","Cloudbed: cloudbed-1
+Time Window: 1647786600 to 1647790200
+
+--- Service Metrics ---
+  [1647786600] adservice-grpc: rr=100.0, sr=100.0, mrt=2.3974999999947615ms, count=80
+  [1647788340] adservice-grpc:",Exp1_raw_telemetry_balanced,cloudbed-1
+cloudbed-1_2022-03-21_0030,task_7,currencyservice-1,2022-03-21 00:45:06,grpc.hipstershop.CurrencyService/GetSupportedCurrencies failed,"currencyservice-1 shows elevated grpc call latency (+0.05 SHAP) and error rate (+0.02 SHAP). As a service at depth 2, it is the most likely root cause. The anomaly is consistent with a network or database issue affecting currency conversion.",['cartservice'],['container network packet retransmission'],[1647794245],7987,47342.82,True,[],"{
+  ""component"": ""currencyservice-1"",
+  ""timestamp"": ""2022-03-21 00:45:06"",
+  ""reason"": ""grpc.hipstershop.CurrencyService/GetSupportedCurrencies failed"",
+  ""explanation"": ""currencyservice-1 shows elevated grpc call latency (+0.05 SHAP) and error rate (+0.02 SHAP). As a service at depth 2, it is the most likely root cause. The anomaly is consistent with a network or database issue affecting currency conversion.""
+}","Cloudbed: cloudbed-1
+Time Window: 1647792000 to 1647795600
+
+--- Service Metrics ---
+  [1647792000] adservice-grpc: rr=100.0, sr=100.0, mrt=2.6788659793824032ms, count=97
+  [1647793740] adservice-grpc:",Exp1_raw_telemetry_balanced,cloudbed-1
+cloudbed-1_2022-03-21_0100,task_1,currencyservice-0,2022-03-21 01:14:00,grpc.hipstershop.CurrencyService/Convert failed,"currencyservice-0 shows elevated grpc call latency and failure rate, indicating a potential issue with the CurrencyService/Convert method.","['cartservice-0', 'productcatalogservice-2']","['container network packet retransmission', 'container read I/O load']","[1647796005, 1647796830]",8000,45682.31,True,[],"{
+  ""component"": ""currencyservice-0"",
+  ""timestamp"": ""2022-03-21 01:14:00"",
+  ""reason"": ""grpc.hipstershop.CurrencyService/Convert failed"",
+  ""explanation"": ""currencyservice-0 shows elevated grpc call latency and failure rate, indicating a potential issue with the CurrencyService/Convert method.""
+}","Cloudbed: cloudbed-1
+Time Window: 1647793800 to 1647797400
+
+--- Service Metrics ---
+  [1647793800] adservice-grpc: rr=100.0, sr=100.0, mrt=2.6194029850746268ms, count=67
+  [1647795540] adservice-grpc:",Exp1_raw_telemetry_balanced,cloudbed-1
+cloudbed-1_2022-03-21_0130,task_5,currencyservice-0,2022-03-21 01:35:00,grpc.hipstershop.CurrencyService/Convert failed,"currencyservice-0 shows elevated grpc call failures and latency, indicating a potential issue with the CurrencyService/Convert method.",['node-5'],['node disk read I/O consumption'],[1647798275],8000,47183.11,True,[],"{
+  ""component"": ""currencyservice-0"",
+  ""timestamp"": ""2022-03-21 01:35:00"",
+  ""reason"": ""grpc.hipstershop.CurrencyService/Convert failed"",
+  ""explanation"": ""currencyservice-0 shows elevated grpc call failures and latency, indicating a potential issue with the CurrencyService/Convert method.""
+}","Cloudbed: cloudbed-1
+Time Window: 1647795600 to 1647799200
+
+--- Service Metrics ---
+  [1647795600] adservice-grpc: rr=100.0, sr=100.0, mrt=2.5731343283533437ms, count=67
+  [1647797340] adservice-grpc:",Exp1_raw_telemetry_balanced,cloudbed-1
+cloudbed-1_2022-03-21_0200,task_2,currencyservice-0,2022-03-21 02:15:00,grpc.hipstershop.CurrencyService/Convert latency,"currencyservice-0 shows elevated grpc.hipstershop.CurrencyService/Convert latency (+134us SHAP). As a leaf service at depth 3, it is the most likely root cause. The anomaly is consistent with a network or database bottleneck.","['node-5', 'recommendationservice']","['node disk write I/O consumption', 'container process termination']","[1647800098, 1647800799]",8000,47661.22,True,[],"{
+  ""component"": ""currencyservice-0"",
+  ""timestamp"": ""2022-03-21 02:15:00"",
+  ""reason"": ""grpc.hipstershop.CurrencyService/Convert latency"",
+  ""explanation"": ""currencyservice-0 shows elevated grpc.hipstershop.CurrencyService/Convert latency (+134us SHAP). As a leaf service at depth 3, it is the most likely root cause. The anomaly is consistent with a network or database bottleneck.""
+}","Cloudbed: cloudbed-1
+Time Window: 1647797400 to 1647801000
+
+--- Service Metrics ---
+  [1647797400] adservice-grpc: rr=100.0, sr=100.0, mrt=2.465584415576554ms, count=77
+  [1647799140] adservice-grpc: ",Exp1_raw_telemetry_balanced,cloudbed-1
+cloudbed-1_2022-03-21_0300,task_7,currencyservice-1,2022-03-21 03:14:43,grpc.hipstershop.CurrencyService/GetSupportedCurrencies failed,"currencyservice-1 shows elevated grpc call latency (+0.02 SHAP) and failure rate (+0.01 SHAP). As a service at depth 2, it is the most likely root cause.",['checkoutservice'],['container network packet corruption'],[1647803448],8000,46766.66,True,[],"{
+  ""component"": ""currencyservice-1"",
+  ""timestamp"": ""2022-03-21 03:14:43"",
+  ""reason"": ""grpc.hipstershop.CurrencyService/GetSupportedCurrencies failed"",
+  ""explanation"": ""currencyservice-1 shows elevated grpc call latency (+0.02 SHAP) and failure rate (+0.01 SHAP). As a service at depth 2, it is the most likely root cause.""
+}","Cloudbed: cloudbed-1
+Time Window: 1647801000 to 1647804600
+
+--- Service Metrics ---
+  [1647801000] adservice-grpc: rr=100.0, sr=100.0, mrt=2.4999999999974962ms, count=93
+  [1647802740] adservice-grpc:",Exp1_raw_telemetry_balanced,cloudbed-1
+cloudbed-1_2022-03-21_0330,task_7,currencyservice-2,2023-03-21 03:45:06,grpc.hipstershop.CurrencyService/Convert failed,currencyservice-2 shows elevated grpc call failures to CurrencyService (+0.05 SHAP) and increased latency in currency conversion operations.,['node-6'],['node disk write I/O consumption'],[1647805154],8000,47026.83,False,['Predicted timestamp 2023-03-21 03:45:06 is outside incident window (1647804600 - 1647806400)'],"{
+  ""component"": ""currencyservice-2"",
+  ""timestamp"": ""2023-03-21 03:45:06"",
+  ""reason"": ""grpc.hipstershop.CurrencyService/Convert failed"",
+  ""explanation"": ""currencyservice-2 shows elevated grpc call failures to CurrencyService (+0.05 SHAP) and increased latency in currency conversion operations.""
+}","Cloudbed: cloudbed-1
+Time Window: 1647802800 to 1647806400
+
+--- Service Metrics ---
+  [1647802800] adservice-grpc: rr=100.0, sr=98.78048780487805, mrt=14.595731707318208ms, count=82
+  [1647804540] ads",Exp1_raw_telemetry_balanced,cloudbed-1
+cloudbed-1_2022-03-21_0430,task_4,currencyservice-2,2023-03-21 04:45:06,grpc.hipstershop.CurrencyService/Convert failed,"currencyservice-2 shows elevated grpc call latency (+0.05 SHAP) and failure rate (+0.02 SHAP). As a service at depth 1, it is the most likely root cause.",['cartservice'],['container network packet retransmission'],[1647808364],8000,46802.63,False,['Predicted timestamp 2023-03-21 04:45:06 is outside incident window (1647808200 - 1647810000)'],"{
+  ""component"": ""currencyservice-2"",
+  ""timestamp"": ""2023-03-21 04:45:06"",
+  ""reason"": ""grpc.hipstershop.CurrencyService/Convert failed"",
+  ""explanation"": ""currencyservice-2 shows elevated grpc call latency (+0.05 SHAP) and failure rate (+0.02 SHAP). As a service at depth 1, it is the most likely root cause.""
+}","Cloudbed: cloudbed-1
+Time Window: 1647806400 to 1647810000
+
+--- Service Metrics ---
+  [1647806400] adservice-grpc: rr=100.0, sr=100.0, mrt=2.8645348837165985ms, count=86
+  [1647808140] adservice-grpc:",Exp1_raw_telemetry_balanced,cloudbed-1
+cloudbed-1_2022-03-21_0530,task_1,shippingservice-2,2022-03-21 05:45:00,container read I/O load,"shippingservice-2 shows elevated container filesystem writes and memory failures. As a leaf service at depth 3, it is the most likely root cause.",['shippingservice2-0'],['container network packet corruption'],[1647812163],8000,50988.22,True,[],"{
+  ""component"": ""shippingservice-2"",
+  ""timestamp"": ""2022-03-21 05:45:00"",
+  ""reason"": ""container read I/O load"",
+  ""explanation"": ""shippingservice-2 shows elevated container filesystem writes and memory failures. As a leaf service at depth 3, it is the most likely root cause.""
+}","Cloudbed: cloudbed-1
+Time Window: 1647810000 to 1647813600
+
+--- Service Metrics ---
+  [1647810000] adservice-grpc: rr=100.0, sr=100.0, mrt=2.7034722222241623ms, count=72
+  [1647811740] adservice-grpc:",Exp1_raw_telemetry_balanced,cloudbed-1
+cloudbed-1_2022-03-21_0700,task_4,shippingservice-2,2023-03-21 07:23:06,container read I/O load,"shippingservice-2 shows elevated container filesystem writes and memory failures. As a leaf service at depth 3, it is the most likely root cause. The anomaly is consistent with a container read I/O bottleneck.",['adservice2-0'],['container read I/O load'],[1647818816],7530,51567.65,False,['Predicted timestamp 2023-03-21 07:23:06 is outside incident window (1647817200 - 1647819000)'],"{
+  ""component"": ""shippingservice-2"",
+  ""timestamp"": ""2023-03-21 07:23:06"",
+  ""reason"": ""container read I/O load"",
+  ""explanation"": ""shippingservice-2 shows elevated container filesystem writes and memory failures. As a leaf service at depth 3, it is the most likely root cause. The anomaly is consistent with a container read I/O bottleneck.""
+}","Cloudbed: cloudbed-1
+Time Window: 1647815400 to 1647819000
+
+--- Service Metrics ---
+  [1647815400] adservice-grpc: rr=100.0, sr=100.0, mrt=2.680128205122832ms, count=78
+  [1647817140] adservice-grpc: ",Exp1_raw_telemetry_balanced,cloudbed-1
+cloudbed-1_2022-03-21_0730,task_1,cartservice-2,2022-03-21 07:59:00,/hipstershop.CartService/GetCart failed with status=200,"cartservice-2 shows elevated latency (+0.05 SHAP) and high response time (1000us). As a service at depth 1, it is the most likely root cause of the failure.","['node-6', 'productcatalogservice-0']","['node disk read I/O consumption', 'container CPU load']","[1647819971, 1647820502]",7519,51724.3,True,[],"{
+  ""component"": ""cartservice-2"",
+  ""timestamp"": ""2022-03-21 07:59:00"",
+  ""reason"": ""/hipstershop.CartService/GetCart failed with status=200"",
+  ""explanation"": ""cartservice-2 shows elevated latency (+0.05 SHAP) and high response time (1000us). As a service at depth 1, it is the most likely root cause of the failure.""
+}","Cloudbed: cloudbed-1
+Time Window: 1647817200 to 1647820800
+
+--- Service Metrics ---
+  [1647817200] adservice-grpc: rr=100.0, sr=100.0, mrt=2.528260869551045ms, count=69
+  [1647818940] adservice-grpc: ",Exp1_raw_telemetry_balanced,cloudbed-1
+cloudbed-2_2022-03-20_0830,task_3,currencyservice-0,2022-03-20 08:59:06,grpc.hipstershop.CurrencyService/Convert failed,"currencyservice-0 shows elevated grpc.hipstershop.CurrencyService/Convert latency (+0.05 SHAP) and failure rate (+0.02 SHAP). As a leaf service at depth 3, it is the most likely root cause.","['recommendationservice2-0', 'node-6']","['container write I/O load', 'node CPU load']","[1647736507, 1647737295]",8000,48972.72,True,[],"{
+  ""component"": ""currencyservice-0"",
+  ""timestamp"": ""2022-03-20 08:59:06"",
+  ""reason"": ""grpc.hipstershop.CurrencyService/Convert failed"",
+  ""explanation"": ""currencyservice-0 shows elevated grpc.hipstershop.CurrencyService/Convert latency (+0.05 SHAP) and failure rate (+0.02 SHAP). As a leaf service at depth 3, it is the most likely root cause.""
+}","Cloudbed: cloudbed-2
+Time Window: 1647734400 to 1647738000
+
+--- Service Metrics ---
+  [1647734400] adservice-grpc: rr=100.0, sr=39.473684210526315, mrt=2.314473684210067ms, count=76
+  [1647736140] ads",Exp1_raw_telemetry_balanced,cloudbed-2
+cloudbed-2_2022-03-20_0900,task_2,checkoutservice-2,2023-03-20 09:23:06,container read I/O load,"checkoutservice-2 shows elevated container filesystem writes and memory failures. As a leaf service at depth 3, it is the most likely root cause. The anomaly is consistent with a container read I/O bottleneck.",['cartservice2-0'],['container memory load'],[1647739015],8000,49293.23,False,['Predicted timestamp 2023-03-20 09:23:06 is outside incident window (1647738000 - 1647739800)'],"{
+  ""component"": ""checkoutservice-2"",
+  ""timestamp"": ""2023-03-20 09:23:06"",
+  ""reason"": ""container read I/O load"",
+  ""explanation"": ""checkoutservice-2 shows elevated container filesystem writes and memory failures. As a leaf service at depth 3, it is the most likely root cause. The anomaly is consistent with a container read I/O bottleneck.""
+}","Cloudbed: cloudbed-2
+Time Window: 1647736200 to 1647739800
+
+--- Service Metrics ---
+  [1647736200] adservice-grpc: rr=100.0, sr=45.83333333333333, mrt=2.218055555557334ms, count=72
+  [1647737940] adse",Exp1_raw_telemetry_balanced,cloudbed-2
+cloudbed-2_2022-03-20_0930,task_6,productcatalogservice-0,2022-03-20 09:30:00,container read I/O load,"productcatalogservice-0 shows elevated container filesystem writes and memory failures. As a leaf service at depth 3, it is the most likely root cause. The anomaly is consistent with a container read I/O bottleneck.",['productcatalogservice'],['container network packet corruption'],[1647740269],8000,50268.06,True,[],"{
+  ""component"": ""productcatalogservice-0"",
+  ""timestamp"": ""2022-03-20 09:30:00"",
+  ""reason"": ""container read I/O load"",
+  ""explanation"": ""productcatalogservice-0 shows elevated container filesystem writes and memory failures. As a leaf service at depth 3, it is the most likely root cause. The anomaly is consistent with a container read I/O bottleneck.""
+}","Cloudbed: cloudbed-2
+Time Window: 1647738000 to 1647741600
+
+--- Service Metrics ---
+  [1647738000] adservice-grpc: rr=100.0, sr=47.22222222222222, mrt=2.1874999999991918ms, count=72
+  [1647739740] ads",Exp1_raw_telemetry_balanced,cloudbed-2
+cloudbed-2_2022-03-20_1030,task_3,productcatalogservice-2,2022-03-20 10:30:00,high latency and errors in product retrieval,"productcatalogservice-2 shows high latency (4282us) and errors in retrieving products, which is likely the root cause of the failures experienced by cloudbed-2.","['currencyservice-0', 'node-4']","['container read I/O load', 'node disk read I/O consumption']","[1647743634, 1647744775]",8000,47583.25,True,[],"{
+  ""component"": ""productcatalogservice-2"",
+  ""timestamp"": ""2022-03-20 10:30:00"",
+  ""reason"": ""high latency and errors in product retrieval"",
+  ""explanation"": ""productcatalogservice-2 shows high latency (4282us) and errors in retrieving products, which is likely the root cause of the failures experienced by cloudbed-2.""
+}","Cloudbed: cloudbed-2
+Time Window: 1647741600 to 1647745200
+
+--- Service Metrics ---
+  [1647741600] adservice-grpc: rr=100.0, sr=57.98816568047337, mrt=2.2979289940833914ms, count=169
+  [1647743340] ad",Exp1_raw_telemetry_balanced,cloudbed-2
+cloudbed-2_2022-03-20_1100,task_6,productcatalogservice-2,2022-03-20 11:30:00,container read I/O load,"productcatalogservice-2 shows elevated container filesystem writes and memory failures. As a leaf service at depth 3, it is the most likely root cause. The anomaly is consistent with a container read I/O bottleneck.","['recommendationservice2-0', 'frontend-0']","['container CPU load', 'container CPU load']","[1647745687, 1647746749]",8000,47711.89,True,[],"{
+  ""component"": ""productcatalogservice-2"",
+  ""timestamp"": ""2022-03-20 11:30:00"",
+  ""reason"": ""container read I/O load"",
+  ""explanation"": ""productcatalogservice-2 shows elevated container filesystem writes and memory failures. As a leaf service at depth 3, it is the most likely root cause. The anomaly is consistent with a container read I/O bottleneck.""
+}","Cloudbed: cloudbed-2
+Time Window: 1647743400 to 1647747000
+
+--- Service Metrics ---
+  [1647743400] adservice-grpc: rr=100.0, sr=58.791208791208796, mrt=2.274999999999616ms, count=182
+  [1647745140] ad",Exp1_raw_telemetry_balanced,cloudbed-2
+cloudbed-2_2022-03-20_1130,task_1,currencyservice-0,2022-03-20 11:30:00,grpc.hipstershop.CurrencyService/Convert failure,"currencyservice-0 shows elevated grpc.hipstershop.CurrencyService/Convert latency (+0.01 SHAP) and error rate (+0.02 SHAP). As a critical service at depth 1, it is the most likely root cause of the system failure.",['adservice-1'],['container network packet retransmission'],[1647748348],8000,47905.46,True,[],"{
+  ""component"": ""currencyservice-0"",
+  ""timestamp"": ""2022-03-20 11:30:00"",
+  ""reason"": ""grpc.hipstershop.CurrencyService/Convert failure"",
+  ""explanation"": ""currencyservice-0 shows elevated grpc.hipstershop.CurrencyService/Convert latency (+0.01 SHAP) and error rate (+0.02 SHAP). As a critical service at depth 1, it is the most likely root cause of the system failure.""
+}","Cloudbed: cloudbed-2
+Time Window: 1647745200 to 1647748800
+
+--- Service Metrics ---
+  [1647745200] adservice-grpc: rr=100.0, sr=56.502242152466366, mrt=2.2970852017937218ms, count=223
+  [1647746940] a",Exp1_raw_telemetry_balanced,cloudbed-2
+cloudbed-2_2022-03-20_1200,task_5,currencyservice-2,2023-03-20 12:23:06,grpc.hipstershop.CurrencyService/Convert failed,"currencyservice-2 shows elevated grpc.hipstershop.CurrencyService/Convert latency (+0.05 SHAP) and failure rate (+0.02 SHAP). As a leaf service at depth 3, it is the most likely root cause.",['currencyservice'],['container read I/O load'],[1647749225],8000,46425.06,False,['Predicted timestamp 2023-03-20 12:23:06 is outside incident window (1647748800 - 1647750600)'],"{
+  ""component"": ""currencyservice-2"",
+  ""timestamp"": ""2023-03-20 12:23:06"",
+  ""reason"": ""grpc.hipstershop.CurrencyService/Convert failed"",
+  ""explanation"": ""currencyservice-2 shows elevated grpc.hipstershop.CurrencyService/Convert latency (+0.05 SHAP) and failure rate (+0.02 SHAP). As a leaf service at depth 3, it is the most likely root cause.""
+}","Cloudbed: cloudbed-2
+Time Window: 1647747000 to 1647750600
+
+--- Service Metrics ---
+  [1647747000] adservice-grpc: rr=100.0, sr=52.0, mrt=2.3799999999997414ms, count=225
+  [1647748740] adservice-grpc:",Exp1_raw_telemetry_balanced,cloudbed-2
+cloudbed-2_2022-03-20_1230,task_2,currencyservice-0,2022-03-20 12:45:00,grpc.hipstershop.CurrencyService/GetSupportedCurrencies failed with status 0,"currencyservice-0 shows elevated grpc.hipstershop.CurrencyService/GetSupportedCurrencies latency (+99us SHAP) and failure rate. As a leaf service at depth 3, it is the most likely root cause.","['shippingservice', 'node-4']","['container read I/O load', 'node CPU load']","[1647750907, 1647752146]",8000,46603.37,True,[],"{
+  ""component"": ""currencyservice-0"",
+  ""timestamp"": ""2022-03-20 12:45:00"",
+  ""reason"": ""grpc.hipstershop.CurrencyService/GetSupportedCurrencies failed with status 0"",
+  ""explanation"": ""currencyservice-0 shows elevated grpc.hipstershop.CurrencyService/GetSupportedCurrencies latency (+99us SHAP) and failure rate. As a leaf service at depth 3, it is the most likely root cause.""
+}","Cloudbed: cloudbed-2
+Time Window: 1647748800 to 1647752400
+
+--- Service Metrics ---
+  [1647748800] adservice-grpc: rr=100.0, sr=56.97674418604651, mrt=2.337790697674509ms, count=258
+  [1647750540] ads",Exp1_raw_telemetry_balanced,cloudbed-2
+cloudbed-2_2022-03-20_1300,task_5,currencyservice2-0,2023-03-20 13:14:06,grpc.hipstershop.CurrencyService/Convert failure,"currencyservice2-0 shows elevated grpc.hipstershop.CurrencyService/Convert latency (+8871us SHAP) and status code error. As a leaf service at depth 3, it is the most likely root cause.",['node-5'],['node disk read I/O consumption'],[1647753141],8000,46416.59,False,['Predicted timestamp 2023-03-20 13:14:06 is outside incident window (1647752400 - 1647754200)'],"{
+  ""component"": ""currencyservice2-0"",
+  ""timestamp"": ""2023-03-20 13:14:06"",
+  ""reason"": ""grpc.hipstershop.CurrencyService/Convert failure"",
+  ""explanation"": ""currencyservice2-0 shows elevated grpc.hipstershop.CurrencyService/Convert latency (+8871us SHAP) and status code error. As a leaf service at depth 3, it is the most likely root cause.""
+}","Cloudbed: cloudbed-2
+Time Window: 1647750600 to 1647754200
+
+--- Service Metrics ---
+  [1647750600] adservice-grpc: rr=100.0, sr=55.603448275862064, mrt=2.268965517240727ms, count=232
+  [1647752340] ad",Exp1_raw_telemetry_balanced,cloudbed-2
+cloudbed-2_2022-03-20_1400,task_3,currencyservice2-0,2022-03-20 14:29:08,grpc.hipstershop.CurrencyService/GetSupportedCurrencies failed,"currencyservice2-0 shows an extremely high latency (7894us) for grpc.hipstershop.CurrencyService/GetSupportedCurrencies, indicating a potential issue with the currency conversion service.","['checkoutservice', 'recommendationservice']","['container read I/O load', 'container network latency']","[1647756782, 1647756033]",8000,47065.0,True,[],"{
+  ""component"": ""currencyservice2-0"",
+  ""timestamp"": ""2022-03-20 14:29:08"",
+  ""reason"": ""grpc.hipstershop.CurrencyService/GetSupportedCurrencies failed"",
+  ""explanation"": ""currencyservice2-0 shows an extremely high latency (7894us) for grpc.hipstershop.CurrencyService/GetSupportedCurrencies, indicating a potential issue with the currency conversion service.""
+}","Cloudbed: cloudbed-2
+Time Window: 1647754200 to 1647757800
+
+--- Service Metrics ---
+  [1647754200] adservice-grpc: rr=100.0, sr=55.46218487394958, mrt=2.2976890756301542ms, count=238
+  [1647755940] ad",Exp1_raw_telemetry_balanced,cloudbed-2
+cloudbed-2_2022-03-20_1430,task_2,currencyservice-2,2022-03-20 14:45:00,grpc.hipstershop.CurrencyService/Convert failed,"currencyservice-2 shows elevated grpc call latency and failure rate, indicating a potential issue with the CurrencyService/Convert method.",['emailservice-1'],['container write I/O load'],[1647757979],8000,46235.9,True,[],"{
+  ""component"": ""currencyservice-2"",
+  ""timestamp"": ""2022-03-20 14:45:00"",
+  ""reason"": ""grpc.hipstershop.CurrencyService/Convert failed"",
+  ""explanation"": ""currencyservice-2 shows elevated grpc call latency and failure rate, indicating a potential issue with the CurrencyService/Convert method.""
+}","Cloudbed: cloudbed-2
+Time Window: 1647756000 to 1647759600
+
+--- Service Metrics ---
+  [1647756000] adservice-grpc: rr=100.0, sr=54.807692307692314, mrt=2.3382211538466016ms, count=208
+  [1647757740] a",Exp1_raw_telemetry_balanced,cloudbed-2
+cloudbed-2_2022-03-20_1500,task_2,currencyservice-2,2023-03-20 15:23:00,grpc.hipstershop.CurrencyService/Convert latency spike,"currencyservice-2 shows elevated grpc.hipstershop.CurrencyService/Convert latency (+0.08 SHAP). As a service at depth 1, it is the most likely root cause of the failure.","['checkoutservice-0', 'emailservice']","['container CPU load', 'container network packet retransmission']","[1647759731, 1647761261]",8000,48194.46,False,['Predicted timestamp 2023-03-20 15:23:00 is outside incident window (1647759600 - 1647761400)'],"{
+  ""component"": ""currencyservice-2"",
+  ""timestamp"": ""2023-03-20 15:23:00"",
+  ""reason"": ""grpc.hipstershop.CurrencyService/Convert latency spike"",
+  ""explanation"": ""currencyservice-2 shows elevated grpc.hipstershop.CurrencyService/Convert latency (+0.08 SHAP). As a service at depth 1, it is the most likely root cause of the failure.""
+}","Cloudbed: cloudbed-2
+Time Window: 1647757800 to 1647761400
+
+--- Service Metrics ---
+  [1647757800] adservice-grpc: rr=100.0, sr=56.355932203389834, mrt=2.2783898305082775ms, count=236
+  [1647759540] a",Exp1_raw_telemetry_balanced,cloudbed-2
+cloudbed-2_2022-03-20_1530,task_3,currencyservice-2,2022-03-20 15:45:00,grpc.hipstershop.CurrencyService/GetSupportedCurrencies failed,"currencyservice-2 shows elevated grpc call latency (+0.05 SHAP) and failure rate (+0.02 SHAP). As a service at depth 1, it is the most likely root cause.","['node-2', 'node-6']","['node CPU load', 'node CPU spike']","[1647762523, 1647763127]",8000,40532.58,True,[],"{
+  ""component"": ""currencyservice-2"",
+  ""timestamp"": ""2022-03-20 15:45:00"",
+  ""reason"": ""grpc.hipstershop.CurrencyService/GetSupportedCurrencies failed"",
+  ""explanation"": ""currencyservice-2 shows elevated grpc call latency (+0.05 SHAP) and failure rate (+0.02 SHAP). As a service at depth 1, it is the most likely root cause.""
+}","Cloudbed: cloudbed-2
+Time Window: 1647759600 to 1647763200
+
+--- Service Metrics ---
+  [1647759600] adservice-grpc: rr=100.0, sr=52.60663507109005, mrt=2.388151658767883ms, count=211
+  [1647761340] ads",Exp1_raw_telemetry_balanced,cloudbed-2
+cloudbed-2_2022-03-20_1600,task_6,currencyservice-2,2022-03-20 16:15:00,grpc.hipstershop.CurrencyService/Convert failed,"currencyservice-2 shows elevated grpc call failures to CurrencyService (+0.05 SHAP) and increased latency in the CurrencyService conversion process (+0.03 SHAP). As a leaf service at depth 3, it is the most likely root cause.",['emailservice-0'],['container network packet retransmission'],[1647764883],8000,39217.9,True,[],"{
+  ""component"": ""currencyservice-2"",
+  ""timestamp"": ""2022-03-20 16:15:00"",
+  ""reason"": ""grpc.hipstershop.CurrencyService/Convert failed"",
+  ""explanation"": ""currencyservice-2 shows elevated grpc call failures to CurrencyService (+0.05 SHAP) and increased latency in the CurrencyService conversion process (+0.03 SHAP). As a leaf service at depth 3, it is the most likely root cause.""
+}","Cloudbed: cloudbed-2
+Time Window: 1647761400 to 1647765000
+
+--- Service Metrics ---
+  [1647761400] adservice-grpc: rr=100.0, sr=55.00000000000001, mrt=2.286136363636152ms, count=220
+  [1647763140] ads",Exp1_raw_telemetry_balanced,cloudbed-2
+cloudbed-2_2022-03-20_1630,task_7,currencyservice-2,2022-03-20 16:45:00,grpc.hipstershop.CurrencyService/Convert failed with status 0,"currencyservice-2 shows elevated grpc.hipstershop.CurrencyService/Convert latency (+0.05 SHAP) and failure rate (+0.03 SHAP). As a service at depth 3, it is the most likely root cause.",['cartservice-0'],['container network latency'],[1647766236],8000,40557.11,True,[],"{
+  ""component"": ""currencyservice-2"",
+  ""timestamp"": ""2022-03-20 16:45:00"",
+  ""reason"": ""grpc.hipstershop.CurrencyService/Convert failed with status 0"",
+  ""explanation"": ""currencyservice-2 shows elevated grpc.hipstershop.CurrencyService/Convert latency (+0.05 SHAP) and failure rate (+0.03 SHAP). As a service at depth 3, it is the most likely root cause.""
+}","Cloudbed: cloudbed-2
+Time Window: 1647763200 to 1647766800
+
+--- Service Metrics ---
+  [1647763200] adservice-grpc: rr=100.0, sr=53.36134453781513, mrt=2.3151260504201683ms, count=238
+  [1647764940] ad",Exp1_raw_telemetry_balanced,cloudbed-2
+cloudbed-2_2022-03-20_1730,task_1,shippingservice-2,2022-03-20 17:45:00,container read I/O load,"shippingservice-2 shows elevated container filesystem writes and memory failures. As a leaf service at depth 3, it is the most likely root cause.",['adservice2-0'],['container network latency'],[1647769665],8000,39579.0,True,[],"{
+  ""component"": ""shippingservice-2"",
+  ""timestamp"": ""2022-03-20 17:45:00"",
+  ""reason"": ""container read I/O load"",
+  ""explanation"": ""shippingservice-2 shows elevated container filesystem writes and memory failures. As a leaf service at depth 3, it is the most likely root cause.""
+}","Cloudbed: cloudbed-2
+Time Window: 1647766800 to 1647770400
+
+--- Service Metrics ---
+  [1647766800] adservice-grpc: rr=100.0, sr=54.0650406504065, mrt=2.3353658536590096ms, count=246
+  [1647768540] ads",Exp1_raw_telemetry_balanced,cloudbed-2
+cloudbed-2_2022-03-20_1830,task_6,currencyservice-2,2023-03-20 18:45:00,grpc.hipstershop.CurrencyService/GetSupportedCurrencies failed,"currencyservice-2 shows elevated grpc call latency (+0.05 SHAP) and failure rate (+0.02 SHAP). As a service at depth 1, it is the most likely root cause. The anomaly is consistent with a network or server issue affecting the grpc connection.",['node-2'],['node disk space consumption'],[1647772907],8000,38784.27,False,['Predicted timestamp 2023-03-20 18:45:00 is outside incident window (1647772200 - 1647774000)'],"{
+  ""component"": ""currencyservice-2"",
+  ""timestamp"": ""2023-03-20 18:45:00"",
+  ""reason"": ""grpc.hipstershop.CurrencyService/GetSupportedCurrencies failed"",
+  ""explanation"": ""currencyservice-2 shows elevated grpc call latency (+0.05 SHAP) and failure rate (+0.02 SHAP). As a service at depth 1, it is the most likely root cause. The anomaly is consistent with a network or server issue affecting the grpc connection.""
+}","Cloudbed: cloudbed-2
+Time Window: 1647770400 to 1647774000
+
+--- Service Metrics ---
+  [1647770400] adservice-grpc: rr=100.0, sr=72.08480565371025, mrt=2.396289752650413ms, count=283
+  [1647772140] ads",Exp1_raw_telemetry_balanced,cloudbed-2
+cloudbed-2_2022-03-20_1900,task_5,currencyservice-2,2023-03-20 19:15:06,grpc.hipstershop.CurrencyService/Convert failure,"currencyservice-2 shows elevated grpc.hipstershop.CurrencyService/Convert latency (+0.04 SHAP) and error rate (+0.03 SHAP). As a service at depth 3, it is the most likely root cause.",['node-3'],['node CPU spike'],[1647775423],7996,37171.95,False,['Predicted timestamp 2023-03-20 19:15:06 is outside incident window (1647774000 - 1647775800)'],"{
+  ""component"": ""currencyservice-2"",
+  ""timestamp"": ""2023-03-20 19:15:06"",
+  ""reason"": ""grpc.hipstershop.CurrencyService/Convert failure"",
+  ""explanation"": ""currencyservice-2 shows elevated grpc.hipstershop.CurrencyService/Convert latency (+0.04 SHAP) and error rate (+0.03 SHAP). As a service at depth 3, it is the most likely root cause.""
+}","Cloudbed: cloudbed-2
+Time Window: 1647772200 to 1647775800
+
+--- Service Metrics ---
+  [1647772200] adservice-grpc: rr=100.0, sr=72.54237288135593, mrt=2.364237288135633ms, count=295
+  [1647773940] ads",Exp1_raw_telemetry_balanced,cloudbed-2
+cloudbed-2_2022-03-20_1930,task_2,currencyservice2-0,2023-03-20 19:45:00,grpc.hipstershop.CurrencyService/Convert latency spike,"currencyservice2-0 shows a significant increase in grpc.hipstershop.CurrencyService/Convert latency, indicating a potential bottleneck or issue with the currency conversion service.",['recommendationservice-2'],['container memory load'],[1647776532],8000,37201.17,False,['Predicted timestamp 2023-03-20 19:45:00 is outside incident window (1647775800 - 1647777600)'],"{
+  ""component"": ""currencyservice2-0"",
+  ""timestamp"": ""2023-03-20 19:45:00"",
+  ""reason"": ""grpc.hipstershop.CurrencyService/Convert latency spike"",
+  ""explanation"": ""currencyservice2-0 shows a significant increase in grpc.hipstershop.CurrencyService/Convert latency, indicating a potential bottleneck or issue with the currency conversion service.""
+}","Cloudbed: cloudbed-2
+Time Window: 1647774000 to 1647777600
+
+--- Service Metrics ---
+  [1647774000] adservice-grpc: rr=100.0, sr=71.56549520766772, mrt=2.346485623003232ms, count=313
+  [1647775740] ads",Exp1_raw_telemetry_balanced,cloudbed-2
+cloudbed-2_2022-03-20_2030,task_6,currencyservice2-0,2023-03-20 21:00:00,grpc.hipstershop.CurrencyService/GetSupportedCurrencies latency spike,"currencyservice2-0 shows an unusually high latency in grpc.hipstershop.CurrencyService/GetSupportedCurrencies, indicating a potential issue with the currency conversion service.",['productcatalogservice'],['container network packet retransmission'],[1647781132],8000,40070.36,False,['Predicted timestamp 2023-03-20 21:00:00 is outside incident window (1647779400 - 1647781200)'],"{
+  ""component"": ""currencyservice2-0"",
+  ""timestamp"": ""2023-03-20 21:00:00"",
+  ""reason"": ""grpc.hipstershop.CurrencyService/GetSupportedCurrencies latency spike"",
+  ""explanation"": ""currencyservice2-0 shows an unusually high latency in grpc.hipstershop.CurrencyService/GetSupportedCurrencies, indicating a potential issue with the currency conversion service.""
+}","Cloudbed: cloudbed-2
+Time Window: 1647777600 to 1647781200
+
+--- Service Metrics ---
+  [1647777600] adservice-grpc: rr=100.0, sr=72.36363636363636, mrt=2.336545454545624ms, count=275
+  [1647779340] ads",Exp1_raw_telemetry_balanced,cloudbed-2
+cloudbed-2_2022-03-20_2100,task_3,currencyservice2-0,2022-03-20 21:15:00,grpc.hipstershop.CurrencyService/GetSupportedCurrencies failed,"currencyservice2-0 shows an extremely high latency (16570us) for grpc.hipstershop.CurrencyService/GetSupportedCurrencies, indicating a potential issue with the currency service.",['node-6'],['node disk write I/O consumption'],[1647782273],8000,42201.61,True,[],"{
+  ""component"": ""currencyservice2-0"",
+  ""timestamp"": ""2022-03-20 21:15:00"",
+  ""reason"": ""grpc.hipstershop.CurrencyService/GetSupportedCurrencies failed"",
+  ""explanation"": ""currencyservice2-0 shows an extremely high latency (16570us) for grpc.hipstershop.CurrencyService/GetSupportedCurrencies, indicating a potential issue with the currency service.""
+}","Cloudbed: cloudbed-2
+Time Window: 1647779400 to 1647783000
+
+--- Service Metrics ---
+  [1647779400] adservice-grpc: rr=100.0, sr=71.86311787072243, mrt=2.354182509506013ms, count=263
+  [1647781140] ads",Exp1_raw_telemetry_balanced,cloudbed-2
+cloudbed-2_2022-03-20_2130,task_7,currencyservice-2,2023-03-20 21:45:00,grpc.hipstershop.CurrencyService/Convert failed with status=0,"currencyservice-2 shows elevated grpc call latency and failure rate, indicating a potential issue with the CurrencyService/Convert method.",['node-6'],['node disk write I/O consumption'],[1647784693],8000,42400.89,False,['Predicted timestamp 2023-03-20 21:45:00 is outside incident window (1647783000 - 1647784800)'],"{
+  ""component"": ""currencyservice-2"",
+  ""timestamp"": ""2023-03-20 21:45:00"",
+  ""reason"": ""grpc.hipstershop.CurrencyService/Convert failed with status=0"",
+  ""explanation"": ""currencyservice-2 shows elevated grpc call latency and failure rate, indicating a potential issue with the CurrencyService/Convert method.""
+}","Cloudbed: cloudbed-2
+Time Window: 1647781200 to 1647784800
+
+--- Service Metrics ---
+  [1647781200] adservice-grpc: rr=100.0, sr=71.875, mrt=2.3950520833335154ms, count=192
+  [1647782940] adservice-grp",Exp1_raw_telemetry_balanced,cloudbed-2
+cloudbed-2_2022-03-20_2200,task_1,currencyservice-2,2023-03-20 22:15:06,grpc.hipstershop.CurrencyService/Convert failure,"currencyservice-2 shows elevated grpc call latency (+0.05 SHAP) and conversion errors (+0.02 SHAP). As a service at depth 1, it is the most likely root cause of the system failure.",['recommendationservice'],['container write I/O load'],[1647785991],8000,45656.08,False,['Predicted timestamp 2023-03-20 22:15:06 is outside incident window (1647784800 - 1647786600)'],"{
+  ""component"": ""currencyservice-2"",
+  ""timestamp"": ""2023-03-20 22:15:06"",
+  ""reason"": ""grpc.hipstershop.CurrencyService/Convert failure"",
+  ""explanation"": ""currencyservice-2 shows elevated grpc call latency (+0.05 SHAP) and conversion errors (+0.02 SHAP). As a service at depth 1, it is the most likely root cause of the system failure.""
+}","Cloudbed: cloudbed-2
+Time Window: 1647783000 to 1647786600
+
+--- Service Metrics ---
+  [1647783000] adservice-grpc: rr=100.0, sr=72.07792207792207, mrt=2.355844155845403ms, count=154
+  [1647784740] ads",Exp1_raw_telemetry_balanced,cloudbed-2
+cloudbed-2_2022-03-20_2230,task_2,currencyservice-2,2022-03-20 22:45:00,grpc.hipstershop.CurrencyService/Convert failure,"currencyservice-2 shows elevated grpc.hipstershop.CurrencyService/Convert latency (+0.04 SHAP) and failure rate (+0.03 SHAP). As a leaf service at depth 3, it is the most likely root cause of the failure.",['shippingservice'],['container network packet retransmission'],[1647787471],8000,45544.68,True,[],"{
+  ""component"": ""currencyservice-2"",
+  ""timestamp"": ""2022-03-20 22:45:00"",
+  ""reason"": ""grpc.hipstershop.CurrencyService/Convert failure"",
+  ""explanation"": ""currencyservice-2 shows elevated grpc.hipstershop.CurrencyService/Convert latency (+0.04 SHAP) and failure rate (+0.03 SHAP). As a leaf service at depth 3, it is the most likely root cause of the failure.""
+}","Cloudbed: cloudbed-2
+Time Window: 1647784800 to 1647788400
+
+--- Service Metrics ---
+  [1647784800] adservice-grpc: rr=100.0, sr=73.23943661971832, mrt=2.261267605632819ms, count=71
+  [1647786540] adse",Exp1_raw_telemetry_balanced,cloudbed-2
+cloudbed-2_2022-03-20_2300,task_7,currencyservice-0,2022-03-20 23:14:06,grpc.hipstershop.CurrencyService/Convert failed,"currencyservice-0 shows elevated grpc call failures to CurrencyService/Convert (+0.04 SHAP) and container memory failures (+0.03 SHAP). As a leaf service at depth 3, it is the most likely root cause.",['node-6'],['node disk write I/O consumption'],[1647789748],8000,44945.1,True,[],"{
+  ""component"": ""currencyservice-0"",
+  ""timestamp"": ""2022-03-20 23:14:06"",
+  ""reason"": ""grpc.hipstershop.CurrencyService/Convert failed"",
+  ""explanation"": ""currencyservice-0 shows elevated grpc call failures to CurrencyService/Convert (+0.04 SHAP) and container memory failures (+0.03 SHAP). As a leaf service at depth 3, it is the most likely root cause.""
+}","Cloudbed: cloudbed-2
+Time Window: 1647786600 to 1647790200
+
+--- Service Metrics ---
+  [1647786600] adservice-grpc: rr=100.0, sr=72.61904761904762, mrt=2.2642857142868924ms, count=84
+  [1647788340] ads",Exp1_raw_telemetry_balanced,cloudbed-2
+cloudbed-2_2022-03-21_0000,task_3,currencyservice-2,2023-03-21 00:20:02,grpc.hipstershop.CurrencyService/Convert failed,"currencyservice-2 shows elevated grpc call latency (+0.05 SHAP) and conversion errors (+0.04 SHAP). As a service at depth 1, it is the most likely root cause.","['node-2', 'shippingservice-0']","['node disk read I/O consumption', 'container network packet retransmission']","[1647792456, 1647793099]",8000,47558.19,False,['Predicted timestamp 2023-03-21 00:20:02 is outside incident window (1647792000 - 1647793800)'],"{
+  ""component"": ""currencyservice-2"",
+  ""timestamp"": ""2023-03-21 00:20:02"",
+  ""reason"": ""grpc.hipstershop.CurrencyService/Convert failed"",
+  ""explanation"": ""currencyservice-2 shows elevated grpc call latency (+0.05 SHAP) and conversion errors (+0.04 SHAP). As a service at depth 1, it is the most likely root cause.""
+}","Cloudbed: cloudbed-2
+Time Window: 1647790200 to 1647793800
+
+--- Service Metrics ---
+  [1647790200] adservice-grpc: rr=100.0, sr=70.88607594936708, mrt=2.620886075949588ms, count=79
+  [1647791040] adse",Exp1_raw_telemetry_balanced,cloudbed-2
+cloudbed-2_2022-03-21_0030,task_1,currencyservice2-0,2023-03-21 00:59:16,grpc.hipstershop.CurrencyService/GetSupportedCurrencies failure,currencyservice2-0 shows a significant increase in grpc.hipstershop.CurrencyService/GetSupportedCurrencies latency (+7499us SHAP) and is the most likely root cause of the system failure.,['frontend-2'],['container read I/O load'],[1647794809],8000,46588.24,False,['Predicted timestamp 2023-03-21 00:59:16 is outside incident window (1647793800 - 1647795600)'],"{
+  ""component"": ""currencyservice2-0"",
+  ""timestamp"": ""2023-03-21 00:59:16"",
+  ""reason"": ""grpc.hipstershop.CurrencyService/GetSupportedCurrencies failure"",
+  ""explanation"": ""currencyservice2-0 shows a significant increase in grpc.hipstershop.CurrencyService/GetSupportedCurrencies latency (+7499us SHAP) and is the most likely root cause of the system failure.""
+}","Cloudbed: cloudbed-2
+Time Window: 1647792000 to 1647795600
+
+--- Service Metrics ---
+  [1647792000] adservice-grpc: rr=100.0, sr=76.57657657657657, mrt=2.7792792792811145ms, count=111
+  [1647793740] ad",Exp1_raw_telemetry_balanced,cloudbed-2
+cloudbed-2_2022-03-21_0130,task_2,emailservice-0,2022-03-21 01:45:00,high latency,"emailservice-0 shows high latency in sending order confirmations, which is likely the root cause of the failure.","['paymentservice-0', 'adservice-0']","['container network packet retransmission', 'container process termination']","[1647798485, 1647797643]",8000,46136.94,True,[],"{
+  ""component"": ""emailservice-0"",
+  ""timestamp"": ""2022-03-21 01:45:00"",
+  ""reason"": ""high latency"",
+  ""explanation"": ""emailservice-0 shows high latency in sending order confirmations, which is likely the root cause of the failure.""
+}","Cloudbed: cloudbed-2
+Time Window: 1647795600 to 1647799200
+
+--- Service Metrics ---
+  [1647795600] adservice-grpc: rr=100.0, sr=78.18181818181819, mrt=2.578181818183194ms, count=55
+  [1647797340] adse",Exp1_raw_telemetry_balanced,cloudbed-2
+cloudbed-2_2022-03-21_0200,task_5,currencyservice-2,2023-03-21 02:14:00,grpc.hipstershop.CurrencyService/Convert failed,"currencyservice-2 shows elevated grpc call latency and failure rate, indicating a potential issue with the CurrencyService/Convert method.",['node-2'],['node disk space consumption'],[1647799707],8000,47558.87,False,['Predicted timestamp 2023-03-21 02:14:00 is outside incident window (1647799200 - 1647801000)'],"{
+  ""component"": ""currencyservice-2"",
+  ""timestamp"": ""2023-03-21 02:14:00"",
+  ""reason"": ""grpc.hipstershop.CurrencyService/Convert failed"",
+  ""explanation"": ""currencyservice-2 shows elevated grpc call latency and failure rate, indicating a potential issue with the CurrencyService/Convert method.""
+}","Cloudbed: cloudbed-2
+Time Window: 1647797400 to 1647801000
+
+--- Service Metrics ---
+  [1647797400] adservice-grpc: rr=100.0, sr=77.14285714285715, mrt=2.492857142857974ms, count=70
+  [1647799140] adse",Exp1_raw_telemetry_balanced,cloudbed-2
+cloudbed-2_2022-03-21_0230,task_6,currencyservice-2,2022-03-21 02:45:00,grpc.hipstershop.CurrencyService/Convert failed,"currencyservice-2 shows elevated grpc call failures to CurrencyService/Convert (+0.05 SHAP) and increased container memory usage (+0.04 SHAP). As a leaf service at depth 3, it is the most likely root cause.",['cartservice'],['container network packet corruption'],[1647801135],7991,48100.09,True,[],"{
+  ""component"": ""currencyservice-2"",
+  ""timestamp"": ""2022-03-21 02:45:00"",
+  ""reason"": ""grpc.hipstershop.CurrencyService/Convert failed"",
+  ""explanation"": ""currencyservice-2 shows elevated grpc call failures to CurrencyService/Convert (+0.05 SHAP) and increased container memory usage (+0.04 SHAP). As a leaf service at depth 3, it is the most likely root cause.""
+}","Cloudbed: cloudbed-2
+Time Window: 1647799200 to 1647802800
+
+--- Service Metrics ---
+  [1647799200] adservice-grpc: rr=100.0, sr=74.64788732394366, mrt=2.3612676056337207ms, count=71
+  [1647800940] ads",Exp1_raw_telemetry_balanced,cloudbed-2
+cloudbed-2_2022-03-21_0300,task_3,currencyservice-0,2022-03-21 03:15:00,grpc.hipstershop.CurrencyService/Convert failure,"currencyservice-0 shows elevated grpc.hipstershop.CurrencyService/Convert latency and failure rate, indicating a potential issue with the currency conversion service.",['node-5'],['node disk space consumption'],[1647804189],8000,46442.76,True,[],"{
+  ""component"": ""currencyservice-0"",
+  ""timestamp"": ""2022-03-21 03:15:00"",
+  ""reason"": ""grpc.hipstershop.CurrencyService/Convert failure"",
+  ""explanation"": ""currencyservice-0 shows elevated grpc.hipstershop.CurrencyService/Convert latency and failure rate, indicating a potential issue with the currency conversion service.""
+}","Cloudbed: cloudbed-2
+Time Window: 1647801000 to 1647804600
+
+--- Service Metrics ---
+  [1647801000] adservice-grpc: rr=100.0, sr=73.75, mrt=2.488749999998254ms, count=80
+  [1647802740] adservice-grpc: ",Exp1_raw_telemetry_balanced,cloudbed-2
+cloudbed-2_2022-03-21_0330,task_7,currencyservice2-0,2022-03-21 03:45:00,grpc.hipstershop.CurrencyService/GetSupportedCurrencies failed with status 0,"currencyservice2-0 shows an anomaly in grpc.hipstershop.CurrencyService/GetSupportedCurrencies, which is a critical service for currency conversion. The failure occurred at 03:45:00 and is likely the root cause of the system failure.",['recommendationservice-1'],['container process termination'],[1647806025],8000,47065.37,True,[],"{
+  ""component"": ""currencyservice2-0"",
+  ""timestamp"": ""2022-03-21 03:45:00"",
+  ""reason"": ""grpc.hipstershop.CurrencyService/GetSupportedCurrencies failed with status 0"",
+  ""explanation"": ""currencyservice2-0 shows an anomaly in grpc.hipstershop.CurrencyService/GetSupportedCurrencies, which is a critical service for currency conversion. The failure occurred at 03:45:00 and is likely the root cause of the system failure.""
+}","Cloudbed: cloudbed-2
+Time Window: 1647802800 to 1647806400
+
+--- Service Metrics ---
+  [1647802800] adservice-grpc: rr=100.0, sr=75.60975609756098, mrt=2.5768292682946705ms, count=82
+  [1647804540] ads",Exp1_raw_telemetry_balanced,cloudbed-2
+cloudbed-2_2022-03-21_0400,task_2,currencyservice-0,2022-03-21 04:15:00,grpc.hipstershop.CurrencyService/Convert failure,"currencyservice-0 shows elevated grpc.hipstershop.CurrencyService/Convert latency (+0.02 SHAP) and error rate (+0.01 SHAP). As a critical service at depth 2, it is the most likely root cause of the system failure.",['emailservice'],['container read I/O load'],[1647807214],8000,45242.78,True,[],"{
+  ""component"": ""currencyservice-0"",
+  ""timestamp"": ""2022-03-21 04:15:00"",
+  ""reason"": ""grpc.hipstershop.CurrencyService/Convert failure"",
+  ""explanation"": ""currencyservice-0 shows elevated grpc.hipstershop.CurrencyService/Convert latency (+0.02 SHAP) and error rate (+0.01 SHAP). As a critical service at depth 2, it is the most likely root cause of the system failure.""
+}","Cloudbed: cloudbed-2
+Time Window: 1647804600 to 1647808200
+
+--- Service Metrics ---
+  [1647804600] adservice-grpc: rr=100.0, sr=80.51948051948052, mrt=2.478571428573394ms, count=77
+  [1647806340] adse",Exp1_raw_telemetry_balanced,cloudbed-2
+cloudbed-2_2022-03-21_0430,task_6,currencyservice-2,2022-03-21 04:45:00,grpc.hipstershop.CurrencyService/Convert failed with status 0,"currencyservice-2 shows elevated grpc.hipstershop.CurrencyService/Convert latency (+0.90 SHAP) and failure rate (+0.80 SHAP). As a leaf service at depth 3, it is the most likely root cause.",['cartservice'],['container packet loss'],[1647808427],8000,46135.14,True,[],"{
+  ""component"": ""currencyservice-2"",
+  ""timestamp"": ""2022-03-21 04:45:00"",
+  ""reason"": ""grpc.hipstershop.CurrencyService/Convert failed with status 0"",
+  ""explanation"": ""currencyservice-2 shows elevated grpc.hipstershop.CurrencyService/Convert latency (+0.90 SHAP) and failure rate (+0.80 SHAP). As a leaf service at depth 3, it is the most likely root cause.""
+}","Cloudbed: cloudbed-2
+Time Window: 1647806400 to 1647810000
+
+--- Service Metrics ---
+  [1647806400] adservice-grpc: rr=100.0, sr=78.75, mrt=2.475ms, count=80
+  [1647808140] adservice-grpc: rr=100.0, sr",Exp1_raw_telemetry_balanced,cloudbed-2
+cloudbed-2_2022-03-21_0500,task_4,currencyservice-2,2022-03-21 05:14:45,grpc.hipstershop.CurrencyService/GetSupportedCurrencies failed,"currencyservice-2 shows elevated grpc call latency (+0.02 SHAP) and failure rate (+0.01 SHAP). As a service at depth 1, it is the most likely root cause.",['productcatalogservice-0'],['container write I/O load'],[1647811370],8000,45898.68,True,[],"{
+  ""component"": ""currencyservice-2"",
+  ""timestamp"": ""2022-03-21 05:14:45"",
+  ""reason"": ""grpc.hipstershop.CurrencyService/GetSupportedCurrencies failed"",
+  ""explanation"": ""currencyservice-2 shows elevated grpc call latency (+0.02 SHAP) and failure rate (+0.01 SHAP). As a service at depth 1, it is the most likely root cause.""
+}","Cloudbed: cloudbed-2
+Time Window: 1647808200 to 1647811800
+
+--- Service Metrics ---
+  [1647808200] adservice-grpc: rr=100.0, sr=72.46376811594203, mrt=2.5304347826096234ms, count=69
+  [1647809940] ads",Exp1_raw_telemetry_balanced,cloudbed-2
+cloudbed-2_2022-03-21_0600,task_4,emailservice-2,2023-03-21 06:25:00,high latency,"emailservice-2 shows high latency in sending order confirmations, which is likely the root cause of the failure.",['node-4'],['node memory consumption'],[1647814829],7965,46073.94,False,['Predicted timestamp 2023-03-21 06:25:00 is outside incident window (1647813600 - 1647815400)'],"{
+  ""component"": ""emailservice-2"",
+  ""timestamp"": ""2023-03-21 06:25:00"",
+  ""reason"": ""high latency"",
+  ""explanation"": ""emailservice-2 shows high latency in sending order confirmations, which is likely the root cause of the failure.""
+}","Cloudbed: cloudbed-2
+Time Window: 1647811800 to 1647815400
+
+--- Service Metrics ---
+  [1647811800] adservice-grpc: rr=100.0, sr=80.82191780821918, mrt=2.6136986301360294ms, count=73
+  [1647813540] ads",Exp1_raw_telemetry_balanced,cloudbed-2
+cloudbed-2_2022-03-21_0630,task_6,currencyservice2-0,2022-03-21 06:45:00,grpc.hipstershop.CurrencyService/GetSupportedCurrencies failed with status 0,"currencyservice2-0 shows an anomaly in grpc.hipstershop.CurrencyService/GetSupportedCurrencies, which is a critical service for the system. The failure of this service could have caused the overall system to fail.",['recommendationservice-1'],['container network packet corruption'],[1647816272],8000,47193.69,True,[],"{
+  ""component"": ""currencyservice2-0"",
+  ""timestamp"": ""2022-03-21 06:45:00"",
+  ""reason"": ""grpc.hipstershop.CurrencyService/GetSupportedCurrencies failed with status 0"",
+  ""explanation"": ""currencyservice2-0 shows an anomaly in grpc.hipstershop.CurrencyService/GetSupportedCurrencies, which is a critical service for the system. The failure of this service could have caused the overall system to fail.""
+}","Cloudbed: cloudbed-2
+Time Window: 1647813600 to 1647817200
+
+--- Service Metrics ---
+  [1647813600] adservice-grpc: rr=100.0, sr=76.31578947368422, mrt=2.3789473684235802ms, count=76
+  [1647815340] ads",Exp1_raw_telemetry_balanced,cloudbed-2
+cloudbed-2_2022-03-21_0700,task_4,currencyservice2-0,2022-03-21 07:14:06,grpc.hipstershop.CurrencyService/Convert latency,"currencyservice2-0 shows elevated grpc.hipstershop.CurrencyService/Convert latency (+4260us SHAP). As a leaf service at depth 3, it is the most likely root cause. The anomaly is consistent with a high-latency conversion operation.",['frontend'],['container network latency'],[1647818792],8000,47175.5,True,[],"{
+  ""component"": ""currencyservice2-0"",
+  ""timestamp"": ""2022-03-21 07:14:06"",
+  ""reason"": ""grpc.hipstershop.CurrencyService/Convert latency"",
+  ""explanation"": ""currencyservice2-0 shows elevated grpc.hipstershop.CurrencyService/Convert latency (+4260us SHAP). As a leaf service at depth 3, it is the most likely root cause. The anomaly is consistent with a high-latency conversion operation.""
+}","Cloudbed: cloudbed-2
+Time Window: 1647815400 to 1647819000
+
+--- Service Metrics ---
+  [1647815400] adservice-grpc: rr=100.0, sr=80.55555555555556, mrt=2.4673611111061797ms, count=72
+  [1647817140] ads",Exp1_raw_telemetry_balanced,cloudbed-2
+cloudbed-2_2022-03-21_0730,task_4,currencyservice-2,2023-03-21 07:45:00,grpc.hipstershop.CurrencyService/Convert failed,"currencyservice-2 shows elevated grpc call failures to CurrencyService (+0.05 SHAP) and increased container memory usage (+0.02 SHAP). As a service at depth 1, it is the most likely root cause of the failure.",['node-4'],['node CPU load'],[1647820076],8000,47062.32,False,['Predicted timestamp 2023-03-21 07:45:00 is outside incident window (1647819000 - 1647820800)'],"{
+  ""component"": ""currencyservice-2"",
+  ""timestamp"": ""2023-03-21 07:45:00"",
+  ""reason"": ""grpc.hipstershop.CurrencyService/Convert failed"",
+  ""explanation"": ""currencyservice-2 shows elevated grpc call failures to CurrencyService (+0.05 SHAP) and increased container memory usage (+0.02 SHAP). As a service at depth 1, it is the most likely root cause of the failure.""
+}","Cloudbed: cloudbed-2
+Time Window: 1647817200 to 1647820800
+
+--- Service Metrics ---
+  [1647817200] adservice-grpc: rr=100.0, sr=89.70588235294117, mrt=2.5801470588237008ms, count=68
+  [1647818940] ads",Exp1_raw_telemetry_balanced,cloudbed-2

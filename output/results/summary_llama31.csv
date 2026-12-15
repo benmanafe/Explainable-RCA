@@ -1,0 +1,14 @@
+Experiment,Accuracy,SBERT,RCC,Mean_Lat_ms,Median_Lat_ms,Mean_Tokens,Valid_Rate,N
+exp1_raw_telemetry_llm,0.0141,0.4458,0.0257,5989.48,6153.74,6696.6,0.8514,74
+exp2_evidence_graph_llm,0.0135,0.4619,0.0257,6149.42,6214.15,6971.0,0.8919,74
+exp3_ranked_evidence_llm,0.0811,0.5035,0.0649,5920.17,5849.36,2806.3,0.973,74
+
+exp1_raw_telemetry_llm,0.0423,0.5207,0.0581,3344.25,3469.33,472.0,0.9595,74
+exp2_evidence_graph_llm,0.0405,0.542,0.0608,3554.88,3472.07,491.9,1.0,74
+exp3_ranked_evidence_llm_no_shap,0.1216,0.5397,0.0973,4883.86,5071.59,3952.3,0.9595,74
+exp4_graph_no_rank_4k,0.0405,0.542,0.0608,3574.92,3496.57,491.9,1.0,74
+exp3_ranked_evidence_llm_shap,0.1622,0.5694,0.1122,5067.22,5060.4,3978.5,0.973,74
+exp5_ranked_no_shap,0.0946,0.5392,0.0838,14234.61,10344.36,3952.3,0.9595,74
+
+
+exp3_ranked_evidence_llm_gemma_31b,0.303,0.4543,0.1473,66527.42,63508.1,3978.5,0.8784,74

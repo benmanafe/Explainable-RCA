@@ -1,0 +1,34 @@
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ipynb_checkpoints/
+*.egg-info/
+
+# Environments / secrets
+.env
+.venv/
+venv/
+
+# Editor / agent tooling
+.vscode/
+AGENTS.md
+.claude/
+
+# Superseded / frozen copies (~67 MB)
+_archive/
+snapshots/
+
+# Large or regenerable outputs (rebuild with the commands in RUN_GUIDE.md)
+output/datasets/
+output/models/
+output/figures/
+output/cross_infra/step2/
+*.jsonl
+*.joblib
+*.pkl
+
+# Thesis drafts (personal / university-owned; remove these lines to publish)
+ENG_Draft_Thesis_*.md
+ENG_Draft_Thesis_*.pdf
+paper/

@@ -1,0 +1,785 @@
+incident_id,task_type,predicted_component,predicted_timestamp,predicted_reason,explanation,ground_truth_components,ground_truth_reasons,ground_truth_timestamps,tokens_used,latency_ms,valid,validation_errors,raw_response,context_snippet
+cloudbed-1_2022-03-20_0900,task_6,cartservice2-0,2022-03-20 09:15:00,container CPU load,"cartservice2-0 shows high edge error rates (>1%) with frontend2-0, indicating a propagation path. As a leaf service at depth 2, it is the most likely root cause. The anomaly is consistent with a container CPU bottleneck.",['shippingservice-1'],['container read I/O load'],[1647738546],496,3971.82,True,[],"{
+  ""component"": ""cartservice2-0"",
+  ""timestamp"": ""2022-03-20 09:15:00"",
+  ""reason"": ""container CPU load"",
+  ""explanation"": ""cartservice2-0 shows high edge error rates (>1%) with frontend2-0, indicating a propagation path. As a leaf service at depth 2, it is the most likely root cause. The anomaly is consistent with a container CPU bottleneck.""
+}","Cloudbed: cloudbed-1
+Time Window: 1647736200 to 1647739800
+
+--- Service Metrics ---
+  adservice-grpc: rr=100.0, sr=100.0, mrt=2.5488235294216257ms, count=85
+  adservice-grpc: rr=100.0, sr=100.0, mrt=2"
+cloudbed-1_2022-03-20_0930,task_1,cartservice-2,2022-03-20 09:35:00,container CPU load,cartservice-2 shows elevated edge error rates (>1%) and is a leaf service at depth 3. The anomaly is consistent with a container CPU bottleneck.,['emailservice-0'],['container read I/O load'],[1647741299],491,3123.32,True,[],"{
+  ""component"": ""cartservice-2"",
+  ""timestamp"": ""2022-03-20 09:35:00"",
+  ""reason"": ""container CPU load"",
+  ""explanation"": ""cartservice-2 shows elevated edge error rates (>1%) and is a leaf service at depth 3. The anomaly is consistent with a container CPU bottleneck.""
+}","Cloudbed: cloudbed-1
+Time Window: 1647738000 to 1647741600
+
+--- Service Metrics ---
+  adservice-grpc: rr=100.0, sr=100.0, mrt=2.474999999992724ms, count=80
+  adservice-grpc: rr=100.0, sr=100.0, mrt=2."
+cloudbed-1_2022-03-20_1000,task_1,cartservice2-0,2022-03-20 10:29:59,container CPU load,cartservice2-0 shows elevated edge error rates (>1%) and is a leaf service at depth 3. The SHAP value for container CPU load (+0.05) indicates that it is the most likely root cause of the failure.,['node-1'],['node memory consumption'],[1647743133],487,3573.31,True,[],"{
+  ""component"": ""cartservice2-0"",
+  ""timestamp"": ""2022-03-20 10:29:59"",
+  ""reason"": ""container CPU load"",
+  ""explanation"": ""cartservice2-0 shows elevated edge error rates (>1%) and is a leaf service at depth 3. The SHAP value for container CPU load (+0.05) indicates that it is the most likely root cause of the failure.""
+}","Cloudbed: cloudbed-1
+Time Window: 1647739800 to 1647743400
+
+--- Service Metrics ---
+  adservice-grpc: rr=100.0, sr=100.0, mrt=2.515527950307667ms, count=161
+  adservice-grpc: rr=100.0, sr=100.0, mrt=2"
+cloudbed-1_2022-03-20_1030,task_6,cartservice-2,2022-03-20 10:30:00,container CPU load,"cartservice-2 shows a high edge error rate (100.0%) and is a leaf service at depth 1, making it the most likely root cause. The anomaly is consistent with a container CPU bottleneck.",['node-1'],['node memory consumption'],[1647744727],501,3296.34,True,[],"{
+  ""component"": ""cartservice-2"",
+  ""timestamp"": ""2022-03-20 10:30:00"",
+  ""reason"": ""container CPU load"",
+  ""explanation"": ""cartservice-2 shows a high edge error rate (100.0%) and is a leaf service at depth 1, making it the most likely root cause. The anomaly is consistent with a container CPU bottleneck.""
+}","Cloudbed: cloudbed-1
+Time Window: 1647741600 to 1647745200
+
+--- Service Metrics ---
+  adservice-grpc: rr=100.0, sr=100.0, mrt=2.515527950307667ms, count=161
+  adservice-grpc: rr=100.0, sr=100.0, mrt=2"
+cloudbed-1_2022-03-20_1100,task_3,cartservice-2,2022-03-20 11:05:00,container CPU load,"cartservice-2 shows elevated edge error rates (>1%) and is a leaf service at depth 3. The anomaly is consistent with a container CPU bottleneck, as indicated by the SHAP value of +0.02 for container_cpu_load.",['shippingservice-1'],['container memory load'],[1647746396],490,3536.38,True,[],"{
+  ""component"": ""cartservice-2"",
+  ""timestamp"": ""2022-03-20 11:05:00"",
+  ""reason"": ""container CPU load"",
+  ""explanation"": ""cartservice-2 shows elevated edge error rates (>1%) and is a leaf service at depth 3. The anomaly is consistent with a container CPU bottleneck, as indicated by the SHAP value of +0.02 for container_cpu_load.""
+}","Cloudbed: cloudbed-1
+Time Window: 1647743400 to 1647747000
+
+--- Service Metrics ---
+  adservice-grpc: rr=100.0, sr=100.0, mrt=2.50204678362968ms, count=171
+  adservice-grpc: rr=100.0, sr=100.0, mrt=2."
+cloudbed-1_2022-03-20_1130,task_2,cartservice-2,2022-03-20 11:30:00,container CPU load,"cartservice-2 shows high error rates (100.0%) on edges from frontend-0 and frontend-1, indicating a propagation path. As a leaf service at depth 3, it is the most likely root cause. The anomaly is consistent with a container CPU bottleneck.",['recommendationservice'],['container network packet corruption'],[1647747326],487,3664.41,True,[],"{
+  ""component"": ""cartservice-2"",
+  ""timestamp"": ""2022-03-20 11:30:00"",
+  ""reason"": ""container CPU load"",
+  ""explanation"": ""cartservice-2 shows high error rates (100.0%) on edges from frontend-0 and frontend-1, indicating a propagation path. As a leaf service at depth 3, it is the most likely root cause. The anomaly is consistent with a container CPU bottleneck.""
+}","Cloudbed: cloudbed-1
+Time Window: 1647745200 to 1647748800
+
+--- Service Metrics ---
+  adservice-grpc: rr=100.0, sr=100.0, mrt=2.439999999999002ms, count=210
+  adservice-grpc: rr=100.0, sr=100.0, mrt=2"
+cloudbed-1_2022-03-20_1200,task_6,cartservice-2,2022-03-20 12:10:00,container CPU load,"cartservice-2 shows high edge error rates (>1%) and is a leaf service at depth 3. The SHAP value for container CPU load is positive, indicating that increased CPU usage contributed to the root cause.","['node-1', 'recommendationservice']","['node disk read I/O consumption', 'container CPU load']","[1647749271, 1647749457]",487,3454.67,True,[],"{
+  ""component"": ""cartservice-2"",
+  ""timestamp"": ""2022-03-20 12:10:00"",
+  ""reason"": ""container CPU load"",
+  ""explanation"": ""cartservice-2 shows high edge error rates (>1%) and is a leaf service at depth 3. The SHAP value for container CPU load is positive, indicating that increased CPU usage contributed to the root cause.""
+}","Cloudbed: cloudbed-1
+Time Window: 1647747000 to 1647750600
+
+--- Service Metrics ---
+  adservice-grpc: rr=100.0, sr=100.0, mrt=2.545882352941907ms, count=255
+  adservice-grpc: rr=100.0, sr=100.0, mrt=2"
+cloudbed-1_2022-03-20_1300,task_5,cartservice-1,2022-03-20 13:05:00,container CPU load,cartservice-1 shows elevated edge error rates (>1%) and is a leaf service at depth 3. The anomaly is consistent with a container CPU bottleneck.,['node-2'],['node disk write I/O consumption'],[1647753199],501,3010.11,True,[],"{
+  ""component"": ""cartservice-1"",
+  ""timestamp"": ""2022-03-20 13:05:00"",
+  ""reason"": ""container CPU load"",
+  ""explanation"": ""cartservice-1 shows elevated edge error rates (>1%) and is a leaf service at depth 3. The anomaly is consistent with a container CPU bottleneck.""
+}","Cloudbed: cloudbed-1
+Time Window: 1647750600 to 1647754200
+
+--- Service Metrics ---
+  adservice-grpc: rr=100.0, sr=100.0, mrt=2.523922413793806ms, count=232
+  adservice-grpc: rr=100.0, sr=100.0, mrt=2"
+cloudbed-1_2022-03-20_1330,task_1,cartservice-0,2022-03-20 13:35:00,container CPU load,cartservice-0 shows elevated edge error rates (>1%) and is a leaf service at depth 3. The anomaly is consistent with a container CPU bottleneck.,"['node-4', 'node-6']","['node CPU load', 'node CPU load']","[1647754788, 1647755511]",486,3197.05,True,[],"{
+  ""component"": ""cartservice-0"",
+  ""timestamp"": ""2022-03-20 13:35:00"",
+  ""reason"": ""container CPU load"",
+  ""explanation"": ""cartservice-0 shows elevated edge error rates (>1%) and is a leaf service at depth 3. The anomaly is consistent with a container CPU bottleneck.""
+}","Cloudbed: cloudbed-1
+Time Window: 1647752400 to 1647756000
+
+--- Service Metrics ---
+  adservice-grpc: rr=100.0, sr=100.0, mrt=2.523922413793806ms, count=232
+  adservice-grpc: rr=100.0, sr=100.0, mrt=2"
+cloudbed-1_2022-03-20_1400,task_1,cartservice-2,2022-03-20 14:05:00,container CPU load,cartservice-2 shows elevated edge error rates (>1%) and is a leaf service at depth 3. The anomaly is consistent with a container CPU bottleneck.,"['shippingservice', 'recommendationservice2-0']","['container CPU load', 'container process termination']","[1647757395, 1647756886]",482,3189.35,True,[],"{
+  ""component"": ""cartservice-2"",
+  ""timestamp"": ""2022-03-20 14:05:00"",
+  ""reason"": ""container CPU load"",
+  ""explanation"": ""cartservice-2 shows elevated edge error rates (>1%) and is a leaf service at depth 3. The anomaly is consistent with a container CPU bottleneck.""
+}","Cloudbed: cloudbed-1
+Time Window: 1647754200 to 1647757800
+
+--- Service Metrics ---
+  adservice-grpc: rr=100.0, sr=100.0, mrt=2.654525862066356ms, count=232
+  adservice-grpc: rr=100.0, sr=100.0, mrt=2"
+cloudbed-1_2022-03-20_1600,task_2,cartservice-2,2022-03-20 16:00:00,container CPU load,"cartservice-2 shows high edge error rates (>1%) and is a leaf service at depth 3. The SHAP value for container_cpu_load is positive, indicating that increased CPU load contributes to the root cause likelihood.",['shippingservice-1'],['container network packet retransmission'],[1647763803],494,3392.59,True,[],"{
+  ""component"": ""cartservice-2"",
+  ""timestamp"": ""2022-03-20 16:00:00"",
+  ""reason"": ""container CPU load"",
+  ""explanation"": ""cartservice-2 shows high edge error rates (>1%) and is a leaf service at depth 3. The SHAP value for container_cpu_load is positive, indicating that increased CPU load contributes to the root cause likelihood.""
+}","Cloudbed: cloudbed-1
+Time Window: 1647761400 to 1647765000
+
+--- Service Metrics ---
+  adservice-grpc: rr=100.0, sr=100.0, mrt=2.445333333333126ms, count=225
+  adservice-grpc: rr=100.0, sr=100.0, mrt=2"
+cloudbed-1_2022-03-20_1630,task_5,cartservice-2,2022-03-20 16:30:00,container CPU load,"cartservice-2 shows elevated edge error rates (>1%) and is a leaf service at depth 3. The anomaly is consistent with a container CPU bottleneck, causing the high error rate in calls from frontend-0.",['currencyservice-0'],['container network packet corruption'],[1647765104],483,3358.32,True,[],"{
+  ""component"": ""cartservice-2"",
+  ""timestamp"": ""2022-03-20 16:30:00"",
+  ""reason"": ""container CPU load"",
+  ""explanation"": ""cartservice-2 shows elevated edge error rates (>1%) and is a leaf service at depth 3. The anomaly is consistent with a container CPU bottleneck, causing the high error rate in calls from frontend-0.""
+}","Cloudbed: cloudbed-1
+Time Window: 1647763200 to 1647766800
+
+--- Service Metrics ---
+  adservice-grpc: rr=100.0, sr=100.0, mrt=2.5218884120145693ms, count=233
+  adservice-grpc: rr=100.0, sr=100.0, mrt="
+cloudbed-1_2022-03-20_1700,task_3,cartservice-1,2022-03-20 17:10:00,container CPU load,cartservice-1 shows high edge error rates (>1%) and is a leaf service at depth 3. The SHAP value for container CPU load (+0.05) indicates that elevated CPU usage is likely the root cause of the failure.,"['node-4', 'paymentservice']","['node CPU spike', 'container process termination']","[1647767561, 1647768199]",490,3431.8,True,[],"{
+  ""component"": ""cartservice-1"",
+  ""timestamp"": ""2022-03-20 17:10:00"",
+  ""reason"": ""container CPU load"",
+  ""explanation"": ""cartservice-1 shows high edge error rates (>1%) and is a leaf service at depth 3. The SHAP value for container CPU load (+0.05) indicates that elevated CPU usage is likely the root cause of the failure.""
+}","Cloudbed: cloudbed-1
+Time Window: 1647765000 to 1647768600
+
+--- Service Metrics ---
+  adservice-grpc: rr=100.0, sr=100.0, mrt=2.6694444444461074ms, count=252
+  adservice-grpc: rr=100.0, sr=100.0, mrt="
+cloudbed-1_2022-03-20_1730,task_1,cartservice-1,2022-03-20 17:30:00,container CPU load,cartservice-1 shows elevated edge error rates (>1%) and is a leaf service at depth 3. The anomaly is consistent with a container CPU bottleneck.,['node-5'],['node disk write I/O consumption'],[1647769222],489,3301.46,True,[],"{
+  ""component"": ""cartservice-1"",
+  ""timestamp"": ""2022-03-20 17:30:00"",
+  ""reason"": ""container CPU load"",
+  ""explanation"": ""cartservice-1 shows elevated edge error rates (>1%) and is a leaf service at depth 3. The anomaly is consistent with a container CPU bottleneck.""
+}","Cloudbed: cloudbed-1
+Time Window: 1647766800 to 1647770400
+
+--- Service Metrics ---
+  adservice-grpc: rr=100.0, sr=100.0, mrt=2.6694444444461074ms, count=252
+  adservice-grpc: rr=100.0, sr=100.0, mrt="
+cloudbed-1_2022-03-20_1800,task_2,cartservice-1,2022-03-20 18:10:00,container CPU load,cartservice-1 shows elevated edge error rates (>1%) and is a leaf service at depth 3. The anomaly is consistent with a container CPU bottleneck.,"['paymentservice', 'emailservice']","['container memory load', 'container network packet corruption']","[1647770808, 1647771846]",485,3108.23,True,[],"{
+  ""component"": ""cartservice-1"",
+  ""timestamp"": ""2022-03-20 18:10:00"",
+  ""reason"": ""container CPU load"",
+  ""explanation"": ""cartservice-1 shows elevated edge error rates (>1%) and is a leaf service at depth 3. The anomaly is consistent with a container CPU bottleneck.""
+}","Cloudbed: cloudbed-1
+Time Window: 1647768600 to 1647772200
+
+--- Service Metrics ---
+  adservice-grpc: rr=100.0, sr=100.0, mrt=2.676628352488994ms, count=261
+  adservice-grpc: rr=100.0, sr=100.0, mrt=2"
+cloudbed-1_2022-03-20_1900,task_6,cartservice-0,2022-03-20 19:05:00,container memory consumption,"cartservice-0 shows elevated edge error rates (>1%) on calls to itself, indicating propagation paths. As a leaf service at depth 3, it is the most likely root cause. The anomaly is consistent with high container memory consumption.",['frontend-2'],['container network packet retransmission'],[1647774333],501,3547.45,True,[],"{
+  ""component"": ""cartservice-0"",
+  ""timestamp"": ""2022-03-20 19:05:00"",
+  ""reason"": ""container memory consumption"",
+  ""explanation"": ""cartservice-0 shows elevated edge error rates (>1%) on calls to itself, indicating propagation paths. As a leaf service at depth 3, it is the most likely root cause. The anomaly is consistent with high container memory consumption.""
+}","Cloudbed: cloudbed-1
+Time Window: 1647772200 to 1647775800
+
+--- Service Metrics ---
+  adservice-grpc: rr=100.0, sr=100.0, mrt=2.5349498327781ms, count=299
+  adservice-grpc: rr=100.0, sr=100.0, mrt=2.5"
+cloudbed-1_2022-03-20_1930,task_6,cartservice-2,2022-03-20 19:35:00,container CPU load,"cartservice-2 shows elevated edge error rates (>1%) and is a leaf service at depth 3. The anomaly is consistent with a container CPU bottleneck, as indicated by the SHAP value of +0.03 for container_fs_writes_MB.",['node-4'],['node disk read I/O consumption'],[1647776146],483,3625.52,True,[],"{
+  ""component"": ""cartservice-2"",
+  ""timestamp"": ""2022-03-20 19:35:00"",
+  ""reason"": ""container CPU load"",
+  ""explanation"": ""cartservice-2 shows elevated edge error rates (>1%) and is a leaf service at depth 3. The anomaly is consistent with a container CPU bottleneck, as indicated by the SHAP value of +0.03 for container_fs_writes_MB.""
+}","Cloudbed: cloudbed-1
+Time Window: 1647774000 to 1647777600
+
+--- Service Metrics ---
+  adservice-grpc: rr=100.0, sr=100.0, mrt=2.5349498327781ms, count=299
+  adservice-grpc: rr=100.0, sr=100.0, mrt=2.5"
+cloudbed-1_2022-03-20_2000,task_6,cartservice2-0,2022-03-20 20:00:00,container CPU load,"cartservice2-0 shows a high error rate (100.0%) and is a leaf service at depth 1, making it the most likely root cause. The anomaly is consistent with a container CPU bottleneck.",['shippingservice2-0'],['container CPU load'],[1647778982],500,3485.03,True,[],"{
+  ""component"": ""cartservice2-0"",
+  ""timestamp"": ""2022-03-20 20:00:00"",
+  ""reason"": ""container CPU load"",
+  ""explanation"": ""cartservice2-0 shows a high error rate (100.0%) and is a leaf service at depth 1, making it the most likely root cause. The anomaly is consistent with a container CPU bottleneck.""
+}","Cloudbed: cloudbed-1
+Time Window: 1647775800 to 1647779400
+
+--- Service Metrics ---
+  adservice-grpc: rr=100.0, sr=100.0, mrt=2.5583050847448154ms, count=295
+  adservice-grpc: rr=100.0, sr=100.0, mrt="
+cloudbed-1_2022-03-20_2100,task_5,cartservice2-0,2022-03-20 21:10:00,container CPU load,"cartservice2-0 shows elevated edge error rates (>1%) with frontend2-0, indicating a propagation path. As a leaf service at depth 2, it is the most likely root cause. The anomaly is consistent with a container CPU bottleneck.",['emailservice'],['container packet loss'],[1647782181],516,3545.57,True,[],"{
+  ""component"": ""cartservice2-0"",
+  ""timestamp"": ""2022-03-20 21:10:00"",
+  ""reason"": ""container CPU load"",
+  ""explanation"": ""cartservice2-0 shows elevated edge error rates (>1%) with frontend2-0, indicating a propagation path. As a leaf service at depth 2, it is the most likely root cause. The anomaly is consistent with a container CPU bottleneck.""
+}","Cloudbed: cloudbed-1
+Time Window: 1647779400 to 1647783000
+
+--- Service Metrics ---
+  adservice-grpc: rr=100.0, sr=100.0, mrt=2.6467289719665335ms, count=214
+  adservice-grpc: rr=100.0, sr=100.0, mrt="
+cloudbed-1_2022-03-20_2130,task_4,cartservice-0,2022-03-20 21:30:00,container CPU load,cartservice-0 shows elevated edge error rates (>1%) and is a leaf service at depth 3. The anomaly is consistent with a container CPU bottleneck.,"['cartservice-0', 'node-1']","['container memory load', 'node disk space consumption']","[1647783016, 1647784337]",498,3269.08,True,[],"{
+  ""component"": ""cartservice-0"",
+  ""timestamp"": ""2022-03-20 21:30:00"",
+  ""reason"": ""container CPU load"",
+  ""explanation"": ""cartservice-0 shows elevated edge error rates (>1%) and is a leaf service at depth 3. The anomaly is consistent with a container CPU bottleneck.""
+}","Cloudbed: cloudbed-1
+Time Window: 1647781200 to 1647784800
+
+--- Service Metrics ---
+  adservice-grpc: rr=100.0, sr=100.0, mrt=2.6467289719665335ms, count=214
+  adservice-grpc: rr=100.0, sr=100.0, mrt="
+cloudbed-1_2022-03-20_2230,task_3,cartservice-0,2022-03-20 22:30:00,container CPU load,"cartservice-0 shows a high edge error rate (100.0%) and is a leaf service at depth 1, indicating it is the most likely root cause. The anomaly is consistent with a container CPU bottleneck.",['node-3'],['node disk read I/O consumption'],[1647788164],496,3444.96,True,[],"{
+  ""component"": ""cartservice-0"",
+  ""timestamp"": ""2022-03-20 22:30:00"",
+  ""reason"": ""container CPU load"",
+  ""explanation"": ""cartservice-0 shows a high edge error rate (100.0%) and is a leaf service at depth 1, indicating it is the most likely root cause. The anomaly is consistent with a container CPU bottleneck.""
+}","Cloudbed: cloudbed-1
+Time Window: 1647784800 to 1647788400
+
+--- Service Metrics ---
+  adservice-grpc: rr=100.0, sr=100.0, mrt=2.532812500005093ms, count=64
+  adservice-grpc: rr=100.0, sr=100.0, mrt=2."
+cloudbed-1_2022-03-20_2300,task_7,cartservice-0,2022-03-20 23:05:00,container CPU load,"cartservice-0 shows elevated edge error rates (100.0%) and is a leaf service at depth 1, indicating it is the most likely root cause. The anomaly is consistent with a container CPU bottleneck.",['checkoutservice-2'],['container memory load'],[1647788966],492,3444.48,True,[],"{
+  ""component"": ""cartservice-0"",
+  ""timestamp"": ""2022-03-20 23:05:00"",
+  ""reason"": ""container CPU load"",
+  ""explanation"": ""cartservice-0 shows elevated edge error rates (100.0%) and is a leaf service at depth 1, indicating it is the most likely root cause. The anomaly is consistent with a container CPU bottleneck.""
+}","Cloudbed: cloudbed-1
+Time Window: 1647786600 to 1647790200
+
+--- Service Metrics ---
+  adservice-grpc: rr=100.0, sr=100.0, mrt=2.3974999999947615ms, count=80
+  adservice-grpc: rr=100.0, sr=100.0, mrt=2"
+cloudbed-1_2022-03-20_0830,task_2,cartservice-1,2022-03-20 08:30:00,container CPU load,"cartservice-1 shows high edge error rates (>1%) and is a leaf service at depth 3. The SHAP value for container CPU load is positive, indicating that increased CPU usage is likely the root cause of the failure.","['adservice', 'cartservice']","['container network latency', 'container network latency']","[1647737329, 1647736751]",478,3614.24,True,[],"{
+  ""component"": ""cartservice-1"",
+  ""timestamp"": ""2022-03-20 08:30:00"",
+  ""reason"": ""container CPU load"",
+  ""explanation"": ""cartservice-1 shows high edge error rates (>1%) and is a leaf service at depth 3. The SHAP value for container CPU load is positive, indicating that increased CPU usage is likely the root cause of the failure.""
+}","Cloudbed: cloudbed-1
+Time Window: 1647734400 to 1647738000
+
+--- Service Metrics ---
+  adservice-grpc: rr=100.0, sr=100.0, mrt=2.4106741573065102ms, count=89
+  adservice-grpc: rr=100.0, sr=100.0, mrt=2"
+cloudbed-1_2022-03-20_2200,task_6,cartservice-2,2022-03-20 22:00:00,container CPU load,"cartservice-2 shows a high error rate (100.0%) on the edge from frontend-1, indicating a potential bottleneck or failure in this service. As a leaf service at depth 1, it is likely the root cause of the incident.",['frontend-1'],['container network latency'],[1647784872],495,3671.99,True,[],"{
+  ""component"": ""cartservice-2"",
+  ""timestamp"": ""2022-03-20 22:00:00"",
+  ""reason"": ""container CPU load"",
+  ""explanation"": ""cartservice-2 shows a high error rate (100.0%) on the edge from frontend-1, indicating a potential bottleneck or failure in this service. As a leaf service at depth 1, it is likely the root cause of the incident.""
+}","Cloudbed: cloudbed-1
+Time Window: 1647783000 to 1647786600
+
+--- Service Metrics ---
+  adservice-grpc: rr=100.0, sr=100.0, mrt=2.532812500005093ms, count=64
+  adservice-grpc: rr=100.0, sr=100.0, mrt=2."
+cloudbed-1_2022-03-20_1500,task_2,cartservice-1,2022-03-20 15:00:01,container CPU load,"cartservice-1 shows elevated edge error rates (>1%) on calls from frontend-0. As a leaf service at depth 3, it is the most likely root cause. The anomaly is consistent with a container CPU bottleneck.",['shippingservice'],['container process termination'],[1647761243],501,3544.67,True,[],"{
+  ""component"": ""cartservice-1"",
+  ""timestamp"": ""2022-03-20 15:00:01"",
+  ""reason"": ""container CPU load"",
+  ""explanation"": ""cartservice-1 shows elevated edge error rates (>1%) on calls from frontend-0. As a leaf service at depth 3, it is the most likely root cause. The anomaly is consistent with a container CPU bottleneck.""
+}","Cloudbed: cloudbed-1
+Time Window: 1647757800 to 1647761400
+
+--- Service Metrics ---
+  adservice-grpc: rr=100.0, sr=100.0, mrt=2.498132780086079ms, count=241
+  adservice-grpc: rr=100.0, sr=100.0, mrt=2"
+cloudbed-1_2022-03-21_0030,task_7,cartservice-1,2022-03-21 00:35:00,container CPU load,"cartservice-1 shows elevated edge error rates (>1%) and is a leaf service at depth 3. The anomaly is consistent with a container CPU bottleneck, causing the high error rate in its calls to frontend-2.",['cartservice'],['container network packet retransmission'],[1647794245],493,3584.59,True,[],"{
+  ""component"": ""cartservice-1"",
+  ""timestamp"": ""2022-03-21 00:35:00"",
+  ""reason"": ""container CPU load"",
+  ""explanation"": ""cartservice-1 shows elevated edge error rates (>1%) and is a leaf service at depth 3. The anomaly is consistent with a container CPU bottleneck, causing the high error rate in its calls to frontend-2.""
+}","Cloudbed: cloudbed-1
+Time Window: 1647792000 to 1647795600
+
+--- Service Metrics ---
+  adservice-grpc: rr=100.0, sr=100.0, mrt=2.6788659793824032ms, count=97
+  adservice-grpc: rr=100.0, sr=100.0, mrt=2"
+cloudbed-1_2022-03-21_0100,task_1,cartservice-1,2022-03-21 01:10:00,container CPU load,"cartservice-1 shows a high edge error rate (100.0%) and is a leaf service at depth 2, indicating it is the most likely root cause. The anomaly is consistent with a container CPU bottleneck.","['cartservice-0', 'productcatalogservice-2']","['container network packet retransmission', 'container read I/O load']","[1647796005, 1647796830]",478,3465.81,True,[],"{
+  ""component"": ""cartservice-1"",
+  ""timestamp"": ""2022-03-21 01:10:00"",
+  ""reason"": ""container CPU load"",
+  ""explanation"": ""cartservice-1 shows a high edge error rate (100.0%) and is a leaf service at depth 2, indicating it is the most likely root cause. The anomaly is consistent with a container CPU bottleneck.""
+}","Cloudbed: cloudbed-1
+Time Window: 1647793800 to 1647797400
+
+--- Service Metrics ---
+  adservice-grpc: rr=100.0, sr=100.0, mrt=2.5731343283533437ms, count=67
+  adservice-grpc: rr=100.0, sr=100.0, mrt=2"
+cloudbed-1_2022-03-21_0130,task_5,cartservice-2,2022-03-21 01:30:00,high error rate,"cartservice-2 has a high error rate (100.0%) on calls from frontend-1, indicating a potential root cause. As a leaf service at depth 1, it is more likely to be the root cause than entry-point services.",['node-5'],['node disk read I/O consumption'],[1647798275],482,3612.69,True,[],"{
+  ""component"": ""cartservice-2"",
+  ""timestamp"": ""2022-03-21 01:30:00"",
+  ""reason"": ""high error rate"",
+  ""explanation"": ""cartservice-2 has a high error rate (100.0%) on calls from frontend-1, indicating a potential root cause. As a leaf service at depth 1, it is more likely to be the root cause than entry-point services.""
+}","Cloudbed: cloudbed-1
+Time Window: 1647795600 to 1647799200
+
+--- Service Metrics ---
+  adservice-grpc: rr=100.0, sr=100.0, mrt=2.5731343283533437ms, count=67
+  adservice-grpc: rr=100.0, sr=100.0, mrt=2"
+cloudbed-1_2022-03-21_0200,task_2,cartservice-0,2022-03-21 02:10:00,container CPU load,"cartservice-0 shows elevated edge error rates (>1%) and is a leaf service at depth 4. The anomaly is consistent with a container CPU bottleneck, as indicated by the high error rate on its edges.","['node-5', 'recommendationservice']","['node disk write I/O consumption', 'container process termination']","[1647800098, 1647800799]",497,3457.39,True,[],"{
+  ""component"": ""cartservice-0"",
+  ""timestamp"": ""2022-03-21 02:10:00"",
+  ""reason"": ""container CPU load"",
+  ""explanation"": ""cartservice-0 shows elevated edge error rates (>1%) and is a leaf service at depth 4. The anomaly is consistent with a container CPU bottleneck, as indicated by the high error rate on its edges.""
+}","Cloudbed: cloudbed-1
+Time Window: 1647797400 to 1647801000
+
+--- Service Metrics ---
+  adservice-grpc: rr=100.0, sr=100.0, mrt=2.6999999999994584ms, count=86
+  adservice-grpc: rr=100.0, sr=100.0, mrt=2"
+cloudbed-1_2022-03-21_0330,task_7,cartservice2-0,2022-03-21 03:30:00,container CPU load,"cartservice2-0 shows elevated edge error rates (>1%) on the path frontend2-0 → cartservice2-0. As a leaf service, it is more likely to be the root cause. The anomaly is consistent with a container CPU bottleneck.",['node-6'],['node disk write I/O consumption'],[1647805154],482,3718.44,True,[],"{
+  ""component"": ""cartservice2-0"",
+  ""timestamp"": ""2022-03-21 03:30:00"",
+  ""reason"": ""container CPU load"",
+  ""explanation"": ""cartservice2-0 shows elevated edge error rates (>1%) on the path frontend2-0 → cartservice2-0. As a leaf service, it is more likely to be the root cause. The anomaly is consistent with a container CPU bottleneck.""
+}","Cloudbed: cloudbed-1
+Time Window: 1647802800 to 1647806400
+
+--- Service Metrics ---
+  adservice-grpc: rr=100.0, sr=98.78048780487805, mrt=14.595731707318208ms, count=82
+  adservice-grpc: rr=100.0, sr="
+cloudbed-1_2022-03-21_0430,task_4,cartservice2-0,2022-03-21 04:30:00,container CPU load,"cartservice2-0 shows elevated edge error rates (100.0%) and is a leaf service at depth 1, making it the most likely root cause. The anomaly is consistent with a container CPU bottleneck.",['cartservice'],['container network packet retransmission'],[1647808364],499,3401.31,True,[],"{
+  ""component"": ""cartservice2-0"",
+  ""timestamp"": ""2022-03-21 04:30:00"",
+  ""reason"": ""container CPU load"",
+  ""explanation"": ""cartservice2-0 shows elevated edge error rates (100.0%) and is a leaf service at depth 1, making it the most likely root cause. The anomaly is consistent with a container CPU bottleneck.""
+}","Cloudbed: cloudbed-1
+Time Window: 1647806400 to 1647810000
+
+--- Service Metrics ---
+  adservice-grpc: rr=100.0, sr=100.0, mrt=2.8645348837165985ms, count=86
+  adservice-grpc: rr=100.0, sr=100.0, mrt=2"
+cloudbed-1_2022-03-21_0530,task_1,cartservice-0,2022-03-21 05:30:00,container CPU load,"cartservice-0 shows elevated edge error rates (>1%) on the checkoutservice-1 → cartservice-0 path. As a leaf service at depth 3, it is the most likely root cause. The anomaly is consistent with a container CPU bottleneck.",['shippingservice2-0'],['container network packet corruption'],[1647812163],498,3620.99,True,[],"{
+  ""component"": ""cartservice-0"",
+  ""timestamp"": ""2022-03-21 05:30:00"",
+  ""reason"": ""container CPU load"",
+  ""explanation"": ""cartservice-0 shows elevated edge error rates (>1%) on the checkoutservice-1 → cartservice-0 path. As a leaf service at depth 3, it is the most likely root cause. The anomaly is consistent with a container CPU bottleneck.""
+}","Cloudbed: cloudbed-1
+Time Window: 1647810000 to 1647813600
+
+--- Service Metrics ---
+  adservice-grpc: rr=100.0, sr=100.0, mrt=2.7034722222241623ms, count=72
+  adservice-grpc: rr=100.0, sr=100.0, mrt=2"
+cloudbed-1_2022-03-21_0700,task_4,cartservice-2,2022-03-21 07:14:05,container CPU load,cartservice-2 shows elevated edge error rates (>1%) and is a leaf service at depth 3. The anomaly is consistent with a container CPU bottleneck.,['adservice2-0'],['container read I/O load'],[1647818816],492,3130.94,True,[],"{
+  ""component"": ""cartservice-2"",
+  ""timestamp"": ""2022-03-21 07:14:05"",
+  ""reason"": ""container CPU load"",
+  ""explanation"": ""cartservice-2 shows elevated edge error rates (>1%) and is a leaf service at depth 3. The anomaly is consistent with a container CPU bottleneck.""
+}","Cloudbed: cloudbed-1
+Time Window: 1647815400 to 1647819000
+
+--- Service Metrics ---
+  adservice-grpc: rr=100.0, sr=100.0, mrt=2.680128205122832ms, count=78
+  adservice-grpc: rr=100.0, sr=100.0, mrt=2."
+cloudbed-1_2022-03-21_0730,task_1,cartservice-0,2022-03-21 07:30:00,container CPU load,"cartservice-0 shows elevated edge error rates (>1%) on calls from frontend-1. As a leaf service at depth 3, it is the most likely root cause. The anomaly is consistent with a container CPU bottleneck.","['node-6', 'productcatalogservice-0']","['node disk read I/O consumption', 'container CPU load']","[1647819971, 1647820502]",494,3469.47,True,[],"{
+  ""component"": ""cartservice-0"",
+  ""timestamp"": ""2022-03-21 07:30:00"",
+  ""reason"": ""container CPU load"",
+  ""explanation"": ""cartservice-0 shows elevated edge error rates (>1%) on calls from frontend-1. As a leaf service at depth 3, it is the most likely root cause. The anomaly is consistent with a container CPU bottleneck.""
+}","Cloudbed: cloudbed-1
+Time Window: 1647817200 to 1647820800
+
+--- Service Metrics ---
+  adservice-grpc: rr=100.0, sr=100.0, mrt=2.528260869551045ms, count=69
+  adservice-grpc: rr=100.0, sr=100.0, mrt=2."
+cloudbed-1_2022-03-21_0300,task_7,cartservice2-0,2022-03-21 03:10:00,container CPU load,"cartservice2-0 shows elevated edge error rates (100.0%) on calls from frontend2-0, indicating a propagation path. As a leaf service at depth 1, it is the most likely root cause. The anomaly is consistent with a container CPU bottleneck.",['checkoutservice'],['container network packet corruption'],[1647803448],495,3764.67,True,[],"{
+  ""component"": ""cartservice2-0"",
+  ""timestamp"": ""2022-03-21 03:10:00"",
+  ""reason"": ""container CPU load"",
+  ""explanation"": ""cartservice2-0 shows elevated edge error rates (100.0%) on calls from frontend2-0, indicating a propagation path. As a leaf service at depth 1, it is the most likely root cause. The anomaly is consistent with a container CPU bottleneck.""
+}","Cloudbed: cloudbed-1
+Time Window: 1647801000 to 1647804600
+
+--- Service Metrics ---
+  adservice-grpc: rr=100.0, sr=100.0, mrt=2.4999999999974962ms, count=93
+  adservice-grpc: rr=100.0, sr=100.0, mrt=2"
+cloudbed-2_2022-03-20_0830,task_3,cartservice-0,2022-03-20 08:30:00,container CPU load,cartservice-0 shows elevated edge error rates (>1%) and is a leaf service at depth 3. The anomaly is consistent with a container CPU bottleneck.,"['recommendationservice2-0', 'node-6']","['container write I/O load', 'node CPU load']","[1647736507, 1647737295]",490,3175.82,True,[],"{
+  ""component"": ""cartservice-0"",
+  ""timestamp"": ""2022-03-20 08:30:00"",
+  ""reason"": ""container CPU load"",
+  ""explanation"": ""cartservice-0 shows elevated edge error rates (>1%) and is a leaf service at depth 3. The anomaly is consistent with a container CPU bottleneck.""
+}","Cloudbed: cloudbed-2
+Time Window: 1647734400 to 1647738000
+
+--- Service Metrics ---
+  adservice-grpc: rr=100.0, sr=39.473684210526315, mrt=2.314473684210067ms, count=76
+  adservice-grpc: rr=100.0, sr="
+cloudbed-2_2022-03-20_0900,task_2,cartservice2-0,2022-03-20 09:00:00,container CPU load,"cartservice2-0 shows high edge error rates (>1%) and is a leaf service at depth 1. The SHAP value for container_cpu_load (+0.05) indicates elevated CPU usage, consistent with a root cause reason of container CPU load.",['cartservice2-0'],['container memory load'],[1647739015],502,3726.67,True,[],"{
+  ""component"": ""cartservice2-0"",
+  ""timestamp"": ""2022-03-20 09:00:00"",
+  ""reason"": ""container CPU load"",
+  ""explanation"": ""cartservice2-0 shows high edge error rates (>1%) and is a leaf service at depth 1. The SHAP value for container_cpu_load (+0.05) indicates elevated CPU usage, consistent with a root cause reason of container CPU load.""
+}","Cloudbed: cloudbed-2
+Time Window: 1647736200 to 1647739800
+
+--- Service Metrics ---
+  adservice-grpc: rr=100.0, sr=47.22222222222222, mrt=2.1874999999991918ms, count=72
+  adservice-grpc: rr=100.0, sr="
+cloudbed-2_2022-03-20_0930,task_6,frontend-2,2022-03-20 09:45:00,container CPU load,"The frontend-2 service shows high edge error rates (>1%) and is a leaf service at depth 3. The SHAP value for container_fs_writes_MB (+0.04) indicates elevated filesystem writes, consistent with a CPU bottleneck.",['productcatalogservice'],['container network packet corruption'],[1647740269],497,3600.68,True,[],"{
+  ""component"": ""frontend-2"",
+  ""timestamp"": ""2022-03-20 09:45:00"",
+  ""reason"": ""container CPU load"",
+  ""explanation"": ""The frontend-2 service shows high edge error rates (>1%) and is a leaf service at depth 3. The SHAP value for container_fs_writes_MB (+0.04) indicates elevated filesystem writes, consistent with a CPU bottleneck.""
+}","Cloudbed: cloudbed-2
+Time Window: 1647738000 to 1647741600
+
+--- Service Metrics ---
+  adservice-grpc: rr=100.0, sr=47.22222222222222, mrt=2.1874999999991918ms, count=72
+  adservice-grpc: rr=100.0, sr="
+cloudbed-2_2022-03-20_1030,task_3,,,,,"['currencyservice-0', 'node-4']","['container read I/O load', 'node disk read I/O consumption']","[1647743634, 1647744775]",0,0.0,False,"[""'NoneType' object is not subscriptable""]",,
+cloudbed-2_2022-03-20_1100,task_6,,,,,"['recommendationservice2-0', 'frontend-0']","['container CPU load', 'container CPU load']","[1647745687, 1647746749]",0,0.0,False,"[""'NoneType' object is not subscriptable""]",,
+cloudbed-2_2022-03-20_1130,task_1,cartservice-1,2022-03-20 11:30:00,container CPU load,cartservice-1 shows elevated edge error rates (>1%) and is a leaf service at depth 3. The anomaly is consistent with a container CPU bottleneck.,['adservice-1'],['container network packet retransmission'],[1647748348],484,3105.75,True,[],"{
+  ""component"": ""cartservice-1"",
+  ""timestamp"": ""2022-03-20 11:30:00"",
+  ""reason"": ""container CPU load"",
+  ""explanation"": ""cartservice-1 shows elevated edge error rates (>1%) and is a leaf service at depth 3. The anomaly is consistent with a container CPU bottleneck.""
+}","Cloudbed: cloudbed-2
+Time Window: 1647745200 to 1647748800
+
+--- Service Metrics ---
+  adservice-grpc: rr=100.0, sr=56.502242152466366, mrt=2.2970852017937218ms, count=223
+  adservice-grpc: rr=100.0, s"
+cloudbed-2_2022-03-20_1200,task_5,cartservice-1,2022-03-20 12:00:06,container CPU load,"cartservice-1 shows elevated edge error rates (>1%) and is a leaf service at depth 3. The anomaly is consistent with a container CPU bottleneck, as indicated by the high error rate on calls from frontend-1.",['currencyservice'],['container read I/O load'],[1647749225],483,3417.4,True,[],"{
+  ""component"": ""cartservice-1"",
+  ""timestamp"": ""2022-03-20 12:00:06"",
+  ""reason"": ""container CPU load"",
+  ""explanation"": ""cartservice-1 shows elevated edge error rates (>1%) and is a leaf service at depth 3. The anomaly is consistent with a container CPU bottleneck, as indicated by the high error rate on calls from frontend-1.""
+}","Cloudbed: cloudbed-2
+Time Window: 1647747000 to 1647750600
+
+--- Service Metrics ---
+  adservice-grpc: rr=100.0, sr=56.97674418604651, mrt=2.337790697674509ms, count=258
+  adservice-grpc: rr=100.0, sr="
+cloudbed-2_2022-03-20_1230,task_2,cartservice-0,2022-03-20 12:30:00,container CPU load,"cartservice-0 shows a high edge error rate (100.0%) and is a leaf service at depth 1, making it the most likely root cause. The anomaly is consistent with a container CPU bottleneck.","['shippingservice', 'node-4']","['container read I/O load', 'node CPU load']","[1647750907, 1647752146]",496,3426.79,True,[],"{
+  ""component"": ""cartservice-0"",
+  ""timestamp"": ""2022-03-20 12:30:00"",
+  ""reason"": ""container CPU load"",
+  ""explanation"": ""cartservice-0 shows a high edge error rate (100.0%) and is a leaf service at depth 1, making it the most likely root cause. The anomaly is consistent with a container CPU bottleneck.""
+}","Cloudbed: cloudbed-2
+Time Window: 1647748800 to 1647752400
+
+--- Service Metrics ---
+  adservice-grpc: rr=100.0, sr=56.97674418604651, mrt=2.337790697674509ms, count=258
+  adservice-grpc: rr=100.0, sr="
+cloudbed-2_2022-03-20_1300,task_5,cartservice2-0,2022-03-20 13:00:00,container CPU load,"cartservice2-0 shows elevated edge error rates (>1%) and is a leaf service at depth 3. The anomaly is consistent with a container CPU bottleneck, as indicated by the high error rate on the frontend2-0 → cartservice2-0 edge.",['node-5'],['node disk read I/O consumption'],[1647753141],500,3684.05,True,[],"{
+  ""component"": ""cartservice2-0"",
+  ""timestamp"": ""2022-03-20 13:00:00"",
+  ""reason"": ""container CPU load"",
+  ""explanation"": ""cartservice2-0 shows elevated edge error rates (>1%) and is a leaf service at depth 3. The anomaly is consistent with a container CPU bottleneck, as indicated by the high error rate on the frontend2-0 → cartservice2-0 edge.""
+}","Cloudbed: cloudbed-2
+Time Window: 1647750600 to 1647754200
+
+--- Service Metrics ---
+  adservice-grpc: rr=100.0, sr=54.807692307692314, mrt=2.319711538461818ms, count=208
+  adservice-grpc: rr=100.0, sr"
+cloudbed-2_2022-03-20_1430,task_2,cartservice-1,2022-03-20 14:30:00,container CPU load,"cartservice-1 shows a high edge error rate (100.0%) and is a leaf service at depth 3, making it the most likely root cause. The anomaly is consistent with a container CPU bottleneck.",['emailservice-1'],['container write I/O load'],[1647757979],491,3516.08,True,[],"{
+  ""component"": ""cartservice-1"",
+  ""timestamp"": ""2022-03-20 14:30:00"",
+  ""reason"": ""container CPU load"",
+  ""explanation"": ""cartservice-1 shows a high edge error rate (100.0%) and is a leaf service at depth 3, making it the most likely root cause. The anomaly is consistent with a container CPU bottleneck.""
+}","Cloudbed: cloudbed-2
+Time Window: 1647756000 to 1647759600
+
+--- Service Metrics ---
+  adservice-grpc: rr=100.0, sr=54.807692307692314, mrt=2.3382211538466016ms, count=208
+  adservice-grpc: rr=100.0, s"
+cloudbed-2_2022-03-20_1500,task_2,cartservice-0,2022-03-20 15:05:00,container CPU load,"cartservice-0 shows high edge error rates (>1%) and is a leaf service at depth 3. The SHAP value for container_fs_writes_MB is +0.02, indicating elevated filesystem writes. This anomaly is consistent with a container CPU bottleneck.","['checkoutservice-0', 'emailservice']","['container CPU load', 'container network packet retransmission']","[1647759731, 1647761261]",484,3687.38,True,[],"{
+  ""component"": ""cartservice-0"",
+  ""timestamp"": ""2022-03-20 15:05:00"",
+  ""reason"": ""container CPU load"",
+  ""explanation"": ""cartservice-0 shows high edge error rates (>1%) and is a leaf service at depth 3. The SHAP value for container_fs_writes_MB is +0.02, indicating elevated filesystem writes. This anomaly is consistent with a container CPU bottleneck.""
+}","Cloudbed: cloudbed-2
+Time Window: 1647757800 to 1647761400
+
+--- Service Metrics ---
+  adservice-grpc: rr=100.0, sr=56.355932203389834, mrt=2.2783898305082775ms, count=236
+  adservice-grpc: rr=100.0, s"
+cloudbed-2_2022-03-20_1530,task_3,cartservice2-0,2022-03-20 15:30:00,container CPU load,"cartservice2-0 shows a high edge error rate (100.0%) and is a leaf service at depth 1, making it the most likely root cause. The anomaly is consistent with a container CPU bottleneck.","['node-2', 'node-6']","['node CPU load', 'node CPU spike']","[1647762523, 1647763127]",495,3358.02,True,[],"{
+  ""component"": ""cartservice2-0"",
+  ""timestamp"": ""2022-03-20 15:30:00"",
+  ""reason"": ""container CPU load"",
+  ""explanation"": ""cartservice2-0 shows a high edge error rate (100.0%) and is a leaf service at depth 1, making it the most likely root cause. The anomaly is consistent with a container CPU bottleneck.""
+}","Cloudbed: cloudbed-2
+Time Window: 1647759600 to 1647763200
+
+--- Service Metrics ---
+  adservice-grpc: rr=100.0, sr=52.60663507109005, mrt=2.388151658767883ms, count=211
+  adservice-grpc: rr=100.0, sr="
+cloudbed-2_2022-03-20_1600,task_6,cartservice-0,2022-03-20 16:00:00,container CPU load,"cartservice-0 shows elevated edge error rates (>1%) and is a leaf service at depth 3. The anomaly is consistent with a container CPU bottleneck, causing the high error rate in calls from frontend-0.",['emailservice-0'],['container network packet retransmission'],[1647764883],497,3556.35,True,[],"{
+  ""component"": ""cartservice-0"",
+  ""timestamp"": ""2022-03-20 16:00:00"",
+  ""reason"": ""container CPU load"",
+  ""explanation"": ""cartservice-0 shows elevated edge error rates (>1%) and is a leaf service at depth 3. The anomaly is consistent with a container CPU bottleneck, causing the high error rate in calls from frontend-0.""
+}","Cloudbed: cloudbed-2
+Time Window: 1647761400 to 1647765000
+
+--- Service Metrics ---
+  adservice-grpc: rr=100.0, sr=53.36134453781513, mrt=2.3151260504201683ms, count=238
+  adservice-grpc: rr=100.0, sr"
+cloudbed-2_2022-03-20_1830,task_6,cartservice2-0,2022-03-20 18:30:00,container CPU load,"cartservice2-0 shows elevated edge error rates (>1%) and is a leaf service at depth 3. The anomaly is consistent with a container CPU bottleneck, as indicated by the high error rate on calls from frontend2-0.",['node-2'],['node disk space consumption'],[1647772907],508,3469.19,True,[],"{
+  ""component"": ""cartservice2-0"",
+  ""timestamp"": ""2022-03-20 18:30:00"",
+  ""reason"": ""container CPU load"",
+  ""explanation"": ""cartservice2-0 shows elevated edge error rates (>1%) and is a leaf service at depth 3. The anomaly is consistent with a container CPU bottleneck, as indicated by the high error rate on calls from frontend2-0.""
+}","Cloudbed: cloudbed-2
+Time Window: 1647770400 to 1647774000
+
+--- Service Metrics ---
+  adservice-grpc: rr=100.0, sr=72.08480565371025, mrt=2.396289752650413ms, count=283
+  adservice-grpc: rr=100.0, sr="
+cloudbed-2_2022-03-20_1900,task_5,cartservice2-0,2022-03-20 19:00:06,container CPU load,"cartservice2-0 shows elevated edge error rates (100.0%) on calls from frontend2-0, indicating a propagation path. As a leaf service at depth 1, it is the most likely root cause.",['node-3'],['node CPU spike'],[1647775423],500,3483.85,True,[],"{
+  ""component"": ""cartservice2-0"",
+  ""timestamp"": ""2022-03-20 19:00:06"",
+  ""reason"": ""container CPU load"",
+  ""explanation"": ""cartservice2-0 shows elevated edge error rates (100.0%) on calls from frontend2-0, indicating a propagation path. As a leaf service at depth 1, it is the most likely root cause.""
+}","Cloudbed: cloudbed-2
+Time Window: 1647772200 to 1647775800
+
+--- Service Metrics ---
+  adservice-grpc: rr=100.0, sr=72.54237288135593, mrt=2.364237288135633ms, count=295
+  adservice-grpc: rr=100.0, sr="
+cloudbed-2_2022-03-20_1930,task_2,cartservice-2,2022-03-20 19:45:00,container CPU load,"cartservice-2 shows elevated edge error rates (>1%) and is a leaf service at depth 3. The anomaly is consistent with a container CPU bottleneck, as indicated by the high average response time (44.04ms) and 100% errors.",['recommendationservice-2'],['container memory load'],[1647776532],490,3547.08,True,[],"{
+  ""component"": ""cartservice-2"",
+  ""timestamp"": ""2022-03-20 19:45:00"",
+  ""reason"": ""container CPU load"",
+  ""explanation"": ""cartservice-2 shows elevated edge error rates (>1%) and is a leaf service at depth 3. The anomaly is consistent with a container CPU bottleneck, as indicated by the high average response time (44.04ms) and 100% errors.""
+}","Cloudbed: cloudbed-2
+Time Window: 1647774000 to 1647777600
+
+--- Service Metrics ---
+  adservice-grpc: rr=100.0, sr=71.56549520766772, mrt=2.346485623003232ms, count=313
+  adservice-grpc: rr=100.0, sr="
+cloudbed-2_2022-03-20_2030,task_6,cartservice-1,2022-03-20 20:45:00,container CPU load,"cartservice-1 shows high edge error rates (>1%) with frontend-1, indicating a propagation path. As a leaf service at depth 3, it is the most likely root cause. The anomaly is consistent with a container CPU bottleneck.",['productcatalogservice'],['container network packet retransmission'],[1647781132],493,3476.09,True,[],"{
+  ""component"": ""cartservice-1"",
+  ""timestamp"": ""2022-03-20 20:45:00"",
+  ""reason"": ""container CPU load"",
+  ""explanation"": ""cartservice-1 shows high edge error rates (>1%) with frontend-1, indicating a propagation path. As a leaf service at depth 3, it is the most likely root cause. The anomaly is consistent with a container CPU bottleneck.""
+}","Cloudbed: cloudbed-2
+Time Window: 1647777600 to 1647781200
+
+--- Service Metrics ---
+  adservice-grpc: rr=100.0, sr=72.36363636363636, mrt=2.336545454545624ms, count=275
+  adservice-grpc: rr=100.0, sr="
+cloudbed-2_2022-03-20_2100,task_3,cartservice-2,2022-03-20 21:15:00,container CPU load,cartservice-2 shows elevated edge error rates (>1%) and is a leaf service at depth 3. The SHAP value for container CPU load (+0.02) indicates that it is the most likely root cause of the failure.,['node-6'],['node disk write I/O consumption'],[1647782273],490,3651.55,True,[],"{
+  ""component"": ""cartservice-2"",
+  ""timestamp"": ""2022-03-20 21:15:00"",
+  ""reason"": ""container CPU load"",
+  ""explanation"": ""cartservice-2 shows elevated edge error rates (>1%) and is a leaf service at depth 3. The SHAP value for container CPU load (+0.02) indicates that it is the most likely root cause of the failure.""
+}","Cloudbed: cloudbed-2
+Time Window: 1647779400 to 1647783000
+
+--- Service Metrics ---
+  adservice-grpc: rr=100.0, sr=71.875, mrt=2.3950520833335154ms, count=192
+  adservice-grpc: rr=100.0, sr=71.875, mr"
+cloudbed-2_2022-03-20_2130,task_7,cartservice-1,2022-03-20 21:35:00,container CPU load,"cartservice-1 shows a high edge error rate (100.0%) and is an entry-point service, but its leaf service call to itself indicates it's the root cause. Elevated container CPU load is consistent with this anomaly.",['node-6'],['node disk write I/O consumption'],[1647784693],496,3384.45,True,[],"{
+  ""component"": ""cartservice-1"",
+  ""timestamp"": ""2022-03-20 21:35:00"",
+  ""reason"": ""container CPU load"",
+  ""explanation"": ""cartservice-1 shows a high edge error rate (100.0%) and is an entry-point service, but its leaf service call to itself indicates it's the root cause. Elevated container CPU load is consistent with this anomaly.""
+}","Cloudbed: cloudbed-2
+Time Window: 1647781200 to 1647784800
+
+--- Service Metrics ---
+  adservice-grpc: rr=100.0, sr=71.875, mrt=2.3950520833335154ms, count=192
+  adservice-grpc: rr=100.0, sr=71.875, mr"
+cloudbed-2_2022-03-20_2200,task_1,cartservice2-0,2022-03-20 22:10:00,container CPU load,cartservice2-0 shows elevated edge error rates (>1%) and is a leaf service at depth 3. The anomaly is consistent with a container CPU bottleneck.,['recommendationservice'],['container write I/O load'],[1647785991],483,3102.05,True,[],"{
+  ""component"": ""cartservice2-0"",
+  ""timestamp"": ""2022-03-20 22:10:00"",
+  ""reason"": ""container CPU load"",
+  ""explanation"": ""cartservice2-0 shows elevated edge error rates (>1%) and is a leaf service at depth 3. The anomaly is consistent with a container CPU bottleneck.""
+}","Cloudbed: cloudbed-2
+Time Window: 1647783000 to 1647786600
+
+--- Service Metrics ---
+  adservice-grpc: rr=100.0, sr=73.23943661971832, mrt=2.261267605632819ms, count=71
+  adservice-grpc: rr=100.0, sr=7"
+cloudbed-2_2022-03-20_2230,task_2,cartservice-2,2022-03-20 22:35:00,container CPU load,"cartservice-2 shows a high edge error rate (100.0%) and is a leaf service at depth 1, making it the most likely root cause. The anomaly is consistent with a container CPU bottleneck.",['shippingservice'],['container network packet retransmission'],[1647787471],485,3390.54,True,[],"{
+  ""component"": ""cartservice-2"",
+  ""timestamp"": ""2022-03-20 22:35:00"",
+  ""reason"": ""container CPU load"",
+  ""explanation"": ""cartservice-2 shows a high edge error rate (100.0%) and is a leaf service at depth 1, making it the most likely root cause. The anomaly is consistent with a container CPU bottleneck.""
+}","Cloudbed: cloudbed-2
+Time Window: 1647784800 to 1647788400
+
+--- Service Metrics ---
+  adservice-grpc: rr=100.0, sr=73.23943661971832, mrt=2.261267605632819ms, count=71
+  adservice-grpc: rr=100.0, sr=7"
+cloudbed-2_2022-03-20_2300,task_7,cartservice-2,2022-03-20 23:05:00,container CPU load,"cartservice-2 shows elevated edge error rates (>1%) and is a leaf service at depth 3. The anomaly is consistent with a container CPU bottleneck, as evidenced by the high error rate on calls from frontend-0.",['node-6'],['node disk write I/O consumption'],[1647789748],495,3552.22,True,[],"{
+  ""component"": ""cartservice-2"",
+  ""timestamp"": ""2022-03-20 23:05:00"",
+  ""reason"": ""container CPU load"",
+  ""explanation"": ""cartservice-2 shows elevated edge error rates (>1%) and is a leaf service at depth 3. The anomaly is consistent with a container CPU bottleneck, as evidenced by the high error rate on calls from frontend-0.""
+}","Cloudbed: cloudbed-2
+Time Window: 1647786600 to 1647790200
+
+--- Service Metrics ---
+  adservice-grpc: rr=100.0, sr=69.33333333333334, mrt=2.074666666665192ms, count=75
+  adservice-grpc: rr=100.0, sr=6"
+cloudbed-2_2022-03-20_1730,task_1,cartservice-1,2022-03-20 17:30:00,container CPU load,cartservice-1 shows elevated edge error rates (>1%) and is a leaf service at depth 3. The anomaly is consistent with a container CPU bottleneck.,['adservice2-0'],['container network latency'],[1647769665],481,3264.23,True,[],"{
+  ""component"": ""cartservice-1"",
+  ""timestamp"": ""2022-03-20 17:30:00"",
+  ""reason"": ""container CPU load"",
+  ""explanation"": ""cartservice-1 shows elevated edge error rates (>1%) and is a leaf service at depth 3. The anomaly is consistent with a container CPU bottleneck.""
+}","Cloudbed: cloudbed-2
+Time Window: 1647766800 to 1647770400
+
+--- Service Metrics ---
+  adservice-grpc: rr=100.0, sr=54.0650406504065, mrt=2.3353658536590096ms, count=246
+  adservice-grpc: rr=100.0, sr="
+cloudbed-2_2022-03-20_1630,task_7,cartservice-0,2022-03-20 16:30:00,container CPU load,"cartservice-0 shows elevated edge error rates (>1%) and is a leaf service at depth 3. The anomaly is consistent with a container CPU bottleneck, causing the high error rate.",['cartservice-0'],['container network latency'],[1647766236],494,3185.4,True,[],"{
+  ""component"": ""cartservice-0"",
+  ""timestamp"": ""2022-03-20 16:30:00"",
+  ""reason"": ""container CPU load"",
+  ""explanation"": ""cartservice-0 shows elevated edge error rates (>1%) and is a leaf service at depth 3. The anomaly is consistent with a container CPU bottleneck, causing the high error rate.""
+}","Cloudbed: cloudbed-2
+Time Window: 1647763200 to 1647766800
+
+--- Service Metrics ---
+  adservice-grpc: rr=100.0, sr=53.36134453781513, mrt=2.3151260504201683ms, count=238
+  adservice-grpc: rr=100.0, sr"
+cloudbed-2_2022-03-20_1400,task_3,cartservice-0,2022-03-20 14:00:01,container CPU load,"cartservice-0 shows high edge error rates (>1%) and is a leaf service at depth 3. The SHAP value for container_fs_writes_MB (+0.04) indicates elevated filesystem writes, consistent with a CPU bottleneck.","['checkoutservice', 'recommendationservice']","['container read I/O load', 'container network latency']","[1647756782, 1647756033]",496,3469.97,True,[],"{
+  ""component"": ""cartservice-0"",
+  ""timestamp"": ""2022-03-20 14:00:01"",
+  ""reason"": ""container CPU load"",
+  ""explanation"": ""cartservice-0 shows high edge error rates (>1%) and is a leaf service at depth 3. The SHAP value for container_fs_writes_MB (+0.04) indicates elevated filesystem writes, consistent with a CPU bottleneck.""
+}","Cloudbed: cloudbed-2
+Time Window: 1647754200 to 1647757800
+
+--- Service Metrics ---
+  adservice-grpc: rr=100.0, sr=55.46218487394958, mrt=2.2976890756301542ms, count=238
+  adservice-grpc: rr=100.0, sr"
+cloudbed-2_2022-03-21_0000,task_3,cartservice-2,2022-03-21 00:15:04,container CPU load,"cartservice-2 shows a high edge error rate (100.0%) and is a leaf service at depth 1, making it the most likely root cause. The anomaly is consistent with a container CPU bottleneck.","['node-2', 'shippingservice-0']","['node disk read I/O consumption', 'container network packet retransmission']","[1647792456, 1647793099]",491,3386.89,True,[],"{
+  ""component"": ""cartservice-2"",
+  ""timestamp"": ""2022-03-21 00:15:04"",
+  ""reason"": ""container CPU load"",
+  ""explanation"": ""cartservice-2 shows a high edge error rate (100.0%) and is a leaf service at depth 1, making it the most likely root cause. The anomaly is consistent with a container CPU bottleneck.""
+}","Cloudbed: cloudbed-2
+Time Window: 1647790200 to 1647793800
+
+--- Service Metrics ---
+  adservice-grpc: rr=100.0, sr=70.88607594936708, mrt=2.620886075949588ms, count=79
+  adservice-grpc: rr=100.0, sr=6"
+cloudbed-2_2022-03-21_0030,task_1,cartservice-2,2022-03-21 00:35:06,container CPU load,"cartservice-2 shows high edge error rates (>1%) and is a leaf service at depth 3. The SHAP value for container_fs_writes_MB is +0.02, indicating elevated filesystem writes. This anomaly is consistent with a container CPU bottleneck.",['frontend-2'],['container read I/O load'],[1647794809],494,3680.09,True,[],"{
+  ""component"": ""cartservice-2"",
+  ""timestamp"": ""2022-03-21 00:35:06"",
+  ""reason"": ""container CPU load"",
+  ""explanation"": ""cartservice-2 shows high edge error rates (>1%) and is a leaf service at depth 3. The SHAP value for container_fs_writes_MB is +0.02, indicating elevated filesystem writes. This anomaly is consistent with a container CPU bottleneck.""
+}","Cloudbed: cloudbed-2
+Time Window: 1647792000 to 1647795600
+
+--- Service Metrics ---
+  adservice-grpc: rr=100.0, sr=76.57657657657657, mrt=2.7792792792811145ms, count=111
+  adservice-grpc: rr=100.0, sr"
+cloudbed-2_2022-03-21_0130,task_2,cartservice-0,2022-03-21 01:30:00,container CPU load,"cartservice-0 shows a high edge error rate (>1%) and is a leaf service at depth 3. The SHAP value for container_cpu_load (+0.05) indicates elevated CPU usage, consistent with a root cause related to container CPU load.","['paymentservice-0', 'adservice-0']","['container network packet retransmission', 'container process termination']","[1647798485, 1647797643]",492,3540.2,True,[],"{
+  ""component"": ""cartservice-0"",
+  ""timestamp"": ""2022-03-21 01:30:00"",
+  ""reason"": ""container CPU load"",
+  ""explanation"": ""cartservice-0 shows a high edge error rate (>1%) and is a leaf service at depth 3. The SHAP value for container_cpu_load (+0.05) indicates elevated CPU usage, consistent with a root cause related to container CPU load.""
+}","Cloudbed: cloudbed-2
+Time Window: 1647795600 to 1647799200
+
+--- Service Metrics ---
+  adservice-grpc: rr=100.0, sr=78.18181818181819, mrt=2.578181818183194ms, count=55
+  adservice-grpc: rr=100.0, sr=7"
+cloudbed-2_2022-03-21_0200,task_5,cartservice-2,2022-03-21 02:10:00,container CPU load,cartservice-2 shows elevated edge error rates (>1%) and is a leaf service at depth 3. The anomaly is consistent with a container CPU bottleneck.,['node-2'],['node disk space consumption'],[1647799707],494,3043.46,True,[],"{
+  ""component"": ""cartservice-2"",
+  ""timestamp"": ""2022-03-21 02:10:00"",
+  ""reason"": ""container CPU load"",
+  ""explanation"": ""cartservice-2 shows elevated edge error rates (>1%) and is a leaf service at depth 3. The anomaly is consistent with a container CPU bottleneck.""
+}","Cloudbed: cloudbed-2
+Time Window: 1647797400 to 1647801000
+
+--- Service Metrics ---
+  adservice-grpc: rr=100.0, sr=77.14285714285715, mrt=2.492857142857974ms, count=70
+  adservice-grpc: rr=100.0, sr=7"
+cloudbed-2_2022-03-21_0230,task_6,cartservice-2,2022-03-21 02:30:00,container CPU load,"cartservice-2 shows elevated edge error rates (>1%) and is a leaf service at depth 3. The anomaly is consistent with a container CPU bottleneck, as indicated by the high error rate on calls from frontend-1.",['cartservice'],['container network packet corruption'],[1647801135],485,3366.7,True,[],"{
+  ""component"": ""cartservice-2"",
+  ""timestamp"": ""2022-03-21 02:30:00"",
+  ""reason"": ""container CPU load"",
+  ""explanation"": ""cartservice-2 shows elevated edge error rates (>1%) and is a leaf service at depth 3. The anomaly is consistent with a container CPU bottleneck, as indicated by the high error rate on calls from frontend-1.""
+}","Cloudbed: cloudbed-2
+Time Window: 1647799200 to 1647802800
+
+--- Service Metrics ---
+  adservice-grpc: rr=100.0, sr=74.64788732394366, mrt=2.3612676056337207ms, count=71
+  adservice-grpc: rr=100.0, sr="
+cloudbed-2_2022-03-21_0300,task_3,cartservice-0,2022-03-21 03:10:00,container CPU load,"cartservice-0 shows high edge error rates (>1%) and is a leaf service at depth 3. The SHAP value for container_fs_writes_MB (+0.02) indicates elevated filesystem writes, consistent with a CPU bottleneck.",['node-5'],['node disk space consumption'],[1647804189],492,3626.04,True,[],"{
+  ""component"": ""cartservice-0"",
+  ""timestamp"": ""2022-03-21 03:10:00"",
+  ""reason"": ""container CPU load"",
+  ""explanation"": ""cartservice-0 shows high edge error rates (>1%) and is a leaf service at depth 3. The SHAP value for container_fs_writes_MB (+0.02) indicates elevated filesystem writes, consistent with a CPU bottleneck.""
+}","Cloudbed: cloudbed-2
+Time Window: 1647801000 to 1647804600
+
+--- Service Metrics ---
+  adservice-grpc: rr=100.0, sr=75.60975609756098, mrt=2.5768292682946705ms, count=82
+  adservice-grpc: rr=100.0, sr="
+cloudbed-2_2022-03-21_0400,task_2,cartservice2-0,2022-03-21 04:00:00,container CPU load,"cartservice2-0 shows a high error rate (100.0%) and is called by frontend2-0, indicating it may be the root cause of the failure. As a leaf service at depth 1, its elevated error rate suggests a potential container CPU bottleneck.",['emailservice'],['container read I/O load'],[1647807214],482,3867.47,True,[],"{
+  ""component"": ""cartservice2-0"",
+  ""timestamp"": ""2022-03-21 04:00:00"",
+  ""reason"": ""container CPU load"",
+  ""explanation"": ""cartservice2-0 shows a high error rate (100.0%) and is called by frontend2-0, indicating it may be the root cause of the failure. As a leaf service at depth 1, its elevated error rate suggests a potential container CPU bottleneck.""
+}","Cloudbed: cloudbed-2
+Time Window: 1647804600 to 1647808200
+
+--- Service Metrics ---
+  adservice-grpc: rr=100.0, sr=78.75, mrt=2.475ms, count=80
+  adservice-grpc: rr=100.0, sr=78.75, mrt=2.475ms, count"
+cloudbed-2_2022-03-21_0430,task_6,cartservice2-0,2022-03-21 04:30:00,container CPU load or memory consumption,"cartservice2-0 shows a high error rate (100.0%) in its calls to frontend2-0, indicating a potential issue with the service. As a leaf service at depth 1, it is likely the root cause of the incident. The elevated error rate suggests a possible bottleneck or resource exhaustion within the container.",['cartservice'],['container packet loss'],[1647808427],493,4116.84,True,[],"{
+  ""component"": ""cartservice2-0"",
+  ""timestamp"": ""2022-03-21 04:30:00"",
+  ""reason"": ""container CPU load or memory consumption"",
+  ""explanation"": ""cartservice2-0 shows a high error rate (100.0%) in its calls to frontend2-0, indicating a potential issue with the service. As a leaf service at depth 1, it is likely the root cause of the incident. The elevated error rate suggests a possible bottleneck or resource exhaustion within the container.""
+}","Cloudbed: cloudbed-2
+Time Window: 1647806400 to 1647810000
+
+--- Service Metrics ---
+  adservice-grpc: rr=100.0, sr=78.75, mrt=2.475ms, count=80
+  adservice-grpc: rr=100.0, sr=78.75, mrt=2.475ms, count"
+cloudbed-2_2022-03-21_0500,task_4,cartservice-2,2022-03-21 05:15:00,container CPU load,"cartservice-2 shows a high edge error rate (100.0%) and is a leaf service at depth 1, making it the most likely root cause. The anomaly is consistent with a container CPU bottleneck.",['productcatalogservice-0'],['container write I/O load'],[1647811370],482,3423.91,True,[],"{
+  ""component"": ""cartservice-2"",
+  ""timestamp"": ""2022-03-21 05:15:00"",
+  ""reason"": ""container CPU load"",
+  ""explanation"": ""cartservice-2 shows a high edge error rate (100.0%) and is a leaf service at depth 1, making it the most likely root cause. The anomaly is consistent with a container CPU bottleneck.""
+}","Cloudbed: cloudbed-2
+Time Window: 1647808200 to 1647811800
+
+--- Service Metrics ---
+  adservice-grpc: rr=100.0, sr=79.26829268292683, mrt=2.6987804878033166ms, count=82
+  adservice-grpc: rr=100.0, sr="
+cloudbed-2_2022-03-21_0600,task_4,cartservice2-0,2022-03-21 06:15:00,container CPU load,"cartservice2-0 shows elevated edge error rates (>1%) and is a leaf service at depth 3. The anomaly is consistent with a container CPU bottleneck, as indicated by the high error rate on its own calls (100.0% errors).",['node-4'],['node memory consumption'],[1647814829],485,3711.95,True,[],"{
+  ""component"": ""cartservice2-0"",
+  ""timestamp"": ""2022-03-21 06:15:00"",
+  ""reason"": ""container CPU load"",
+  ""explanation"": ""cartservice2-0 shows elevated edge error rates (>1%) and is a leaf service at depth 3. The anomaly is consistent with a container CPU bottleneck, as indicated by the high error rate on its own calls (100.0% errors).""
+}","Cloudbed: cloudbed-2
+Time Window: 1647811800 to 1647815400
+
+--- Service Metrics ---
+  adservice-grpc: rr=100.0, sr=80.82191780821918, mrt=2.6136986301360294ms, count=73
+  adservice-grpc: rr=100.0, sr="
+cloudbed-2_2022-03-21_0630,task_6,cartservice2-0,2022-03-21 06:30:00,container CPU load,"cartservice2-0 shows elevated edge error rates (100.0%) and is a leaf service at depth 1, making it the most likely root cause. The anomaly is consistent with a container CPU bottleneck.",['recommendationservice-1'],['container network packet corruption'],[1647816272],502,3449.24,True,[],"{
+  ""component"": ""cartservice2-0"",
+  ""timestamp"": ""2022-03-21 06:30:00"",
+  ""reason"": ""container CPU load"",
+  ""explanation"": ""cartservice2-0 shows elevated edge error rates (100.0%) and is a leaf service at depth 1, making it the most likely root cause. The anomaly is consistent with a container CPU bottleneck.""
+}","Cloudbed: cloudbed-2
+Time Window: 1647813600 to 1647817200
+
+--- Service Metrics ---
+  adservice-grpc: rr=100.0, sr=76.31578947368422, mrt=2.3789473684235802ms, count=76
+  adservice-grpc: rr=100.0, sr="
+cloudbed-2_2022-03-21_0730,task_4,,,,,['node-4'],['node CPU load'],[1647820076],0,0.0,False,"[""'NoneType' object is not subscriptable""]",,
+cloudbed-2_2022-03-21_0700,task_4,cartservice-0,2022-03-21 07:15:00,container CPU load,"cartservice-0 shows a high edge error rate (100.0%) and is a leaf service at depth 1, indicating it is the most likely root cause. The anomaly is consistent with a container CPU bottleneck.",['frontend'],['container network latency'],[1647818792],494,3538.54,True,[],"{
+  ""component"": ""cartservice-0"",
+  ""timestamp"": ""2022-03-21 07:15:00"",
+  ""reason"": ""container CPU load"",
+  ""explanation"": ""cartservice-0 shows a high edge error rate (100.0%) and is a leaf service at depth 1, indicating it is the most likely root cause. The anomaly is consistent with a container CPU bottleneck.""
+}","Cloudbed: cloudbed-2
+Time Window: 1647815400 to 1647819000
+
+--- Service Metrics ---
+  adservice-grpc: rr=100.0, sr=89.70588235294117, mrt=2.5801470588237008ms, count=68
+  adservice-grpc: rr=100.0, sr="
+cloudbed-2_2022-03-21_0330,task_7,cartservice-1,2022-03-21 03:30:00,container CPU load,"cartservice-1 shows a high edge error rate (100.0%) and is an entry-point service, but its leaf service counterpart cartservice-1 has no errors. This discrepancy suggests that the root cause lies within the cart service. The SHAP value for container CPU load is not explicitly mentioned, but given the context, it's reasonable to infer that high CPU usage led to the failure.",['recommendationservice-1'],['container process termination'],[1647806025],496,4462.95,True,[],"{
+  ""component"": ""cartservice-1"",
+  ""timestamp"": ""2022-03-21 03:30:00"",
+  ""reason"": ""container CPU load"",
+  ""explanation"": ""cartservice-1 shows a high edge error rate (100.0%) and is an entry-point service, but its leaf service counterpart cartservice-1 has no errors. This discrepancy suggests that the root cause lies within the cart service. The SHAP value for container CPU load is not explicitly mentioned, but given the context, it's reasonable to infer that high CPU usage led to the failure.""
+}","Cloudbed: cloudbed-2
+Time Window: 1647802800 to 1647806400
+
+--- Service Metrics ---
+  adservice-grpc: rr=100.0, sr=75.60975609756098, mrt=2.5768292682946705ms, count=82
+  adservice-grpc: rr=100.0, sr="
